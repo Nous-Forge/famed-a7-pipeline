@@ -8,7 +8,7 @@ Student: Piero L. S. Folly. Game: FAMED. Engine: Godot 4 (web export).
 2. Type the password from my private comment on Google Classroom.
 3. Click "Run game". It plays in the browser.
 
-Pipeline run video: [VIDEO LINK]
+Pipeline run video: see `video/README.md`. All template answers in order: `ASSIGNMENT-7.md`.
 
 ## What is in this repo
 
