@@ -44,20 +44,23 @@ This is a trimmed share copy. It shows the logic of my pipeline and one sample o
 
 ## Cost analysis (real run, not a hypothesis)
 
+I measure cost in tokens. I run on flat subscriptions, so I pay almost no money per run. Dollar figures in parentheses are the list price of the same tokens, for reference only.
+
 | Measure | Before: Runs 5C-A, B, C (builder agents) | After: Run 5D-special (helper agents) | Change |
 |---|---|---|---|
 | Items done | 62 tickets | 150 fix branches | |
 | Total tokens | 563,947,267 | 1,515,690,725 | |
-| Total cost, list price | $317.32 | $720.99 | |
 | Tokens per item | 9,095,923 | 10,104,605 | +11.1% |
-| Cost per item | $5.12 | $4.81 | -6.1% |
+| Tokens per hour | 36.4M | 55.0M | |
 | Items per hour | 4.00 | 5.45 | +36% |
+| (List price, reference only) | ($317.32; $5.12 per item) | ($720.99; $4.81 per item) | (-6.1% per item) |
 
-At the 22:51 cut, before a 30-minute recheck with many helper agents: 8,597,983 tokens per item (-5.5%) and $3.78 per item (-26.1%).
+At the 22:51 cut, before a 30-minute recheck with many helper agents: 8,597,983 tokens per item, a cut of 5.5% (list price $3.78 per item).
 
 - **Cost-reduction change.** Before: separate builder agents did each ticket (151.1M tokens, 26.8% of the total). After: I removed the builder agents and gave the fix work to helper agents started by the lead chats, with one merge per fix branch.
 - **Most expensive step.** The Lead Engineer agent (generation and integration): 711.1M tokens, 56% of the run. Second: messages between agents, 272.0M tokens (22%).
-- **Sustainability.** About 55.0M tokens per hour, $26.19 per hour at list price. At list price this is not sustainable for a solo developer on long runs. On a flat subscription it is; the real limit is the weekly usage cap, not money.
-- **Limits.** Dollars are list price, not a bill. A fix branch can be smaller than a ticket, so the two sides are not the same job.
+- **Where the tokens go.** 97% of the tokens are cache read (the model re-reads the conversation so far). Output is 0.5%.
+- **Sustainability.** About 55.0M tokens per hour. On a flat subscription this is sustainable for a solo developer; the real limit is the weekly usage cap, not money. At list price it would not be (about $26 per hour).
+- **Limits.** These are Claude tokens; the numbers file of this run holds no Codex usage. A fix branch can be smaller than a ticket, so the two sides are not the same job.
 
 © 2026 Piero L. S. Folly | Khi-Rho Studios | All rights reserved. Shared for grading only.
