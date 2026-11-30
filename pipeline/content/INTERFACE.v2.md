@@ -1,0 +1,13 @@
+# Shared production prototype v2 pin
+
+The Lead Designer's appended DESIGN-DECISIONS sections11/12 supersede earlier40HP/seat and line-exclusive decks. `content.v2.json` is generated from unmodified helper `cards.v2.json`, `boss-ogre.json`, and `combat-engine.v2.js`; exact source hashes are embedded. The 16 skill card names and printed text are retained separately from prototype executable effects. All production W1-W5 views use identical configuration. `scenarios.v1.json` stays an optional comparative test fixture.
+
+`A4PipelineV2.makeConfig(data,seed)` returns the v2 helper config. Each role has HP10 and a24-card deck of all16 shared skills plus8 role-pair cards. Boss80HP across the four crew seats, Smash6, Sweep3, Roar+2strength, enrage50%. Role perks and ready flow follow the helper v2, explicitly digital prototypes. Four crew remain present regardless of human count.
+
+Ordered relay action envelope: `{v:2,contentVersion:'a4-production-prototype-2',seed:4107,seat:'Captain',type:'play'|'end_turn'|'empower'|'potion'|'bot_round',cardId?,target?,botRoles?}`. Demo/view IDs are excluded from combat config and protocol. Any W1-W5 view can therefore join the same room. `end_turn` marks one seat ready; the Ogre resolves only after all living roles are ready.
+
+`reduce(state,action)`, `replay(data,seed,entries)`, `hash(state)` are pure and deterministic. Hash matches v1 canonical UTF8 FNV1a excluding log/last. `bot_round` is a bounded deterministic batch for an explicit ordered subset of unclaimed roles. Roles always iterate Captain/Pathfinder/Lorekeeper/Vaultwarden. Lorekeeper empowers lowestHP-fraction living unready ally; Vaultwarden potions the same. Cards prioritize affordable highest damage, then ascending card ID, at most16plays per role; ally target uses lowestHP fraction then seat. Each bot then marks ready. UI permits only the first joined room seat to request empty-seat bot batches. The local relay remains trusted seat-name access and does not provide adversarial authorization.
+
+All engine crew.bot flags deliberately remain false: the helper sets bot.ready=true and then forbids ready actors from playing. The wrapper instead performs explicit finite bot batches before readiness. This avoids changing helper-owned files and allows later humans to claim formerly empty roles. Human controls and bot batches share the ordered log and same state hash.
+
+Source status is carried per card and at dataset level. No current website text or canonical card-stat certification is implied. Printed text may contain unresolved template tags; the browser renders it as plain text, never HTML.

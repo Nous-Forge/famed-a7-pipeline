@@ -1,0 +1,9 @@
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),P=require('./pipeline.v2.js');
+const input=path.join(__dirname,'content.v2.json'),bytes=fs.readFileSync(input),data=JSON.parse(bytes),errors=P.validate(data);if(errors.length)throw Error(errors.join(', '));
+const at=new Date().toISOString(),out=path.join(__dirname,'runs-v2',at.replace(/[:.]/g,'-'));fs.mkdirSync(out,{recursive:true});function write(name,value){fs.writeFileSync(path.join(out,name),JSON.stringify(value,null,2)+'\n',{flag:'wx'});}
+const draft=[{key:'boss.name',value:'Bauglor'},{key:'crew.roles',value:data.crew.map(c=>c.role)},{key:'prototype.handSize',value:5}],before=P.critic(data,draft),repaired=before.map(c=>({key:c.key,value:c.verdict==='rejected'?c.expected:c.value})),after=P.critic(data,repaired);if(before.filter(c=>c.verdict==='rejected').length!==1||after.some(c=>c.verdict!=='accepted'))throw Error('Critic loop failed');
+write('card-text.json',data.cards.map(c=>({id:c.id,name:c.name,prototypeText:c.text,printedSourceText:c.printedText,sourceFields:c.src,prototypeFields:c.prototype_fields,sourceStatus:c.sourceStatus})));
+write('crew-dialogue.json',data.crew.map(c=>({role:c.role,description:c.description,voice:c.voice,sourceStatus:c.sourceStatus})));
+write('boss-rules.json',{boss:data.boss,rules:data.rules,claims:repaired,sourceStatus:data.sourceStatus});
+write('critic-trace.json',{capturedAt:at,input,sourceSha256:crypto.createHash('sha256').update(bytes).digest('hex'),originalSourcePins:data.sources,stages:['read shared source-derived v2','validate16skills/24decks/HPpolicy','generate3outputs','plant false boss-name fact','critic rejects','repair to provisional Ogre pin','critic rechecks all3claims'],before,after,tokens:null,cost:null,canonicalSiteVerified:false,limits:'Critic covers three pinned claims. Card semantics still prototype; exact source text is stored separately.'});console.log(out);

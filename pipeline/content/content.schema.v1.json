@@ -1,0 +1,15 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"urn:khirho:a4:content:1",
+ "title":"A4 portable combat fixture v1",
+ "type":"object",
+ "required":["schemaVersion","contentVersion","sourceStatus","cards","crew","boss","rules","demos","claims"],
+ "properties":{
+  "schemaVersion":{"const":1},"contentVersion":{"type":"string"},"sourceStatus":{"type":"string"},
+  "cards":{"type":"array","minItems":1,"items":{"type":"object","required":["id","name","cost","type","target","effect","text","sourceStatus"],"properties":{"id":{"type":"string"},"name":{"type":"string"},"cost":{"type":"integer","minimum":0},"type":{"type":"string"},"target":{"enum":["enemy","self","ally","allies"]},"effect":{"type":"object","properties":{"damage":{"type":"integer","minimum":0},"block":{"type":"integer","minimum":0},"heal":{"type":"integer","minimum":0},"draw":{"type":"integer","minimum":0}},"additionalProperties":false},"text":{"type":"string"},"sourceStatus":{"type":"string"}}}},
+  "crew":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"object","required":["name","role","hp","deck","description","voice","sourceStatus"],"properties":{"name":{"type":"string"},"role":{"enum":["Captain","Pathfinder","Lorekeeper","Vaultwarden"]},"hp":{"type":"integer","minimum":1},"deck":{"type":"array","items":{"type":"string"}},"voice":{"type":"object","required":["start","play","hurt","win"],"additionalProperties":{"type":"string"}}}}},
+  "boss":{"type":"object","required":["name","hpPerSeat","pattern","sourceStatus"],"properties":{"name":{"type":"string"},"hpPerSeat":{"type":"integer","minimum":1},"pattern":{"type":"array","minItems":1,"items":{"type":"object","required":["name","target"],"properties":{"name":{"type":"string"},"target":{"enum":["lowest","highest","random","all"]},"damage":{"type":"integer","minimum":0},"block":{"type":"integer","minimum":0},"heal":{"type":"integer","minimum":0}}}}}},
+  "rules":{"type":"object","required":["handSize","energy","seed","sourceStatus","limitations"]},
+  "demos":{"type":"array","minItems":5,"maxItems":5},"claims":{"type":"array"}
+ }
+}

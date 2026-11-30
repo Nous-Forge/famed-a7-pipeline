@@ -1,0 +1,63 @@
+# FAMED: AI dev pipeline (MAIGD Assignment 7)
+
+Student: Piero L. S. Folly. Game: FAMED. Engine: Godot 4 (web export).
+
+## Play the game (no install)
+
+1. Open https://pierofolly.itch.io/famed-browser-preview
+2. Type the password from my private comment on Google Classroom.
+3. Click "Run game". It plays in the browser.
+
+Pipeline run video: [VIDEO LINK]
+
+## What is in this repo
+
+This is a trimmed share copy. It shows the logic of my pipeline and one sample of its output. The full game source and my full studio repo stay private, because the project existed before this class and continues after it.
+
+| Folder | What it holds |
+|---|---|
+| `pipeline/agent/` | The agent runner (`agent.py`): it reads the design notes, scans the Godot project, picks a confirmed gap from `features.json` and writes the fix. |
+| `pipeline/content/` | The content pipeline: `run-pipeline.v2.cjs` runs the agents, `build-content.v2.cjs` builds the data file, `audit-sources.v2.cjs` checks each source, `content.schema.v1.json` is the contract. |
+| `sample-output/` | `content.v2.json`: one real output of the pipeline (cards and encounters). |
+| `engine-godot/` | `combat_adapter.gd` and `main.gd`: the Godot scripts that load that file as it is. No manual reformatting. |
+
+## Automated flow
+
+1. Generation: each agent writes its fix (Godot scripts, scenes, data) on its own git branch.
+2. Validation: two checking agents review the branch.
+3. Integration: a merge script merges the branch into the game trunk. Godot imports the files as they are.
+4. Build: a headless Godot run and a windowed run must pass with 0 script errors. Then I make the build folder.
+
+## Pipeline audit (one page)
+
+**What the pipeline produced.** 150 fix branches merged into the game in Run 5D-special (2026-11-28 00:28 to 2026-11-29 03:59 PT), after 62 tickets in the three runs before it. Each one is a code, scene or data change in the playable build.
+
+**Manual steps that remain.**
+1. I play each new build myself before it goes out. My play wins over a code check.
+2. I push a build to itch.io by hand with butler.
+
+**What would remove them.** An automated play test (an agent plays the web build, takes screenshots at fixed points and compares them with approved pictures) and a release script that runs butler when all gates pass. I keep step 1 by choice: the look and feel needs a human eye.
+
+**One architecture decision I would change.** Long-lived agents with one large shared context. In the 22:51 cut of the run, 97% of all tokens were cache read (the model re-reads the conversation so far). The Lead Engineer agent alone used 711.1M tokens (56%).
+
+**The alternative.** Give each builder agent a small, fresh context for each task (the task, the files it touches, the rules) and end the agent when the task is merged.
+
+## Cost analysis (real run, not a hypothesis)
+
+| Measure | Before: Runs 5C-A, B, C (builder agents) | After: Run 5D-special (helper agents) | Change |
+|---|---|---|---|
+| Items done | 62 tickets | 150 fix branches | |
+| Total tokens | 563,947,267 | 1,515,690,725 | |
+| Total cost, list price | $317.32 | $720.99 | |
+| Tokens per item | 9,095,923 | 10,104,605 | +11.1% |
+| Cost per item | $5.12 | $4.81 | -6.1% |
+| Items per hour | 4.00 | 5.45 | +36% |
+
+At the 22:51 cut, before a 30-minute recheck with many helper agents: 8,597,983 tokens per item (-5.5%) and $3.78 per item (-26.1%).
+
+- **Cost-reduction change.** Before: separate builder agents did each ticket (151.1M tokens, 26.8% of the total). After: I removed the builder agents and gave the fix work to helper agents started by the lead chats, with one merge per fix branch.
+- **Most expensive step.** The Lead Engineer agent (generation and integration): 711.1M tokens, 56% of the run. Second: messages between agents, 272.0M tokens (22%).
+- **Sustainability.** About 55.0M tokens per hour, $26.19 per hour at list price. At list price this is not sustainable for a solo developer on long runs. On a flat subscription it is; the real limit is the weekly usage cap, not money.
+- **Limits.** Dollars are list price, not a bill. A fix branch can be smaller than a ticket, so the two sides are not the same job.
+
+© 2026 Piero L. S. Folly | Khi-Rho Studios | All rights reserved. Shared for grading only.
