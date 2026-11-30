@@ -19,7 +19,7 @@ This is a trimmed share copy of my real pipeline: a studio of AI agents that bui
 | `pipeline/` | Real tools of the pipeline: one real job as an agent gets it, the stuck check, the Godot check runner, the message system between agents, the context and handoff tools, the ticket sweep and a token counter. See `pipeline/README.md`. |
 | `engine-godot/` | The engine link, from the real game: a data file an agent wrote (`rules.json`) and the game script that loads it as it is (`encyclopedia.gd`). |
 | `earlier-assignments/` | Not the measured pipeline. The Assignment 4 and 5 steps it grew from. |
-| `ASSIGNMENT-7.md` | All answers of the assignment template, in order. This is the current copy: the Classroom document was locked at hand-in, so updates are made here. |
+| `ASSIGNMENT-7.md` | All answers of the assignment template, in order. Same text as the Google Doc handed in on Classroom. |
 | `video/` | The link to the pipeline run video. |
 
 ## Automated flow
