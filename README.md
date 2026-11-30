@@ -12,15 +12,15 @@ Pipeline run video: see `video/README.md`. All template answers in order: `ASSIG
 
 ## What is in this repo
 
-This is a trimmed share copy. It shows the logic of my pipeline and one sample of its output. The full game source and my full studio repo stay private, because the project existed before this class and continues after it.
+This is a trimmed share copy of my real pipeline: a studio of AI agents that builds FAMED. The full game source and my full studio repo stay private, because the project existed before this class and continues after it.
 
 | Folder | What it holds |
 |---|---|
-| `pipeline/agent/` | The agent runner (`agent.py`): it reads the design notes, scans the Godot project, picks a confirmed gap from `features.json` and writes the fix. |
-| `pipeline/content/` | The content pipeline: `run-pipeline.v2.cjs` runs the generate, critic and repair loop, `build-content.v2.cjs` builds the data file, `audit-sources.v2.cjs` checks each source, `content.schema.v1.json` is the contract. |
-| `pipeline/run/` | Scripts from the real multi-agent run: one real job as an agent gets it, the stuck check that watches agents, and the quiet Godot runner for the automated checks. |
-| `sample-output/` | `content.v2.json`: one real output of the pipeline (cards and encounters). |
-| `engine-godot/` | `combat_adapter.gd` and `main.gd`: the Godot scripts that read the pipeline content file directly (from my Assignment 4 combat laboratory, content version 1). No manual reformatting. |
+| `pipeline/` | Real tools of the pipeline: one real job as an agent gets it, the stuck check, the Godot check runner, the message system between agents, the context and handoff tools, the ticket sweep and a token counter. See `pipeline/README.md`. |
+| `engine-godot/` | The engine link, from the real game: a data file an agent wrote (`rules.json`) and the game script that loads it as it is (`encyclopedia.gd`). |
+| `earlier-assignments/` | Not the measured pipeline. The Assignment 4 and 5 steps it grew from. |
+| `ASSIGNMENT-7.md` | All answers of the assignment template, in order. This is the current copy: the Classroom document was locked at hand-in, so updates are made here. |
+| `video/` | The link to the pipeline run video. |
 
 ## Automated flow
 
@@ -62,6 +62,6 @@ At the 22:51 cut, before a 30-minute recheck with many helper agents: 8,597,983 
 - **Most expensive step.** The Lead Engineer agent (generation and integration): 711.1M tokens, 56% of the run at the 22:51 cut. Second: messages between agents, 272.0M tokens (22%).
 - **Where the tokens go.** At the 22:51 cut, 97% of the tokens were cache read (the model re-reads the conversation so far). Output was 0.5%.
 - **Sustainability.** About 55.0M tokens per hour. On a flat subscription this is sustainable for a solo developer; the real limit is the weekly usage cap, not money. At list price it would not be (about $26 per hour).
-- **Limits.** These are Claude tokens; the numbers file of this run holds no Codex usage. A fix branch can be smaller than a ticket, so the two sides are not the same job.
+- **Limits.** These are Claude tokens; the numbers file of this run holds no Codex usage. The later Run 6-special, where the sample job comes from, did use Codex helpers; it is not in these numbers. A fix branch can be smaller than a ticket, so the two sides are not the same job.
 
 © 2026 Piero L. S. Folly | Khi-Rho Studios | All rights reserved. Shared for grading only.

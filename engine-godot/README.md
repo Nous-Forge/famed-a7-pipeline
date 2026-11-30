@@ -1,10 +1,12 @@
-# engine-godot: the engine side of the pipeline
+# engine-godot: the engine link, from the real game
 
-This folder shows the last step of the pipeline: the game engine reads the file the agents made, with no manual reformatting.
+Two real files from FAMED. They show that Godot reads what an agent wrote, with no manual reformatting.
 
-| File | What it does |
+| File | What it is |
 |---|---|
-| `main.gd` | The Godot scene script. At start it reads the pipeline's content file with `JSON.parse_string` (line 21) and builds the fight from it: crew, cards, enemy. |
-| `combat_adapter.gd` | The combat rules in Godot. It takes that data (cards, energy, enemy moves) and runs the rounds. |
+| `rules.json` | Written by an agent in Run 6-special (2026-11-29). The job it got is in `pipeline/run/sample-job/task.txt`. It holds the rules entries of the in-game Encyclopedia. |
+| `encyclopedia.gd` | The game's Encyclopedia window script. It opens every `.json` file in the data folder (lines 82 to 84) and shows the entries. Nobody edits the agent's file by hand. |
 
-Honest note: these two scripts come from my Assignment 4 combat laboratory, where this engine link was first built. They read version 1 of the content file (`content.v1.json`). The sample in `sample-output/` is version 2, a later output of the same pipeline. The full game today uses the same idea at a larger scale: agents write Godot scripts, scenes and data files on a branch, and Godot imports them as they are.
+The chain for this one job: `task.txt` (the order) -> agent writes `rules.json` on its own branch -> checks -> merge -> `encyclopedia.gd` loads it in the game.
+
+The full game source stays private. These two files are a sample.

@@ -1,5 +1,7 @@
 # Assignment #7: Complete AI Dev Pipeline (answers in the order of the template)
 
+This is the current copy of my answers. The Classroom document was locked at hand-in, so updates are made here.
+
 ## Student and game overview
 - **Student Name:** Piero L. S. Folly
 - **Capstone Game Title:** FAMED
@@ -9,7 +11,7 @@
 - **Playable Game Link:** https://pierofolly.itch.io/famed-browser-preview (the page asks for a password; it is in my private comment on Classroom)
 
 ## Deliverable 2: Pipeline source code and engine integration
-- **Pipeline Repository Link:** this repository.
+- **Pipeline Repository Link:** this repository. The real pipeline tools are in `pipeline/`, the engine link in `engine-godot/`.
 - **Pipeline Run Video Link:** see `video/README.md`.
 - **Target Game Engine:** Godot 4 (web export).
 - **Automated Flow Description:** Each agent writes its fix as Godot scripts, scenes and data files on its own git branch of the game repository. Two checking agents review the branch. The lead agent then merges it into the game trunk, and the engine imports the files as they are, with no manual reformatting. A headless Godot run and a windowed run must pass with 0 script errors before a build folder is made.
@@ -26,7 +28,7 @@
 - **Specific Alternative:** Give each builder agent a small, fresh context for each task (the task, the files it touches, the rules), and end the agent when the task is merged. Context size drives the cost, so this cuts the largest cost line.
 
 ### Cost analysis
-- **Total Actual Run Cost:** 1,515,690,725 tokens (list price $720.99) for Run 5D-special: 27.53 hours, 150 fix branches. I run on a flat subscription, so I measure cost in tokens; the dollar figure is the list price of those tokens, not a bill. These are Claude tokens; the numbers file of this run holds no Codex usage.
+- **Total Actual Run Cost:** 1,515,690,725 tokens (list price $720.99) for Run 5D-special: 27.53 hours, 150 fix branches. I run on a flat subscription, so I measure cost in tokens; the dollar figure is the list price of those tokens, not a bill. These are Claude tokens; the numbers file of this run holds no Codex usage. The later Run 6-special did use Codex helpers; it is not in these numbers.
 - **Most Expensive Pipeline Step:** The Lead Engineer agent (generation and integration): 711.1M tokens, 56% of the run at the 22:51 cut. Second: messages between agents, 272.0M tokens (22%).
 - **Solo/Small-Team Sustainability:** About 55.0M tokens per hour and 10.1M tokens per merged item. On a flat subscription this is sustainable for a solo developer; the real limit is the weekly usage cap, not money. At list price it would not be (about $26 per hour).
 
