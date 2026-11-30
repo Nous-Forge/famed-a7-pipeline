@@ -1,0 +1,5 @@
+codex_helper: OK
+task_file: X:/FAMED/studio/v8f-chain/run-6-special/jobs/16-rules/task.txt
+elapsed_s: 584
+message_file: X:/FAMED/studio/v8f-chain/run-6-special/jobs/16-rules/16-rules.message.txt
+events_file: X:/FAMED/studio/v8f-chain/run-6-special/jobs/16-rules/16-rules.events.jsonl

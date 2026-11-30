@@ -1,4 +1,6 @@
-# Assignment 5: Goal-Oriented Coding Agent (F.A.M-E.D.)
+# pipeline/agent: the goal-oriented coding agent
+
+This is the agent runner of the pipeline. I first built it for Assignment 5, and the text below is from that assignment. In this share repo the file is `pipeline/agent/agent.py`; the paths below (`tools/a5-agent/`, `game/godot`) are the paths in my private game repo.
 
 ## 1. What the agent is
 

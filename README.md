@@ -18,6 +18,7 @@ This is a trimmed share copy. It shows the logic of my pipeline and one sample o
 |---|---|
 | `pipeline/agent/` | The agent runner (`agent.py`): it reads the design notes, scans the Godot project, picks a confirmed gap from `features.json` and writes the fix. |
 | `pipeline/content/` | The content pipeline: `run-pipeline.v2.cjs` runs the agents, `build-content.v2.cjs` builds the data file, `audit-sources.v2.cjs` checks each source, `content.schema.v1.json` is the contract. |
+| `pipeline/run/` | Scripts from the real multi-agent run: one real job as an agent gets it, the stuck check that watches agents, and the quiet Godot runner for the automated checks. |
 | `sample-output/` | `content.v2.json`: one real output of the pipeline (cards and encounters). |
 | `engine-godot/` | `combat_adapter.gd` and `main.gd`: the Godot scripts that read the pipeline content file directly (from my Assignment 4 combat laboratory, content version 1). No manual reformatting. |
 
