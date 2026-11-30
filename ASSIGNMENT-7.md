@@ -12,7 +12,7 @@
 - **Pipeline Repository Link:** this repository.
 - **Pipeline Run Video Link:** see `video/README.md`.
 - **Target Game Engine:** Godot 4 (web export).
-- **Automated Flow Description:** Each agent writes its fix as Godot scripts, scenes and data files on its own git branch of the game repository. Two checking agents review the branch. A merge script then merges it into the game trunk, and the engine imports the files as they are, with no manual reformatting. A headless Godot run and a windowed run must pass with 0 script errors before a build folder is made.
+- **Automated Flow Description:** Each agent writes its fix as Godot scripts, scenes and data files on its own git branch of the game repository. Two checking agents review the branch. The lead agent then merges it into the game trunk, and the engine imports the files as they are, with no manual reformatting. A headless Godot run and a windowed run must pass with 0 script errors before a build folder is made.
 
 ## Deliverable 3: Pipeline audit and cost analysis
 

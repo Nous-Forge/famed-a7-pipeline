@@ -17,7 +17,7 @@ This is a trimmed share copy. It shows the logic of my pipeline and one sample o
 | Folder | What it holds |
 |---|---|
 | `pipeline/agent/` | The agent runner (`agent.py`): it reads the design notes, scans the Godot project, picks a confirmed gap from `features.json` and writes the fix. |
-| `pipeline/content/` | The content pipeline: `run-pipeline.v2.cjs` runs the agents, `build-content.v2.cjs` builds the data file, `audit-sources.v2.cjs` checks each source, `content.schema.v1.json` is the contract. |
+| `pipeline/content/` | The content pipeline: `run-pipeline.v2.cjs` runs the generate, critic and repair loop, `build-content.v2.cjs` builds the data file, `audit-sources.v2.cjs` checks each source, `content.schema.v1.json` is the contract. |
 | `pipeline/run/` | Scripts from the real multi-agent run: one real job as an agent gets it, the stuck check that watches agents, and the quiet Godot runner for the automated checks. |
 | `sample-output/` | `content.v2.json`: one real output of the pipeline (cards and encounters). |
 | `engine-godot/` | `combat_adapter.gd` and `main.gd`: the Godot scripts that read the pipeline content file directly (from my Assignment 4 combat laboratory, content version 1). No manual reformatting. |
@@ -26,7 +26,7 @@ This is a trimmed share copy. It shows the logic of my pipeline and one sample o
 
 1. Generation: each agent writes its fix (Godot scripts, scenes, data) on its own git branch.
 2. Validation: two checking agents review the branch.
-3. Integration: a merge script merges the branch into the game trunk. Godot imports the files as they are.
+3. Integration: the lead agent merges the branch into the game trunk. Godot imports the files as they are.
 4. Build: a headless Godot run and a windowed run must pass with 0 script errors. Then I make the build folder.
 
 ## Pipeline audit (one page)
@@ -59,8 +59,8 @@ I measure cost in tokens. I run on flat subscriptions, so I pay almost no money 
 At the 22:51 cut, before a 30-minute recheck with many helper agents: 8,597,983 tokens per item, a cut of 5.5% (list price $3.78 per item).
 
 - **Cost-reduction change.** Before: separate builder agents did each ticket (151.1M tokens, 26.8% of the total). After: I removed the builder agents and gave the fix work to helper agents started by the lead chats, with one merge per fix branch.
-- **Most expensive step.** The Lead Engineer agent (generation and integration): 711.1M tokens, 56% of the run. Second: messages between agents, 272.0M tokens (22%).
-- **Where the tokens go.** 97% of the tokens are cache read (the model re-reads the conversation so far). Output is 0.5%.
+- **Most expensive step.** The Lead Engineer agent (generation and integration): 711.1M tokens, 56% of the run at the 22:51 cut. Second: messages between agents, 272.0M tokens (22%).
+- **Where the tokens go.** At the 22:51 cut, 97% of the tokens were cache read (the model re-reads the conversation so far). Output was 0.5%.
 - **Sustainability.** About 55.0M tokens per hour. On a flat subscription this is sustainable for a solo developer; the real limit is the weekly usage cap, not money. At list price it would not be (about $26 per hour).
 - **Limits.** These are Claude tokens; the numbers file of this run holds no Codex usage. A fix branch can be smaller than a ticket, so the two sides are not the same job.
 
