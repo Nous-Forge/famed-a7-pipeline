@@ -1,0 +1,10 @@
+{
+  "sourceStatus":"prototype comparison fixtures, not canonical rules",
+  "scenarios":[
+    {"id":"W1","mechanism":"baseline","energy":3,"handSize":5,"hpPerSeat":40,"crewHpScale":1,"pattern":[{"name":"Smash","damage":12,"target":"highest"},{"name":"Sweep","damage":5,"target":"all"},{"name":"Roar guard","block":10,"target":"all"}]},
+    {"id":"W2","mechanism":"telegraph-block timing: alternate heavy single hit and guard","energy":3,"handSize":5,"hpPerSeat":40,"crewHpScale":1,"pattern":[{"name":"Charged Smash","damage":22,"target":"lowest"},{"name":"Recover Guard","block":18,"target":"all"}]},
+    {"id":"W3","mechanism":"attrition: frequent all-crew damage favors area defence and healing","energy":3,"handSize":5,"hpPerSeat":40,"crewHpScale":1,"pattern":[{"name":"Crypt Tremor","damage":8,"target":"all"},{"name":"Splinter Sweep","damage":6,"target":"all"}]},
+    {"id":"W4","mechanism":"resource scarcity: two energy and smaller hands favor cheap plays","energy":2,"handSize":4,"hpPerSeat":30,"crewHpScale":1,"pattern":[{"name":"Pressure","damage":8,"target":"random"},{"name":"Brace","block":6,"target":"all"}]},
+    {"id":"W5","mechanism":"rescue pressure: reduced starting crew health and lowest-health targeting","energy":3,"handSize":5,"hpPerSeat":35,"crewHpScale":0.65,"pattern":[{"name":"Hunt the Wounded","damage":11,"target":"lowest"},{"name":"Table Sweep","damage":4,"target":"all"}]}
+  ]
+}

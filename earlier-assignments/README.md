@@ -14,3 +14,5 @@ They come from earlier work, outside the Assignment 7 cost measurements.
 These folders share selected files.
 They need other parts of my private project to run.
 The [current engine guide](../engine-godot/README.md) covers the Assignment 7 sample.
+
+I ran each sample on my PC: [see which samples run and the command for each](RUN-CHECK.md).

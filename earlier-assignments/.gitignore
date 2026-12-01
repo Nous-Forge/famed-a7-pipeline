@@ -1,0 +1,6 @@
+a4-content-pipeline/runs-v2/
+a5-coding-agent/out/
+*.log
+.godot/
+*.uid
+DESIGN-DECISIONS.md
