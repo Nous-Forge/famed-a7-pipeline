@@ -18,6 +18,14 @@ Several AI agents plan work, write changes, review code, and prepare game builds
 My process requires agents to make, review, and join each fix, then test it in Godot (my game engine).
 I play each build myself.
 
+## How I watch the pipeline
+
+![My studio board: the latest run, what is still open, and the tokens each run used](pipeline/studio-board.png)
+
+This is the board I open each day. It shows the latest run in a few lines and what I still have to check myself.
+The bars show how many tokens (pieces of text the AI reads and writes) each run used.
+The board is private; this picture is from November 30.
+
 ## How one fix moves through it
 
 1. An agent writes the change: [see four changed game scripts](one-fix-start-to-end/run5d/01-fix-commit.txt).
