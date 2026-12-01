@@ -1,7 +1,7 @@
 # Pipeline run video
 
 - Long video (29 minutes): https://youtu.be/HvgavfhWPM4
-- Short video (12 minutes): [added here when the upload is done]
+- Short video (12 minutes): https://youtu.be/08XPfWdkOYE
 
 The video shows the pipeline at work: a change request, the agents that do it, the automated Godot checks and the result in the game.
 
