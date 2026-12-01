@@ -18,6 +18,13 @@ Several AI agents plan work, write changes, review code, and prepare game builds
 My process requires agents to make, review, and join each fix, then test it in Godot (my game engine).
 I play each build myself.
 
+## The eight stages of one job
+
+![The eight stages one job passes: order, agent, message, check, merge, build, cost count, close-out](pipeline/job-flow.png)
+
+Each job passes these eight stages, from my order to the close-out (the end-of-day wrap).
+The five steps below show one real fix on that path.
+
 ## How I watch the pipeline
 
 ![My studio board: the latest run, what is still open, and the tokens each run used](pipeline/studio-board.png)
