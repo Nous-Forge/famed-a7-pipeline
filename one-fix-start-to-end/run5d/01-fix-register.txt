@@ -1,0 +1,34 @@
+> Updated 2026-11-28 23:02 PT after Mars Auditor fault list 22:59: merges to 00e5818a 22:59 added.
+
+# Fixes of 2026-11-28 (PT), branch v8f-trap/responses
+
+Sources (codes in the "source" column):
+- `S:N` = line N of X:/FAMED/studio/v8f-chain/status.txt (the 11-28 lines are 400-530).
+- `G` = `git log v8f-trap/responses --since="2026-11-28 00:00 -0800"`, with TZ=America/Los_Angeles (times are PT).
+- `BH3` = bughunt-3639087d.md. `BHR` = bughunt-reporter-2026-11-28.md (R rows). `BHR-LE` = the Lead Engineer answers in BHR, 21:50.
+- `B` = folder listing of X:/FAMED/builds/pc.
+- Merge time = PT commit time of the merge in G. "direct" = a commit on responses with no merge.
+- Note: S lines 400-443 give times about 1 h later than G for the same merge (example: gaps merge b85ba66d is 10:33 in G and 11:27 in S:435). I use the G time in the merge column.
+- Train commit = second parent of the merge commit (the tip of the train at merge). Trains merged more than once have one row per round.
+
+## 1. Table of trains
+
+| train | rows (R numbers) | what it fixes (12 words or fewer) | train commit | merge commit, PT | state | source |
+[... 161 lines cut ...]
+| labinner | none | Lab split bars, inspector pane, movable modules | 073b619b | 144f6f12 18:00 | merged | G, S:496, S:499 |
+| (direct) readme | none | README zip text removed | 0ad79a3f | direct 18:01 | merged | G, S:499 |
+| fixflaps | none | Piles never overlap; Field Adjust undo; WAIT ghost text | 1f219295 (fix 8664ec2a) | 93efef05 18:30 | merged | G, S:500, S:501 |
+| fix25d | none | Crack arrow one tile; check pop-up clear; sleeper marks | 72bad95f | direct 18:28 (S:501 says merged) | merged | G, S:500, S:501 |
+| fixvis | none | Solid check pop-up back; view bar clear; END TURN fits | 82b04036 | 3639087d 18:57 | merged | G, S:502 |
+| uibits | B8 | Burden icon over hero on burden hit | e4983ea5 (gate fix 6d9a5b27) | cbe36217 21:47 | merged; B6 already present | G, S:485, S:503 |
+| openitems | none | No code change: 4 open items checked, hex plan written | 3639087d | none | no merge needed (no code) | S:504 |
+[... 35 lines cut ...]
+| godot-v8f-trap-4116b13b | 4116b13b | 15:27 | 0 conflicts, 0 errors | B, S:480 |
+| godot-v8f-trap-a316551d | a316551d | 15:56 | gate 0 SCRIPT ERROR | B, S:497 |
+| godot-v8f-trap-ed13c7da | ed13c7da | 16:00 | gate 0 SCRIPT ERROR | B, S:498 |
+| godot-v8f-trap-0ad79a3f | 0ad79a3f | 18:02 | install PASS; 5 faults found in proof | B, S:499, S:500 |
+| godot-v8f-trap-72bad95f | 72bad95f | 18:30 | unknown | B |
+| godot-v8f-trap-93efef05 | 93efef05 | 18:31 | install PASS | B, S:501 |
+| godot-v8f-trap-3639087d | 3639087d | 18:59 | gate 0 errors; install PASS | B, S:502 |
+| godot-v8f-trap-fbeacc96 | fbeacc96 | 22:41 | gate 0 errors; install PASS | B, S:523 |
+[... 62 lines cut ...]

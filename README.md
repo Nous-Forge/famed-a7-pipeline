@@ -1,67 +1,75 @@
-# FAMED: AI dev pipeline (MAIGD Assignment 7)
+# FAMED: Assignment 7
+My game and the AI development process I built for "Complete AI Dev Pipeline."
 
-Student: Piero L. S. Folly. Game: FAMED. Engine: Godot 4 (web export).
+## Play the game
 
-## Play the game (no install)
+1. Open [FAMED in your browser](https://pierofolly.itch.io/famed-browser-preview).
+2. Enter the password from my private Classroom comment.
+3. Click **Run game**.
 
-1. Open https://pierofolly.itch.io/famed-browser-preview
-2. Type the password from my private comment on Google Classroom.
-3. Click "Run game". It plays in the browser.
+## Watch the pipeline run
 
-Pipeline run video: see `video/README.md`. All template answers in order: `ASSIGNMENT-7.md`.
+[Watch the longer video, 29 minutes](https://youtu.be/HvgavfhWPM4), or [the shorter video, 12 minutes](https://youtu.be/08XPfWdkOYE).
 
-## What is in this repo
+## What the pipeline is
 
-This is a trimmed share copy of my real pipeline: a studio of AI agents that builds FAMED. The full game source and my full studio repo stay private, because the project existed before this class and continues after it.
+I am one person making a game.
+Several AI agents plan work, write changes, review code, and prepare game builds (versions ready to play).
+My process requires agents to make, review, and join each fix, then test it in Godot (my game engine).
+I play each build myself.
 
-| Folder | What it holds |
+## How one fix moves through it
+
+1. An agent writes the change: [see four changed game scripts](one-fix-start-to-end/run5d/01-fix-commit.txt).
+2. Two agents review it: [see which review records I kept](one-fix-start-to-end/SEARCH-AND-GAPS.txt).
+3. The change joins the game: [see the saved game version](one-fix-start-to-end/run5d/03-trunk-commit.txt).
+4. Godot reads the files: [see the comparison showing unchanged code](one-fix-start-to-end/run5d/04-identical-blobs.txt).
+5. Godot tests the game before packaging: [see the test results and build notes](one-fix-start-to-end/run5d/05-build-notes.md).
+
+## Where to find each graded part
+
+| What the assignment asks | Where to look |
 |---|---|
-| `pipeline/` | Real tools of the pipeline: one real job as an agent gets it, the stuck check, the Godot check runner, the message system between agents, the context and handoff tools, the ticket sweep and a token counter. See `pipeline/README.md`. |
-| `engine-godot/` | The engine link, from the real game: a data file an agent wrote (`rules.json`) and the game script that loads it as it is (`encyclopedia.gd`). |
-| `earlier-assignments/` | Not the measured pipeline. The Assignment 4 and 5 steps it grew from. |
-| `ASSIGNMENT-7.md` | All answers of the assignment template, in order. Same text as the Google Doc handed in on Classroom. |
-| `video/` | The link to the pipeline run video. |
+| Playable game | Browser link above |
+| Pipeline code and demonstration | [Scripts and their jobs](pipeline/README.md); videos above |
+| Connection to the engine | [Game data, the code that reads it, and a small project you can run](engine-godot/README.md) |
+| Cost analysis | Table below; [detailed measurements](pipeline/cost/NUMBERS.md) |
+| Reflection on the process | Changes and limits below; [my handed-in answers](ASSIGNMENT-7.md) |
+| One fix from start to end | [Five steps with saved records](one-fix-start-to-end/README.md) |
 
-## Automated flow
+## What it cost
 
-1. Generation: each agent writes its fix (Godot scripts, scenes, data) on its own git branch.
-2. Validation: two checking agents review the branch.
-3. Integration: the lead agent merges the branch into the game trunk. Godot imports the files as they are.
-4. Build: a headless Godot run and a windowed run must pass with 0 script errors. Then I make the build folder.
+A token is a text piece; dollars show list prices (published rates), while I pay a flat subscription.
 
-## Pipeline audit (one page)
-
-**What the pipeline produced.** 150 fix branches merged into the game in Run 5D-special (2026-11-28 00:28 to 2026-11-29 03:59 PT), after 62 tickets in the three runs before it. Each one is a code, scene or data change in the playable build.
-
-**Manual steps that remain.**
-1. I play each new build myself before it goes out. My play wins over a code check.
-2. I push a build to itch.io by hand with butler.
-
-**What would remove them.** An automated play test (an agent plays the web build, takes screenshots at fixed points and compares them with approved pictures) and a release script that runs butler when all gates pass. I keep step 1 by choice: the look and feel needs a human eye.
-
-**One architecture decision I would change.** Long-lived agents with one large shared context. In the 22:51 cut of the run, 97% of all tokens were cache read (the model re-reads the conversation so far). The Lead Engineer agent alone used 711.1M tokens (56%).
-
-**The alternative.** Give each builder agent a small, fresh context for each task (the task, the files it touches, the rules) and end the agent when the task is merged.
-
-## Cost analysis (real run, not a hypothesis)
-
-I measure cost in tokens. I run on flat subscriptions, so I pay almost no money per run. Dollar figures in parentheses are the list price of the same tokens, for reference only.
-
-| Measure | Before: Runs 5C-A, B, C (builder agents) | After: Run 5D-special (helper agents) | Change |
-|---|---|---|---|
-| Items done | 62 tickets | 150 fix branches | |
-| Total tokens | 563,947,267 | 1,515,690,725 | |
-| Tokens per item | 9,095,923 | 10,104,605 | +11.1% |
-| Tokens per hour | 36.4M | 55.0M | |
+| Measure | Before: November 25 and 26 | After: November 28 and 29 | Change |
+|---|---:|---:|---:|
+| Items | 62 jobs | 150 separate code changes | Different item sizes |
+| Tokens | 563,947,267 | 1,515,690,725 | |
+| Tokens per item | 9,095,924 | 10,104,605 | +11.1% |
+| Tokens per hour | 36.4M | 55.1M | |
 | Items per hour | 4.00 | 5.45 | +36% |
-| (List price, reference only) | ($317.32; $5.12 per item) | ($720.99; $4.81 per item) | (-6.1% per item) |
+| List price | $317.32 | $720.99 | |
+| List price per item | $5.12 | $4.81 | -6.1% |
 
-At the 22:51 cut, before a 30-minute recheck with many helper agents: 8,597,983 tokens per item, a cut of 5.5% (list price $3.78 per item).
+M means million.
+I replaced separate coding workers with agents that the planning agents start for one job.
+The later run lasted 27.53 hours.
+The detailed measurements explain the earlier totals and counting times.
 
-- **Cost-reduction change.** Before: separate builder agents did each ticket (151.1M tokens, 26.8% of the total). After: I removed the builder agents and gave the fix work to helper agents started by the lead chats, with one merge per fix branch.
-- **Most expensive step.** The Lead Engineer agent (generation and integration): 711.1M tokens, 56% of the run at the 22:51 cut. Second: messages between agents, 272.0M tokens (22%).
-- **Where the tokens go.** At the 22:51 cut, 97% of the tokens were cache read (the model re-reads the conversation so far). Output was 0.5%.
-- **Sustainability.** About 55.0M tokens per hour. On a flat subscription this is sustainable for a solo developer; the real limit is the weekly usage cap, not money. At list price it would not be (about $26 per hour).
-- **Limits.** These are Claude tokens; the numbers file of this run holds no Codex usage. The later Run 6-special, where the sample job comes from, did use Codex helpers; it is not in these numbers. A fix branch can be smaller than a ticket, so the two sides are not the same job.
+## What I would change and what is still manual
+
+I would give each coding agent a fresh conversation with only its task, files, and rules.
+This would reduce how much earlier text it reads again.
+I still play each build and upload it myself.
+I would automate play checks and uploads while keeping my own play review.
+
+## Limits
+
+This repo is a sample of my private project. It follows one fix from start to end.
+For that fix I kept the code change, the saved game version and the test results. I did not keep the job text or the two review notes.
+The engine sample comes from a later run than the one I measured for cost. In that run the agents shared one copy of the code.
+The cost numbers count one AI service. The later run also used a second one. Two numbers in my handed-in answers round slightly differently from the table above.
+
+After hand-in I made this repo easier to read and added a sample that runs. My answers in the assignment file did not change.
 
 © 2026 Piero L. S. Folly | Khi-Rho Studios | All rights reserved. Shared for grading only.

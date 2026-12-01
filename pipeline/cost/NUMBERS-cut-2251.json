@@ -1,0 +1,663 @@
+{
+ "runs": {
+  "5ca": {
+   "name": "Run 5C-A",
+   "window": "11-25 17:31 to 20:15",
+   "hours": 2.73,
+   "builders": 45856007,
+   "builders_raw": 49058636,
+   "builder_runs": 34,
+   "chats": 122858231,
+   "helpers": 33558994,
+   "turns": 89299237,
+   "total": 168714238,
+   "turn_share": 0.5292928330091501,
+   "helper_share": 0.19891026624557911,
+   "builder_share": 0.27179690074527085,
+   "per_hour": 61800087.179487176,
+   "items": 20,
+   "item_word": "tickets done",
+   "per_item": 8435711.9,
+   "usd": 80.11,
+   "calls": 1118,
+   "kinds": {
+    "bg": 13602036,
+    "cron": 4300293,
+    "helper": 33558994,
+    "hook": 10400178,
+    "owner": 15437984,
+    "peer": 38983437,
+    "redo": 984317,
+    "sched": 1385050,
+    "timer-wake": 4205942
+   },
+   "roles": [
+    [
+     "[Terra] Studio Auditor",
+     40815112
+    ],
+    [
+     "[Fable] Reporter",
+     36165743
+    ],
+    [
+     "[Terra] Lead Engineer",
+     34373165
+    ],
+    [
+     "[Terra] Lead Web D",
+     8987642
+    ],
+    [
+     "[Terra] Claude Runner",
+     810507
+    ],
+    [
+     "[Terra] [Auditor] ⏰ Run 5C check wake (:21, :51)",
+     632964
+    ],
+    [
+     "[Terra] [Lead Eng] 🩺 Run 5C-A health script (:13, :43)",
+     426781
+    ],
+    [
+     "[Terra] Studio Manager",
+     321012
+    ],
+    [
+     "[Terra] [Auditor] ⏰ Run 5C check wake (:23, :53)",
+     162768
+    ],
+    [
+     "[Terra] [Lead Eng] ⏰ Run 5C check wake (:13, :43)",
+     162537
+    ]
+   ],
+   "role_kind": {
+    "[Fable] Reporter | bg": 4641793,
+    "[Fable] Reporter | helper": 11288968,
+    "[Fable] Reporter | hook": 1650688,
+    "[Fable] Reporter | owner": 9603877,
+    "[Fable] Reporter | peer": 8428489,
+    "[Fable] Reporter | redo": 551928,
+    "[Terra] Claude Runner | owner": 281898,
+    "[Terra] Claude Runner | peer": 528609,
+    "[Terra] Lead Engineer | bg": 6632974,
+    "[Terra] Lead Engineer | helper": 9283399,
+    "[Terra] Lead Engineer | hook": 1520428,
+    "[Terra] Lead Engineer | owner": 1546011,
+    "[Terra] Lead Engineer | peer": 14539877,
+    "[Terra] Lead Engineer | timer-wake": 850476,
+    "[Terra] Lead Web D | cron": 4300293,
+    "[Terra] Lead Web D | hook": 2318992,
+    "[Terra] Lead Web D | owner": 989740,
+    "[Terra] Lead Web D | peer": 946228,
+    "[Terra] Lead Web D | redo": 432389,
+    "[Terra] Studio Auditor | bg": 2327269,
+    "[Terra] Studio Auditor | helper": 12986627,
+    "[Terra] Studio Auditor | hook": 4910070,
+    "[Terra] Studio Auditor | owner": 3016458,
+    "[Terra] Studio Auditor | peer": 14219222,
+    "[Terra] Studio Auditor | timer-wake": 3355466,
+    "[Terra] Studio Manager | peer": 321012,
+    "[Terra] [Auditor] ⏰ Run 5C check wake (:21, :51) | sched": 632964,
+    "[Terra] [Auditor] ⏰ Run 5C check wake (:23, :53) | sched": 162768,
+    "[Terra] [Lead Eng] ⏰ Run 5C check wake (:13, :43) | sched": 162537,
+    "[Terra] [Lead Eng] 🩺 Run 5C-A health script (:13, :43) | sched": 426781
+   },
+   "count_b": 122858231,
+   "b_total": 122858231,
+   "count_a": 122805153,
+   "b_cache_read": 119152061,
+   "b_cache_write": 3128089,
+   "b_input": 2322,
+   "b_output": 575759,
+   "b_helper": 33558994,
+   "b_main": 89299237
+  },
+  "5cb": {
+   "name": "Run 5C-B",
+   "window": "11-26 01:35 to 03:03",
+   "hours": 1.47,
+   "builders": 44252371,
+   "builders_raw": 86109415,
+   "builder_runs": 68,
+   "chats": 103342065,
+   "helpers": 17265495,
+   "turns": 86076570,
+   "total": 147594436,
+   "turn_share": 0.5831965779523016,
+   "helper_share": 0.1169793080817762,
+   "builder_share": 0.2998241139659221,
+   "per_hour": 100404378.23129252,
+   "items": 24,
+   "item_word": "tickets done",
+   "per_item": 6149768.166666667,
+   "usd": 101.74,
+   "calls": 797,
+   "kinds": {
+    "bg": 11483767,
+    "helper": 17265495,
+    "hook": 7407734,
+    "owner": 22386809,
+    "peer": 37416670,
+    "sched": 4466172,
+    "timer-wake": 2915418
+   },
+   "roles": [
+    [
+     "[Fable] Reporter",
+     41019967
+    ],
+    [
+     "[Terra] Lead Engineer",
+     29918778
+    ],
+    [
+     "[Terra] Studio Auditor",
+     22760335
+    ],
+    [
+     "[Terra] Studio Manager",
+     5014806
+    ],
+    [
+     "[Terra] [Auditor] ⏱️ Run 5C-B check of the Lead Eng (10 min, 5 after)",
+     1645848
+    ],
+    [
+     "[Terra] [Lead Eng] ⏱️ Run 5C-B wake (10 min)",
+     1405028
+    ],
+    [
+     "[Fable] [Reporter] ⏱️ Run 5C-B job-done read (20 min)",
+     1090442
+    ],
+    [
+     "[Terra] [Manager] ⏱️ Run 5C-B stall check (30 min)",
+     324854
+    ],
+    [
+     "[Terra] Claude Runner",
+     162007
+    ]
+   ],
+   "role_kind": {
+    "[Fable] Reporter | bg": 4847809,
+    "[Fable] Reporter | helper": 4178351,
+    "[Fable] Reporter | hook": 2727317,
+    "[Fable] Reporter | owner": 20263827,
+    "[Fable] Reporter | peer": 9002663,
+    "[Fable] [Reporter] ⏱️ Run 5C-B job-done read (20 min) | sched": 1090442,
+    "[Terra] Claude Runner | peer": 162007,
+    "[Terra] Lead Engineer | bg": 2616908,
+    "[Terra] Lead Engineer | helper": 13087144,
+    "[Terra] Lead Engineer | hook": 1295841,
+    "[Terra] Lead Engineer | peer": 10003467,
+    "[Terra] Lead Engineer | timer-wake": 2915418,
+    "[Terra] Studio Auditor | bg": 311110,
+    "[Terra] Studio Auditor | hook": 3019364,
+    "[Terra] Studio Auditor | owner": 2122982,
+    "[Terra] Studio Auditor | peer": 17306879,
+    "[Terra] Studio Manager | bg": 3707940,
+    "[Terra] Studio Manager | hook": 365212,
+    "[Terra] Studio Manager | peer": 941654,
+    "[Terra] [Auditor] ⏱️ Run 5C-B check of the Lead Eng (10 min, 5 after) | sched": 1645848,
+    "[Terra] [Lead Eng] ⏱️ Run 5C-B wake (10 min) | sched": 1405028,
+    "[Terra] [Manager] ⏱️ Run 5C-B stall check (30 min) | sched": 324854
+   },
+   "count_b": 103342065,
+   "b_total": 103342065,
+   "count_a": 103102632,
+   "b_cache_read": 100955033,
+   "b_cache_write": 1956915,
+   "b_input": 1698,
+   "b_output": 428419,
+   "b_helper": 17265495,
+   "b_main": 86076570
+  },
+  "5cc": {
+   "name": "Run 5C-C",
+   "window": "11-26 03:40 to 14:58",
+   "hours": 11.3,
+   "builders": 61017092,
+   "builders_raw": 97009240,
+   "builder_runs": 47,
+   "chats": 186621501,
+   "helpers": 4614219,
+   "turns": 182007282,
+   "total": 247638593,
+   "turn_share": 0.7349713943819735,
+   "helper_share": 0.01863287520778314,
+   "builder_share": 0.24639573041024346,
+   "per_hour": 21914919.73451327,
+   "items": 18,
+   "item_word": "tickets done",
+   "per_item": 13757699.611111112,
+   "usd": 135.47,
+   "calls": 1620,
+   "kinds": {
+    "bg": 14104590,
+    "helper": 4614219,
+    "hook": 20833127,
+    "owner": 28298296,
+    "peer": 73317134,
+    "redo": 552447,
+    "sched": 16708798,
+    "timer-wake": 28192890
+   },
+   "roles": [
+    [
+     "[Terra] Lead Engineer",
+     73328734
+    ],
+    [
+     "[Terra] Studio Auditor",
+     45653964
+    ],
+    [
+     "[Fable] Reporter",
+     44861327
+    ],
+    [
+     "[Terra] [Lead Eng] ⏱️ Run wake (15 min, night slow mode)",
+     6813777
+    ],
+    [
+     "[Terra] Studio Manager",
+     5688359
+    ],
+    [
+     "[Fable] [Reporter] ⏱️ Run job-done read (30 min)",
+     4180436
+    ],
+    [
+     "[Terra] [Auditor] ⏱️ Run check of the Lead Eng (30 min, 5 after its wake)",
+     3607734
+    ],
+    [
+     "[Terra] [Manager] ⏱️ Run 5C-B stall check (30 min)",
+     2106851
+    ],
+    [
+     "[Terra] Claude Runner",
+     380319
+    ]
+   ],
+   "role_kind": {
+    "[Fable] Reporter | bg": 1438103,
+    "[Fable] Reporter | helper": 190753,
+    "[Fable] Reporter | hook": 3859872,
+    "[Fable] Reporter | owner": 26710155,
+    "[Fable] Reporter | peer": 12109997,
+    "[Fable] Reporter | redo": 552447,
+    "[Fable] [Reporter] ⏱️ Run job-done read (30 min) | sched": 4180436,
+    "[Terra] Claude Runner | peer": 380319,
+    "[Terra] Lead Engineer | bg": 5607797,
+    "[Terra] Lead Engineer | helper": 4423466,
+    "[Terra] Lead Engineer | hook": 9127031,
+    "[Terra] Lead Engineer | owner": 1588141,
+    "[Terra] Lead Engineer | peer": 24389409,
+    "[Terra] Lead Engineer | timer-wake": 28192890,
+    "[Terra] Studio Auditor | bg": 5799803,
+    "[Terra] Studio Auditor | hook": 7542087,
+    "[Terra] Studio Auditor | peer": 32312074,
+    "[Terra] Studio Manager | bg": 1258887,
+    "[Terra] Studio Manager | hook": 304137,
+    "[Terra] Studio Manager | peer": 4125335,
+    "[Terra] [Auditor] ⏱️ Run check of the Lead Eng (30 min, 5 after its wake) | sched": 3607734,
+    "[Terra] [Lead Eng] ⏱️ Run wake (15 min, night slow mode) | sched": 6813777,
+    "[Terra] [Manager] ⏱️ Run 5C-B stall check (30 min) | sched": 2106851
+   },
+   "count_b": 186621501,
+   "b_total": 186621501,
+   "count_a": 186621501,
+   "b_cache_read": 181084672,
+   "b_cache_write": 4895467,
+   "b_input": 3474,
+   "b_output": 637888,
+   "b_helper": 4614219,
+   "b_main": 182007282
+  },
+  "btw": {
+   "name": "Between runs",
+   "window": "11-26 14:58 to 11-28 00:28",
+   "hours": 33.5,
+   "builders": 0,
+   "builders_raw": 0,
+   "builder_runs": 0,
+   "chats": 468042900,
+   "helpers": 55719989,
+   "turns": 412322911,
+   "total": 468042900,
+   "turn_share": 0.8809511072596123,
+   "helper_share": 0.11904889274038769,
+   "builder_share": 0.0,
+   "per_hour": 13971429.850746268,
+   "items": null,
+   "item_word": "",
+   "per_item": null,
+   "usd": 207.22,
+   "calls": 2827,
+   "kinds": {
+    "bg": 64738665,
+    "cron": 14157399,
+    "helper": 55719989,
+    "hook": 58340857,
+    "owner": 63162442,
+    "peer": 206594576,
+    "redo": 2106459,
+    "sched": 3222513
+   },
+   "roles": [
+    [
+     "[Terra] Lead Web D",
+     134665660
+    ],
+    [
+     "[Fable] Reporter",
+     133692746
+    ],
+    [
+     "[Terra] Studio Auditor",
+     66349629
+    ],
+    [
+     "[Mars] Auditor v2",
+     21241520
+    ],
+    [
+     "[Mars Studio] Machine Holy Spirit",
+     17266912
+    ],
+    [
+     "[Mars] Reporter",
+     16866611
+    ],
+    [
+     "[Terra] Studio Manager",
+     15752836
+    ],
+    [
+     "[Terra] Lead Engineer",
+     13029651
+    ],
+    [
+     "PC Cleanup (DREADTOP)",
+     10250875
+    ],
+    [
+     "[Mars] Lead Engineer",
+     7582019
+    ],
+    [
+     "[Mars] Lead Web D",
+     6037265
+    ],
+    [
+     "[Mars] Manager",
+     5623788
+    ]
+   ],
+   "role_kind": {
+    "PC Cleanup (DREADTOP) | bg": 5002580,
+    "PC Cleanup (DREADTOP) | owner": 156353,
+    "PC Cleanup (DREADTOP) | peer": 5091942,
+    "Wrap 11-27 Mars stall wake | sched": 82338,
+    "[Fable] Reporter | bg": 13428904,
+    "[Fable] Reporter | cron": 3568906,
+    "[Fable] Reporter | helper": 28544347,
+    "[Fable] Reporter | hook": 4670217,
+    "[Fable] Reporter | owner": 52490061,
+    "[Fable] Reporter | peer": 30284874,
+    "[Fable] Reporter | redo": 705437,
+    "[Fable] [Reporter] ⏱️ Wrap backup wake (20 min, ends 23:25) | sched": 103696,
+    "[Fable] [Reporter] ⏱️ Wrap clock: checks 22:25, 22:55, end 23:25 (10 min, ends 23:40) | sched": 897116,
+    "[Mars Studio] Machine Holy Spirit | bg": 1671931,
+    "[Mars Studio] Machine Holy Spirit | cron": 2752712,
+    "[Mars Studio] Machine Holy Spirit | hook": 2329344,
+    "[Mars Studio] Machine Holy Spirit | owner": 1795433,
+    "[Mars Studio] Machine Holy Spirit | peer": 8259102,
+    "[Mars Studio] Machine Holy Spirit | redo": 458390,
+    "[Mars] Auditor v2 | bg": 11148392,
+    "[Mars] Auditor v2 | hook": 1897620,
+    "[Mars] Auditor v2 | owner": 47213,
+    "[Mars] Auditor v2 | peer": 7763021,
+    "[Mars] Auditor v2 | redo": 385274,
+    "[Mars] Claude Runner | hook": 1394647,
+    "[Mars] Claude Runner | owner": 1237672,
+    "[Mars] Claude Runner | peer": 1837575,
+    "[Mars] Lead Designer | bg": 1173491,
+    "[Mars] Lead Designer | hook": 574642,
+    "[Mars] Lead Designer | owner": 489183,
+    "[Mars] Lead Designer | peer": 1240317,
+    "[Mars] Lead Engineer | hook": 1902137,
+    "[Mars] Lead Engineer | owner": 1428536,
+    "[Mars] Lead Engineer | peer": 4251346,
+    "[Mars] Lead Web D | bg": 445649,
+    "[Mars] Lead Web D | hook": 827557,
+    "[Mars] Lead Web D | owner": 315460,
+    "[Mars] Lead Web D | peer": 4448599,
+    "[Mars] Manager | bg": 505430,
+    "[Mars] Manager | hook": 1511702,
+    "[Mars] Manager | owner": 1027627,
+    "[Mars] Manager | peer": 2021671,
+    "[Mars] Manager | redo": 557358,
+    "[Mars] Reporter | bg": 4769160,
+    "[Mars] Reporter | hook": 3117621,
+    "[Mars] Reporter | owner": 1240126,
+    "[Mars] Reporter | peer": 7739704,
+    "[Terra] Claude Runner | cron": 1387956,
+    "[Terra] Claude Runner | hook": 555274,
+    "[Terra] Claude Runner | owner": 166485,
+    "[Terra] Claude Runner | peer": 2805991,
+    "[Terra] Lead Designer | hook": 422133,
+    "[Terra] Lead Designer | owner": 224740,
+    "[Terra] Lead Designer | peer": 2950769,
+    "[Terra] Lead Engineer | bg": 626402,
+    "[Terra] Lead Engineer | hook": 1622193,
+    "[Terra] Lead Engineer | owner": 740998,
+    "[Terra] Lead Engineer | peer": 10040058,
+    "[Terra] Lead Web D | bg": 20811197,
+    "[Terra] Lead Web D | helper": 17535240,
+    "[Terra] Lead Web D | hook": 30464490,
+    "[Terra] Lead Web D | peer": 65854733,
+    "[Terra] Studio Auditor | bg": 5155529,
+    "[Terra] Studio Auditor | cron": 4963896,
+    "[Terra] Studio Auditor | helper": 9640402,
+    "[Terra] Studio Auditor | hook": 4824697,
+    "[Terra] Studio Auditor | owner": 1303588,
+    "[Terra] Studio Auditor | peer": 40461517,
+    "[Terra] Studio Manager | cron": 1483929,
+    "[Terra] Studio Manager | hook": 2226583,
+    "[Terra] Studio Manager | owner": 498967,
+    "[Terra] Studio Manager | peer": 11543357,
+    "[Terra] [Wrap] ⏱️ Stall wake + clear redo (5 min, ends 23:35) | sched": 2027166,
+    "[Terra] [Wrap] ⏱️ Stall wake for job chats (10 min, ends 23:35) | sched": 112197
+   },
+   "count_b": 468042900,
+   "b_total": 468042900,
+   "count_a": 468042900,
+   "b_cache_read": 454017733,
+   "b_cache_write": 12067662,
+   "b_input": 5750,
+   "b_output": 1951755,
+   "b_helper": 55719989,
+   "b_main": 412322911
+  },
+  "d": {
+   "name": "Run-D-especial",
+   "window": "11-28 00:28 to 22:51",
+   "hours": 22.38,
+   "builders": 0,
+   "builders_raw": 0,
+   "builder_runs": 0,
+   "chats": 1263903541,
+   "helpers": 489185164,
+   "turns": 774718377,
+   "total": 1263903541,
+   "turn_share": 0.6129568846583364,
+   "helper_share": 0.3870431153416636,
+   "builder_share": 0.0,
+   "per_hour": 56474689.05272565,
+   "items": 147,
+   "item_word": "fix branches merged",
+   "per_item": 8597983.272108844,
+   "usd": 555.97,
+   "calls": 9220,
+   "kinds": {
+    "bg": 159695143,
+    "cron": 405076,
+    "helper": 489185164,
+    "hook": 75317409,
+    "owner": 264999131,
+    "peer": 271970604,
+    "redo": 2109529,
+    "sched": 221485
+   },
+   "roles": [
+    [
+     "[Terra] Lead Engineer",
+     711130790
+    ],
+    [
+     "[Fable] Reporter",
+     197365492
+    ],
+    [
+     "[Terra] Studio Auditor",
+     99670078
+    ],
+    [
+     "[Mars] Lead Engineer",
+     62747936
+    ],
+    [
+     "[Terra] Lead Web D",
+     45365105
+    ],
+    [
+     "[Mars] Lead Designer",
+     33797345
+    ],
+    [
+     "[Mars] Auditor v2",
+     22447939
+    ],
+    [
+     "[Mars] Lead Web D",
+     19702043
+    ],
+    [
+     "[Terra] Studio Manager",
+     19024491
+    ],
+    [
+     "[Mars] Manager",
+     16744365
+    ],
+    [
+     "[Mars Studio] Machine Holy Spirit",
+     13283060
+    ],
+    [
+     "[Mars] Claude Runner",
+     12476610
+    ]
+   ],
+   "role_kind": {
+    "PC Cleanup (DREADTOP) | bg": 2083302,
+    "PC Cleanup (DREADTOP) | owner": 3221352,
+    "PC Cleanup (DREADTOP) | peer": 1043201,
+    "[Fable] Reporter | bg": 15384841,
+    "[Fable] Reporter | helper": 58824491,
+    "[Fable] Reporter | hook": 11805302,
+    "[Fable] Reporter | owner": 52804161,
+    "[Fable] Reporter | peer": 57752564,
+    "[Fable] Reporter | redo": 794133,
+    "[Mars Studio] Machine Holy Spirit | bg": 2328345,
+    "[Mars Studio] Machine Holy Spirit | hook": 1120872,
+    "[Mars Studio] Machine Holy Spirit | owner": 1468039,
+    "[Mars Studio] Machine Holy Spirit | peer": 8365804,
+    "[Mars] Auditor v2 | bg": 3200683,
+    "[Mars] Auditor v2 | hook": 2357373,
+    "[Mars] Auditor v2 | owner": 1792423,
+    "[Mars] Auditor v2 | peer": 15097460,
+    "[Mars] Claude Runner | bg": 2847546,
+    "[Mars] Claude Runner | hook": 1496176,
+    "[Mars] Claude Runner | owner": 1974450,
+    "[Mars] Claude Runner | peer": 6158438,
+    "[Mars] Lead Designer | hook": 3663922,
+    "[Mars] Lead Designer | owner": 17963895,
+    "[Mars] Lead Designer | peer": 12169528,
+    "[Mars] Lead Engineer | bg": 3688817,
+    "[Mars] Lead Engineer | helper": 37741130,
+    "[Mars] Lead Engineer | hook": 1793153,
+    "[Mars] Lead Engineer | owner": 370271,
+    "[Mars] Lead Engineer | peer": 19154565,
+    "[Mars] Lead Web D | bg": 1261436,
+    "[Mars] Lead Web D | helper": 6565092,
+    "[Mars] Lead Web D | hook": 947663,
+    "[Mars] Lead Web D | owner": 2486044,
+    "[Mars] Lead Web D | peer": 8441808,
+    "[Mars] Manager | bg": 1581637,
+    "[Mars] Manager | helper": 5858944,
+    "[Mars] Manager | hook": 2732552,
+    "[Mars] Manager | owner": 1571994,
+    "[Mars] Manager | peer": 4999238,
+    "[Mars] Reporter | owner": 406500,
+    "[Mars] Reporter | peer": 82495,
+    "[Terra] Lead Designer | owner": 752586,
+    "[Terra] Lead Designer | peer": 2337366,
+    "[Terra] Lead Engineer | bg": 111545415,
+    "[Terra] Lead Engineer | cron": 405076,
+    "[Terra] Lead Engineer | helper": 354340947,
+    "[Terra] Lead Engineer | hook": 27047400,
+    "[Terra] Lead Engineer | owner": 146381366,
+    "[Terra] Lead Engineer | peer": 70698711,
+    "[Terra] Lead Engineer | redo": 711875,
+    "[Terra] Lead Web D | bg": 2362505,
+    "[Terra] Lead Web D | helper": 17515043,
+    "[Terra] Lead Web D | hook": 6197369,
+    "[Terra] Lead Web D | owner": 1341127,
+    "[Terra] Lead Web D | peer": 17949061,
+    "[Terra] Studio Auditor | bg": 8012178,
+    "[Terra] Studio Auditor | helper": 8339517,
+    "[Terra] Studio Auditor | hook": 13383370,
+    "[Terra] Studio Auditor | owner": 30240122,
+    "[Terra] Studio Auditor | peer": 39091370,
+    "[Terra] Studio Auditor | redo": 603521,
+    "[Terra] Studio Manager | bg": 5398438,
+    "[Terra] Studio Manager | hook": 2772257,
+    "[Terra] Studio Manager | owner": 2224801,
+    "[Terra] Studio Manager | peer": 8628995,
+    "[Terra] [Manager] 🌙 Lead Eng 40-min quiet wake (owner sleep 11-28) | sched": 221485
+   },
+   "count_b": null,
+   "b_total": 1175403503,
+   "count_a": 1263903541,
+   "b_cache_read": 1139294938,
+   "b_cache_write": 30487217,
+   "b_input": 18214,
+   "b_output": 5603134,
+   "b_helper": 482730990,
+   "b_main": 692672513
+  }
+ },
+ "d_end": "22:51",
+ "b_final": true,
+ "a_final": true,
+ "with_paperclip": {
+  "builders": 151125470,
+  "helpers": 55438708,
+  "turns": 357383089,
+  "total": 563947267,
+  "hours": 15.5,
+  "items": 62,
+  "usd": 317.32,
+  "chats": 412821797,
+  "turn_share": 0.6337172106554424,
+  "per_hour": 36383694.64516129,
+  "per_item": 9095923.661290323
+ }
+}

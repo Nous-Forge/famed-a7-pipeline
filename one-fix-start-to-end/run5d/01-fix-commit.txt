@@ -1,0 +1,10 @@
+72bad95f24660bc93b7bd1cf6ea26e1f4616abc4
+Parents: 0ad79a3f25b0f6b80704bdd86c07de1d68d293f3
+Date: 2026-11-28T18:28:06-08:00
+Subject: 2.5D fixes: crack arrow on one tile, check pop-up clears view bar, hand and hero strip, sleeper marks on own tile (2D and 2.5D), no blocks on volume layer in 2D; no push
+
+ game/godot/scripts/board.gd             | 14 +++++++++++---
+ game/godot/scripts/tutorial_guidance.gd | 13 +++++++++++--
+ game/godot/scripts/v8e/L8_board25d.gd   |  2 +-
+ game/godot/scripts/v8e/event_window.gd  | 26 ++++++++++++++++++++++----
+ 4 files changed, 45 insertions(+), 10 deletions(-)

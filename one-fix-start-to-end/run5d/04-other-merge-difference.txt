@@ -1,0 +1,37 @@
+Source: git rev-parse REV:PATH; git diff A B -- PATH
+agent_commit,trunk_commit,file,agent_blob,trunk_blob,identical
+2657aaaf,c25a0163,game/godot/scripts/combat.gd,cfe6f1dfdbe43dc0f5c94e723c5be4ece75f272c,f907c90b6104e9799b3d83b9136e643f42e86916,False
+
+Exact git diff follows. Empty output means no change.
+diff --git a/game/godot/scripts/combat.gd b/game/godot/scripts/combat.gd
+index cfe6f1df..f907c90b 100644
+--- a/game/godot/scripts/combat.gd
++++ b/game/godot/scripts/combat.gd
+@@ -1452,7 +1452,7 @@ func _campfire_recover(p: Dictionary, pile: String, limit: int, opts: Dictionary
+ 
+ 
+ ## TRP_08 Elite Encounter. Resolved at once when it is the top event card (PIE-697). Success: reveal an inactive Boss or Elite at the trap tile.
+-## Leaving adjacency then activates all inactive Elites (Boss) or wakes the Elite, which follows (PIE-764).
++## Leaving adjacency then activates all inactive Elites (Boss) or discards the Elite (owner 2026-11-28).
+ ## Fail: activate all Elites and the Boss.
+ ## MISSING: elite encounter details - card text, rulebook 5.2. Defaults: the revealed card is
+ ## random; "leaving adjacency" = the revealing player ends a move more than 1 tile from it;
+@@ -1564,13 +1564,11 @@ func left_tile(u: Dictionary) -> void:
+ 				inactive.erase(e)
+ 				activate(e, x["at"])
+ 		else:
+-			# PIE-764 item 22 (owner answer 2026-11-26 03:46, replaces the TRP_08 "discard"): the Elite
+-			# is not discarded. It wakes and follows the heroes (pursuit, 3 steps a round); it fades
+-			# only when no hero is within 3 steps (elite_gap_check).
+-			r._say("%s leaves the Elite: %s wakes and follows the heroes" % [u["role"], x["row"].get("display_name", "")])
+-			activate(x, x["at"])
+-			if mode == "dungeon":
+-				elite_gap_check()
++			# Owner 2026-11-28 02:43: the printed TRP_08 block 1 wins again: leaving adjacency discards
++			# the sleeping Elite (replaces the PIE-764 2026-11-26 wake-and-follow answer).
++			revealed.erase(x)
++			npc_discard.append(x)
++			r._say("%s leaves the Elite: %s is discarded" % [u["role"], x["row"].get("display_name", "")])
+ 
+ 
+ ## TRP_08 fail: every revealed and inactive Boss and Elite activates, Boss first.

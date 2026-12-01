@@ -1,0 +1,2780 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a05-brush-stroke.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:6)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r14-saw-growl.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:7)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:8)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a14-canvas-tap.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:9)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r07-powerdown.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:10)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a22-two-bells.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:11)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a25-stamp.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:12)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:13)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r14-saw-growl.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:14)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:15)
+SCRIPT ERROR: Parse Error: Preload file "res://art/fonts/IMFellDWPica-Regular.ttf" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "APPROVED" constant because the value doesn't have a set type.
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Parse Error: Preload file "res://art/fonts/IMFellDWPica-Regular.ttf" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "APPROVED" constant because the value doesn't have a set type.
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Parse Error: Preload file "res://art/fonts/IMFellDWPica-Regular.ttf" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "APPROVED" constant because the value doesn't have a set type.
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/v8f/piles.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/v8e/L4_sheet.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/v8e/L4_presentation.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/v8e/L4_effect_button.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/card_effect_regions.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/v8f/card_sub_pick.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/card_effects.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/boss_reaction.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/skill_ai.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/card_choices.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/combat.gd:0)
+SCRIPT ERROR: Parse Error: Preload file "res://art/fonts/IMFellDWPica-Regular.ttf" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "APPROVED" constant because the value doesn't have a set type.
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Parse Error: Preload file "res://art/fonts/IMFellDWPica-Regular.ttf" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "APPROVED" constant because the value doesn't have a set type.
+   at: GDScript::reload (res://scripts/ui_font.gd:9)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/table_view.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/board.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/lab_objects.gd:0)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a05-brush-stroke.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:6)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r14-saw-growl.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:7)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:8)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a14-canvas-tap.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:9)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r07-powerdown.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:10)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a22-two-bells.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:11)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a25-stamp.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:12)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:13)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r14-saw-growl.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:14)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:15)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/lab_demo.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/slot_lab_overlay.gd:0)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a05-brush-stroke.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:6)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r14-saw-growl.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:7)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:8)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a14-canvas-tap.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:9)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r07-powerdown.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:10)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a22-two-bells.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:11)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/a25-stamp.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:12)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:13)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r14-saw-growl.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:14)
+SCRIPT ERROR: Parse Error: Preload file "res://audio/studio/r28-deep-core.wav" has no resource loaders (unrecognized file extension).
+   at: GDScript::reload (res://scripts/studio_sounds.gd:15)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/slot_lab_game.gd:0)
+ERROR: Failed to load script "res://scripts/slot_lab_game.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:3041)
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started Registering global classes... (537 steps)
+[   0% ] update_scripts_classes | 
+[   0% ] update_scripts_classes | 
+[   0% ] update_scripts_classes | 
+[   0% ] update_scripts_classes | 
+[   0% ] update_scripts_classes | 
+[   0% ] update_scripts_classes | 
+[   1% ] update_scripts_classes | 
+[   1% ] update_scripts_classes | 
+[   1% ] update_scripts_classes | 
+[   1% ] update_scripts_classes | 
+[   1% ] update_scripts_classes | 
+[   2% ] update_scripts_classes | 
+[   2% ] update_scripts_classes | 
+[   2% ] update_scripts_classes | 
+[   2% ] update_scripts_classes | 
+[   2% ] update_scripts_classes | 
+[   2% ] update_scripts_classes | 
+[   3% ] update_scripts_classes | 
+[   3% ] update_scripts_classes | 
+[   3% ] update_scripts_classes | 
+[   3% ] update_scripts_classes | 
+[   3% ] update_scripts_classes | 
+[   4% ] update_scripts_classes | 
+[   4% ] update_scripts_classes | 
+[   4% ] update_scripts_classes | 
+[   4% ] update_scripts_classes | 
+[   4% ] update_scripts_classes | 
+[   5% ] update_scripts_classes | 
+[   5% ] update_scripts_classes | 
+[   5% ] update_scripts_classes | 
+[   5% ] update_scripts_classes | 
+[   5% ] update_scripts_classes | 
+[   5% ] update_scripts_classes | 
+[   6% ] update_scripts_classes | 
+[   6% ] update_scripts_classes | 
+[   6% ] update_scripts_classes | 
+[   6% ] update_scripts_classes | 
+[   6% ] update_scripts_classes | 
+[   7% ] update_scripts_classes | 
+[   7% ] update_scripts_classes | 
+[   7% ] update_scripts_classes | 
+[   7% ] update_scripts_classes | 
+[   7% ] update_scripts_classes | 
+[   7% ] update_scripts_classes | 
+[   8% ] update_scripts_classes | 
+[   8% ] update_scripts_classes | 
+[   8% ] update_scripts_classes | 
+[   8% ] update_scripts_classes | 
+[   8% ] update_scripts_classes | 
+[   9% ] update_scripts_classes | 
+[   9% ] update_scripts_classes | 
+[   9% ] update_scripts_classes | 
+[   9% ] update_scripts_classes | LabDock
+[   9% ] update_scripts_classes | 
+[  10% ] update_scripts_classes | LabPanel
+[  10% ] update_scripts_classes | 
+[  10% ] update_scripts_classes | ExhaustFeature
+[  10% ] update_scripts_classes | 
+[  10% ] update_scripts_classes | 
+[  10% ] update_scripts_classes | 
+[  11% ] update_scripts_classes | MenuScreen
+[  11% ] update_scripts_classes | 
+[  11% ] update_scripts_classes | 
+[  11% ] update_scripts_classes | 
+[  11% ] update_scripts_classes | 
+[  12% ] update_scripts_classes | 
+[  12% ] update_scripts_classes | 
+[  12% ] update_scripts_classes | 
+[  12% ] update_scripts_classes | 
+[  12% ] update_scripts_classes | 
+[  13% ] update_scripts_classes | 
+[  13% ] update_scripts_classes | 
+[  13% ] update_scripts_classes | 
+[  13% ] update_scripts_classes | 
+[  13% ] update_scripts_classes | 
+[  13% ] update_scripts_classes | 
+[  14% ] update_scripts_classes | 
+[  14% ] update_scripts_classes | 
+[  14% ] update_scripts_classes | 
+[  14% ] update_scripts_classes | 
+[  14% ] update_scripts_classes | 
+[  15% ] update_scripts_classes | 
+[  15% ] update_scripts_classes | 
+[  15% ] update_scripts_classes | 
+[  15% ] update_scripts_classes | 
+[  15% ] update_scripts_classes | 
+[  15% ] update_scripts_classes | 
+[  16% ] update_scripts_classes | 
+[  16% ] update_scripts_classes | 
+[  16% ] update_scripts_classes | 
+[  16% ] update_scripts_classes | 
+[  16% ] update_scripts_classes | 
+[  17% ] update_scripts_classes | 
+[  17% ] update_scripts_classes | 
+[  17% ] update_scripts_classes | 
+[  17% ] update_scripts_classes | 
+[  17% ] update_scripts_classes | 
+[  18% ] update_scripts_classes | 
+[  18% ] update_scripts_classes | 
+[  18% ] update_scripts_classes | 
+[  18% ] update_scripts_classes | 
+[  18% ] update_scripts_classes | 
+[  18% ] update_scripts_classes | 
+[  19% ] update_scripts_classes | 
+[  19% ] update_scripts_classes | 
+[  19% ] update_scripts_classes | 
+[  19% ] update_scripts_classes | 
+[  19% ] update_scripts_classes | 
+[  20% ] update_scripts_classes | 
+[  20% ] update_scripts_classes | 
+[  20% ] update_scripts_classes | 
+[  20% ] update_scripts_classes | 
+[  20% ] update_scripts_classes | 
+[  21% ] update_scripts_classes | 
+[  21% ] update_scripts_classes | 
+[  21% ] update_scripts_classes | BlockGlow
+[  21% ] update_scripts_classes | 
+[  21% ] update_scripts_classes | CardFx
+[  21% ] update_scripts_classes | CardSubPick
+[  22% ] update_scripts_classes | 
+[  22% ] update_scripts_classes | 
+[  22% ] update_scripts_classes | 
+[  22% ] update_scripts_classes | 
+[  22% ] update_scripts_classes | 
+[  23% ] update_scripts_classes | 
+[  23% ] update_scripts_classes | HeroArt
+[  23% ] update_scripts_classes | HeroFx
+[  23% ] update_scripts_classes | HeroSteps
+[  23% ] update_scripts_classes | HeroVoice
+[  23% ] update_scripts_classes | 
+[  24% ] update_scripts_classes | MusicJuice
+[  24% ] update_scripts_classes | 
+[  24% ] update_scripts_classes | 
+[  24% ] update_scripts_classes | 
+[  24% ] update_scripts_classes | V8fSynth
+[  25% ] update_scripts_classes | 
+[  25% ] update_scripts_classes | 
+[  25% ] update_scripts_classes | AudioSettings
+[  25% ] update_scripts_classes | Board
+[  25% ] update_scripts_classes | BoardFx
+[  26% ] update_scripts_classes | 
+[  26% ] update_scripts_classes | BossEntrance
+[  26% ] update_scripts_classes | BossReaction
+[  26% ] update_scripts_classes | 
+[  26% ] update_scripts_classes | CardChoices
+[  26% ] update_scripts_classes | CardDB
+[  27% ] update_scripts_classes | CardEffects
+[  27% ] update_scripts_classes | CardEffectRegions
+[  27% ] update_scripts_classes | CardPick
+[  27% ] update_scripts_classes | 
+[  27% ] update_scripts_classes | Combat
+[  28% ] update_scripts_classes | 
+[  28% ] update_scripts_classes | CombatSkillEffects
+[  28% ] update_scripts_classes | FamedCommand
+[  28% ] update_scripts_classes | 
+[  28% ] update_scripts_classes | 
+[  28% ] update_scripts_classes | DisplaySettings
+[  29% ] update_scripts_classes | 
+[  29% ] update_scripts_classes | Encounter
+[  29% ] update_scripts_classes | 
+[  29% ] update_scripts_classes | 
+[  29% ] update_scripts_classes | 
+[  30% ] update_scripts_classes | 
+[  30% ] update_scripts_classes | 
+[  30% ] update_scripts_classes | GameMenu
+[  30% ] update_scripts_classes | 
+[  30% ] update_scripts_classes | 
+[  31% ] update_scripts_classes | 
+[  31% ] update_scripts_classes | 
+[  31% ] update_scripts_classes | 
+[  31% ] update_scripts_classes | 
+[  31% ] update_scripts_classes | 
+[  31% ] update_scripts_classes | 
+[  32% ] update_scripts_classes | 
+[  32% ] update_scripts_classes | 
+[  32% ] update_scripts_classes | LayoutStore
+[  32% ] update_scripts_classes | 
+[  32% ] update_scripts_classes | 
+[  33% ] update_scripts_classes | OgreFight
+[  33% ] update_scripts_classes | PixelArt
+[  33% ] update_scripts_classes | RaceRows
+[  33% ] update_scripts_classes | Rules
+[  33% ] update_scripts_classes | SeatAI
+[  34% ] update_scripts_classes | SeatTakeover
+[  34% ] update_scripts_classes | FamedSeedLog
+[  34% ] update_scripts_classes | 
+[  34% ] update_scripts_classes | 
+[  34% ] update_scripts_classes | 
+[  34% ] update_scripts_classes | 
+[  35% ] update_scripts_classes | SkillAI
+[  35% ] update_scripts_classes | 
+[  35% ] update_scripts_classes | 
+[  35% ] update_scripts_classes | 
+[  35% ] update_scripts_classes | 
+[  36% ] update_scripts_classes | 
+[  36% ] update_scripts_classes | 
+[  36% ] update_scripts_classes | 
+[  36% ] update_scripts_classes | TableView
+[  36% ] update_scripts_classes | 
+[  36% ] update_scripts_classes | 
+[  37% ] update_scripts_classes | 
+[  37% ] update_scripts_classes | 
+[  37% ] update_scripts_classes | 
+[  37% ] update_scripts_classes | 
+[  37% ] update_scripts_classes | 
+[  38% ] update_scripts_classes | 
+[  38% ] update_scripts_classes | 
+[  38% ] update_scripts_classes | 
+[  38% ] update_scripts_classes | 
+[  38% ] update_scripts_classes | 
+[  39% ] update_scripts_classes | 
+[  39% ] update_scripts_classes | 
+[  39% ] update_scripts_classes | 
+[  39% ] update_scripts_classes | 
+[  39% ] update_scripts_classes | 
+[  39% ] update_scripts_classes | BoardRulesChecks
+[  40% ] update_scripts_classes | 
+[  40% ] update_scripts_classes | 
+[  40% ] update_scripts_classes | 
+[  40% ] update_scripts_classes | 
+[  40% ] update_scripts_classes | BruteSwingAdjacentChecks
+[  41% ] update_scripts_classes | 
+[  41% ] update_scripts_classes | 
+[  41% ] update_scripts_classes | 
+[  41% ] update_scripts_classes | 
+[  41% ] update_scripts_classes | 
+[  42% ] update_scripts_classes | 
+[  42% ] update_scripts_classes | 
+[  42% ] update_scripts_classes | 
+[  42% ] update_scripts_classes | 
+[  42% ] update_scripts_classes | 
+[  42% ] update_scripts_classes | 
+[  43% ] update_scripts_classes | 
+[  43% ] update_scripts_classes | 
+[  43% ] update_scripts_classes | 
+[  43% ] update_scripts_classes | 
+[  43% ] update_scripts_classes | 
+[  44% ] update_scripts_classes | 
+[  44% ] update_scripts_classes | 
+[  44% ] update_scripts_classes | 
+[  44% ] update_scripts_classes | 
+[  44% ] update_scripts_classes | 
+[  44% ] update_scripts_classes | 
+[  45% ] update_scripts_classes | 
+[  45% ] update_scripts_classes | 
+[  45% ] update_scripts_classes | 
+[  45% ] update_scripts_classes | 
+[  45% ] update_scripts_classes | 
+[  46% ] update_scripts_classes | 
+[  46% ] update_scripts_classes | 
+[  46% ] update_scripts_classes | 
+[  46% ] update_scripts_classes | 
+[  46% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  48% ] update_scripts_classes | 
+[  48% ] update_scripts_classes | 
+[  48% ] update_scripts_classes | 
+[  48% ] update_scripts_classes | 
+[  48% ] update_scripts_classes | 
+[  49% ] update_scripts_classes | 
+[  49% ] update_scripts_classes | 
+[  49% ] update_scripts_classes | 
+[  49% ] update_scripts_classes | 
+[  49% ] update_scripts_classes | 
+[  50% ] update_scripts_classes | 
+[  50% ] update_scripts_classes | 
+[  50% ] update_scripts_classes | 
+[  50% ] update_scripts_classes | 
+[  50% ] update_scripts_classes | 
+[  50% ] update_scripts_classes | 
+[  51% ] update_scripts_classes | 
+[  51% ] update_scripts_classes | 
+[  51% ] update_scripts_classes | 
+[  51% ] update_scripts_classes | 
+[  51% ] update_scripts_classes | 
+[  52% ] update_scripts_classes | 
+[  52% ] update_scripts_classes | 
+[  52% ] update_scripts_classes | 
+[  52% ] update_scripts_classes | Pie185BossDeclare
+[  52% ] update_scripts_classes | 
+[  52% ] update_scripts_classes | 
+[  53% ] update_scripts_classes | 
+[  53% ] update_scripts_classes | 
+[  53% ] update_scripts_classes | 
+[  53% ] update_scripts_classes | 
+[  53% ] update_scripts_classes | 
+[  54% ] update_scripts_classes | 
+[  54% ] update_scripts_classes | 
+[  54% ] update_scripts_classes | 
+[  54% ] update_scripts_classes | 
+[  54% ] update_scripts_classes | 
+[  55% ] update_scripts_classes | 
+[  55% ] update_scripts_classes | 
+[  55% ] update_scripts_classes | 
+[  55% ] update_scripts_classes | 
+[  55% ] update_scripts_classes | 
+[  55% ] update_scripts_classes | 
+[  56% ] update_scripts_classes | 
+[  56% ] update_scripts_classes | 
+[  56% ] update_scripts_classes | 
+[  56% ] update_scripts_classes | 
+[  56% ] update_scripts_classes | 
+[  57% ] update_scripts_classes | 
+[  57% ] update_scripts_classes | 
+[  57% ] update_scripts_classes | 
+[  57% ] update_scripts_classes | 
+[  57% ] update_scripts_classes | 
+[  57% ] update_scripts_classes | 
+[  58% ] update_scripts_classes | 
+[  58% ] update_scripts_classes | 
+[  58% ] update_scripts_classes | 
+[  58% ] update_scripts_classes | 
+[  58% ] update_scripts_classes | 
+[  59% ] update_scripts_classes | 
+[  59% ] update_scripts_classes | 
+[  59% ] update_scripts_classes | 
+[  59% ] update_scripts_classes | 
+[  59% ] update_scripts_classes | 
+[  60% ] update_scripts_classes | 
+[  60% ] update_scripts_classes | 
+[  60% ] update_scripts_classes | 
+[  60% ] update_scripts_classes | 
+[  60% ] update_scripts_classes | 
+[  60% ] update_scripts_classes | 
+[  61% ] update_scripts_classes | 
+[  61% ] update_scripts_classes | 
+[  61% ] update_scripts_classes | 
+[  61% ] update_scripts_classes | 
+[  61% ] update_scripts_classes | 
+[  62% ] update_scripts_classes | 
+[  62% ] update_scripts_classes | 
+[  62% ] update_scripts_classes | 
+[  62% ] update_scripts_classes | 
+[  62% ] update_scripts_classes | 
+[  63% ] update_scripts_classes | 
+[  63% ] update_scripts_classes | 
+[  63% ] update_scripts_classes | 
+[  63% ] update_scripts_classes | 
+[  63% ] update_scripts_classes | 
+[  63% ] update_scripts_classes | 
+[  64% ] update_scripts_classes | 
+[  64% ] update_scripts_classes | 
+[  64% ] update_scripts_classes | 
+[  64% ] update_scripts_classes | 
+[  64% ] update_scripts_classes | 
+[  65% ] update_scripts_classes | 
+[  65% ] update_scripts_classes | 
+[  65% ] update_scripts_classes | 
+[  65% ] update_scripts_classes | 
+[  65% ] update_scripts_classes | 
+[  65% ] update_scripts_classes | 
+[  66% ] update_scripts_classes | 
+[  66% ] update_scripts_classes | 
+[  66% ] update_scripts_classes | 
+[  66% ] update_scripts_classes | 
+[  66% ] update_scripts_classes | 
+[  67% ] update_scripts_classes | 
+[  67% ] update_scripts_classes | 
+[  67% ] update_scripts_classes | 
+[  67% ] update_scripts_classes | 
+[  67% ] update_scripts_classes | 
+[  68% ] update_scripts_classes | 
+[  68% ] update_scripts_classes | 
+[  68% ] update_scripts_classes | 
+[  68% ] update_scripts_classes | 
+[  68% ] update_scripts_classes | 
+[  68% ] update_scripts_classes | 
+[  69% ] update_scripts_classes | 
+[  69% ] update_scripts_classes | 
+[  69% ] update_scripts_classes | 
+[  69% ] update_scripts_classes | 
+[  69% ] update_scripts_classes | 
+[  70% ] update_scripts_classes | 
+[  70% ] update_scripts_classes | 
+[  70% ] update_scripts_classes | 
+[  70% ] update_scripts_classes | 
+[  70% ] update_scripts_classes | 
+[  71% ] update_scripts_classes | 
+[  71% ] update_scripts_classes | 
+[  71% ] update_scripts_classes | 
+[  71% ] update_scripts_classes | 
+[  71% ] update_scripts_classes | 
+[  71% ] update_scripts_classes | 
+[  72% ] update_scripts_classes | 
+[  72% ] update_scripts_classes | 
+[  72% ] update_scripts_classes | 
+[  72% ] update_scripts_classes | 
+[  72% ] update_scripts_classes | 
+[  73% ] update_scripts_classes | 
+[  73% ] update_scripts_classes | 
+[  73% ] update_scripts_classes | 
+[  73% ] update_scripts_classes | 
+[  73% ] update_scripts_classes | 
+[  73% ] update_scripts_classes | 
+[  74% ] update_scripts_classes | 
+[  74% ] update_scripts_classes | 
+[  74% ] update_scripts_classes | 
+[  74% ] update_scripts_classes | 
+[  74% ] update_scripts_classes | 
+[  75% ] update_scripts_classes | 
+[  75% ] update_scripts_classes | 
+[  75% ] update_scripts_classes | 
+[  75% ] update_scripts_classes | 
+[  75% ] update_scripts_classes | 
+[  76% ] update_scripts_classes | 
+[  76% ] update_scripts_classes | 
+[  76% ] update_scripts_classes | 
+[  76% ] update_scripts_classes | 
+[  76% ] update_scripts_classes | 
+[  76% ] update_scripts_classes | 
+[  77% ] update_scripts_classes | 
+[  77% ] update_scripts_classes | 
+[  77% ] update_scripts_classes | 
+[  77% ] update_scripts_classes | 
+[  77% ] update_scripts_classes | 
+[  78% ] update_scripts_classes | 
+[  78% ] update_scripts_classes | 
+[  78% ] update_scripts_classes | 
+[  78% ] update_scripts_classes | 
+[  78% ] update_scripts_classes | 
+[  78% ] update_scripts_classes | 
+[  79% ] update_scripts_classes | 
+[  79% ] update_scripts_classes | 
+[  79% ] update_scripts_classes | 
+[  79% ] update_scripts_classes | 
+[  79% ] update_scripts_classes | 
+[  80% ] update_scripts_classes | 
+[  80% ] update_scripts_classes | 
+[  80% ] update_scripts_classes | 
+[  80% ] update_scripts_classes | 
+[  80% ] update_scripts_classes | 
+[  81% ] update_scripts_classes | 
+[  81% ] update_scripts_classes | 
+[  81% ] update_scripts_classes | 
+[  81% ] update_scripts_classes | 
+[  81% ] update_scripts_classes | 
+[  81% ] update_scripts_classes | 
+[  82% ] update_scripts_classes | 
+[  82% ] update_scripts_classes | 
+[  82% ] update_scripts_classes | 
+[  82% ] update_scripts_classes | 
+[  82% ] update_scripts_classes | 
+[  83% ] update_scripts_classes | 
+[  83% ] update_scripts_classes | 
+[  83% ] update_scripts_classes | 
+[  83% ] update_scripts_classes | 
+[  83% ] update_scripts_classes | 
+[  84% ] update_scripts_classes | 
+[  84% ] update_scripts_classes | 
+[  84% ] update_scripts_classes | 
+[  84% ] update_scripts_classes | 
+[  84% ] update_scripts_classes | 
+[  84% ] update_scripts_classes | 
+[  85% ] update_scripts_classes | 
+[  85% ] update_scripts_classes | 
+[  85% ] update_scripts_classes | 
+[  85% ] update_scripts_classes | 
+[  85% ] update_scripts_classes | 
+[  86% ] update_scripts_classes | 
+[  86% ] update_scripts_classes | 
+[  86% ] update_scripts_classes | 
+[  86% ] update_scripts_classes | 
+[  86% ] update_scripts_classes | 
+[  86% ] update_scripts_classes | 
+[  87% ] update_scripts_classes | 
+[  87% ] update_scripts_classes | 
+[  87% ] update_scripts_classes | 
+[  87% ] update_scripts_classes | 
+[  87% ] update_scripts_classes | 
+[  88% ] update_scripts_classes | 
+[  88% ] update_scripts_classes | 
+[  88% ] update_scripts_classes | 
+[  88% ] update_scripts_classes | 
+[  88% ] update_scripts_classes | 
+[  89% ] update_scripts_classes | 
+[  89% ] update_scripts_classes | 
+[  89% ] update_scripts_classes | 
+[  89% ] update_scripts_classes | 
+[  89% ] update_scripts_classes | 
+[  89% ] update_scripts_classes | 
+[  90% ] update_scripts_classes | 
+[  90% ] update_scripts_classes | 
+[  90% ] update_scripts_classes | 
+[  90% ] update_scripts_classes | 
+[  90% ] update_scripts_classes | 
+[  91% ] update_scripts_classes | 
+[  91% ] update_scripts_classes | 
+[  91% ] update_scripts_classes | 
+[  91% ] update_scripts_classes | 
+[  91% ] update_scripts_classes | 
+[  92% ] update_scripts_classes | 
+[  92% ] update_scripts_classes | 
+[  92% ] update_scripts_classes | 
+[  92% ] update_scripts_classes | 
+[  92% ] update_scripts_classes | 
+[  92% ] update_scripts_classes | 
+[  93% ] update_scripts_classes | 
+[  93% ] update_scripts_classes | 
+[  93% ] update_scripts_classes | 
+[  93% ] update_scripts_classes | 
+[  93% ] update_scripts_classes | 
+[  94% ] update_scripts_classes | 
+[  94% ] update_scripts_classes | 
+[  94% ] update_scripts_classes | 
+[  94% ] update_scripts_classes | 
+[  94% ] update_scripts_classes | 
+[  94% ] update_scripts_classes | 
+[  95% ] update_scripts_classes | 
+[  95% ] update_scripts_classes | 
+[  95% ] update_scripts_classes | 
+[  95% ] update_scripts_classes | 
+[  95% ] update_scripts_classes | 
+[  96% ] update_scripts_classes | 
+[  96% ] update_scripts_classes | 
+[  96% ] update_scripts_classes | 
+[  96% ] update_scripts_classes | 
+[  96% ] update_scripts_classes | 
+[  97% ] update_scripts_classes | 
+[  97% ] update_scripts_classes | 
+[  97% ] update_scripts_classes | 
+[  97% ] update_scripts_classes | 
+[  97% ] update_scripts_classes | 
+[  97% ] update_scripts_classes | 
+[  98% ] update_scripts_classes | 
+[  98% ] update_scripts_classes | 
+[  98% ] update_scripts_classes | 
+[  98% ] update_scripts_classes | 
+[  98% ] update_scripts_classes | 
+[  99% ] update_scripts_classes | 
+[  99% ] update_scripts_classes | 
+[  99% ] update_scripts_classes | 
+[  99% ] update_scripts_classes | 
+[ DONE ] update_scripts_classes
+
+[   0% ] _update_scan_actions | Started Scanning actions... (705 steps)
+[   0% ] _update_scan_actions | ART_01.png
+[   0% ] _update_scan_actions | ART_02.png
+[   0% ] _update_scan_actions | ART_03.png
+[   0% ] _update_scan_actions | ART_04.png
+[   0% ] _update_scan_actions | BAD_01.png
+[   0% ] _update_scan_actions | BAD_02.png
+[   0% ] _update_scan_actions | BAD_03.png
+[   0% ] _update_scan_actions | ATK_01.png
+[   1% ] _update_scan_actions | ATK_02.png
+[   1% ] _update_scan_actions | ATK_03.png
+[   1% ] _update_scan_actions | CB1_01.png
+[   1% ] _update_scan_actions | CB1_02.png
+[   1% ] _update_scan_actions | CB1_03.png
+[   1% ] _update_scan_actions | CB1_04.png
+[   1% ] _update_scan_actions | CB1_05.png
+[   2% ] _update_scan_actions | CB1_06.png
+[   2% ] _update_scan_actions | HRT_01.png
+[   2% ] _update_scan_actions | HRT_02.png
+[   2% ] _update_scan_actions | HRT_03.png
+[   2% ] _update_scan_actions | ART_01.png
+[   2% ] _update_scan_actions | ART_02.png
+[   2% ] _update_scan_actions | ART_03.png
+[   3% ] _update_scan_actions | ART_04.png
+[   3% ] _update_scan_actions | DOM_01.png
+[   3% ] _update_scan_actions | DOM_02.png
+[   3% ] _update_scan_actions | DOM_03.png
+[   3% ] _update_scan_actions | HRO_01.png
+[   3% ] _update_scan_actions | HRO_02.png
+[   3% ] _update_scan_actions | HRO_03.png
+[   4% ] _update_scan_actions | LND_01.png
+[   4% ] _update_scan_actions | LND_02.png
+[   4% ] _update_scan_actions | LND_03.png
+[   4% ] _update_scan_actions | LND_04.png
+[   4% ] _update_scan_actions | MNS_01.png
+[   4% ] _update_scan_actions | MNS_02.png
+[   4% ] _update_scan_actions | MNS_03.png
+[   5% ] _update_scan_actions | MNS_04.png
+[   5% ] _update_scan_actions | PPL_01.png
+[   5% ] _update_scan_actions | PPL_02.png
+[   5% ] _update_scan_actions | PPL_03.png
+[   5% ] _update_scan_actions | PPL_04.png
+[   5% ] _update_scan_actions | STC_01.png
+[   5% ] _update_scan_actions | STC_02.png
+[   6% ] _update_scan_actions | STC_03.png
+[   6% ] _update_scan_actions | STC_04.png
+[   6% ] _update_scan_actions | SK1_01.png
+[   6% ] _update_scan_actions | SK1_02.png
+[   6% ] _update_scan_actions | SK1_03.png
+[   6% ] _update_scan_actions | SK1_04.png
+[   6% ] _update_scan_actions | SK2_01.png
+[   7% ] _update_scan_actions | SK2_02.png
+[   7% ] _update_scan_actions | SK2_03.png
+[   7% ] _update_scan_actions | SK2_04.png
+[   7% ] _update_scan_actions | SK3_01.png
+[   7% ] _update_scan_actions | SK3_02.png
+[   7% ] _update_scan_actions | SK3_03.png
+[   7% ] _update_scan_actions | SK3_04.png
+[   8% ] _update_scan_actions | SK4_01.png
+[   8% ] _update_scan_actions | SK4_02.png
+[   8% ] _update_scan_actions | SK4_03.png
+[   8% ] _update_scan_actions | SK4_04.png
+[   8% ] _update_scan_actions | TRP_01.png
+[   8% ] _update_scan_actions | TRP_02.png
+[   8% ] _update_scan_actions | TRP_03.png
+[   9% ] _update_scan_actions | TRP_04.png
+[   9% ] _update_scan_actions | TRP_05.png
+[   9% ] _update_scan_actions | TRP_06.png
+[   9% ] _update_scan_actions | TRP_07.png
+[   9% ] _update_scan_actions | TRP_08.png
+[   9% ] _update_scan_actions | TRP_09.png
+[   9% ] _update_scan_actions | BSS_01.png
+[  10% ] _update_scan_actions | ELT_3.png
+[  10% ] _update_scan_actions | ELT_4.png
+[  10% ] _update_scan_actions | ELT_5.png
+[  10% ] _update_scan_actions | ELT_6.png
+[  10% ] _update_scan_actions | die_combat_grey_0.png
+[  10% ] _update_scan_actions | die_combat_grey_1.png
+[  10% ] _update_scan_actions | die_combat_grey_2.png
+[  11% ] _update_scan_actions | die_combat_grey_3.png
+[  11% ] _update_scan_actions | die_combat_grey_blank.png
+[  11% ] _update_scan_actions | die_combat_grey_none.png
+[  11% ] _update_scan_actions | die_combat_red_0.png
+[  11% ] _update_scan_actions | die_combat_red_1.png
+[  11% ] _update_scan_actions | die_combat_red_2.png
+[  11% ] _update_scan_actions | die_combat_red_3.png
+[  12% ] _update_scan_actions | die_combat_red_blank.png
+[  12% ] _update_scan_actions | die_combat_red_none.png
+[  12% ] _update_scan_actions | die_gold_1.png
+[  12% ] _update_scan_actions | die_gold_2.png
+[  12% ] _update_scan_actions | die_gold_3.png
+[  12% ] _update_scan_actions | die_gold_4.png
+[  12% ] _update_scan_actions | die_gold_5.png
+[  13% ] _update_scan_actions | die_gold_6.png
+[  13% ] _update_scan_actions | die_gold_blank.png
+[  13% ] _update_scan_actions | die_gold_none.png
+[  13% ] _update_scan_actions | die_role_blue_1.png
+[  13% ] _update_scan_actions | die_role_blue_2.png
+[  13% ] _update_scan_actions | die_role_blue_3.png
+[  13% ] _update_scan_actions | die_role_blue_4.png
+[  14% ] _update_scan_actions | die_role_blue_5.png
+[  14% ] _update_scan_actions | die_role_blue_6.png
+[  14% ] _update_scan_actions | die_role_blue_blank.png
+[  14% ] _update_scan_actions | die_role_blue_none.png
+[  14% ] _update_scan_actions | die_role_green_1.png
+[  14% ] _update_scan_actions | die_role_green_2.png
+[  14% ] _update_scan_actions | die_role_green_3.png
+[  15% ] _update_scan_actions | die_role_green_4.png
+[  15% ] _update_scan_actions | die_role_green_5.png
+[  15% ] _update_scan_actions | die_role_green_6.png
+[  15% ] _update_scan_actions | die_role_green_blank.png
+[  15% ] _update_scan_actions | die_role_green_none.png
+[  15% ] _update_scan_actions | die_role_red_1.png
+[  15% ] _update_scan_actions | die_role_red_2.png
+[  16% ] _update_scan_actions | die_role_red_3.png
+[  16% ] _update_scan_actions | die_role_red_4.png
+[  16% ] _update_scan_actions | die_role_red_5.png
+[  16% ] _update_scan_actions | die_role_red_6.png
+[  16% ] _update_scan_actions | die_role_red_blank.png
+[  16% ] _update_scan_actions | die_role_red_none.png
+[  16% ] _update_scan_actions | die_role_yellow_1.png
+[  16% ] _update_scan_actions | die_role_yellow_2.png
+[  17% ] _update_scan_actions | die_role_yellow_3.png
+[  17% ] _update_scan_actions | die_role_yellow_4.png
+[  17% ] _update_scan_actions | die_role_yellow_5.png
+[  17% ] _update_scan_actions | die_role_yellow_6.png
+[  17% ] _update_scan_actions | die_role_yellow_blank.png
+[  17% ] _update_scan_actions | die_role_yellow_none.png
+[  17% ] _update_scan_actions | die_shadow.png
+[  18% ] _update_scan_actions | faces_combat_grey.png
+[  18% ] _update_scan_actions | faces_combat_red.png
+[  18% ] _update_scan_actions | faces_gold.png
+[  18% ] _update_scan_actions | faces_role_blue.png
+[  18% ] _update_scan_actions | faces_role_green.png
+[  18% ] _update_scan_actions | faces_role_red.png
+[  18% ] _update_scan_actions | faces_role_yellow.png
+[  19% ] _update_scan_actions | event_chest_back.png
+[  19% ] _update_scan_actions | event_chest_front.png
+[  19% ] _update_scan_actions | event_chest_left.png
+[  19% ] _update_scan_actions | event_chest_right.png
+[  19% ] _update_scan_actions | event_chest_top.png
+[  19% ] _update_scan_actions | event_gold_back.png
+[  19% ] _update_scan_actions | event_gold_front.png
+[  20% ] _update_scan_actions | event_gold_left.png
+[  20% ] _update_scan_actions | event_gold_right.png
+[  20% ] _update_scan_actions | event_gold_top.png
+[  20% ] _update_scan_actions | event_skeleton_back.png
+[  20% ] _update_scan_actions | event_skeleton_front.png
+[  20% ] _update_scan_actions | event_skeleton_left.png
+[  20% ] _update_scan_actions | event_skeleton_right.png
+[  21% ] _update_scan_actions | event_skeleton_top.png
+[  21% ] _update_scan_actions | IMFellDWPica-Regular.ttf
+[  21% ] _update_scan_actions | captain_dwarf_sheet.png
+[  21% ] _update_scan_actions | captain_elf_sheet.png
+[  21% ] _update_scan_actions | captain_man_sheet.png
+[  21% ] _update_scan_actions | lorekeeper_dwarf_sheet.png
+[  21% ] _update_scan_actions | lorekeeper_elf_sheet.png
+[  22% ] _update_scan_actions | lorekeeper_man_sheet.png
+[  22% ] _update_scan_actions | pathfinder_dwarf_sheet.png
+[  22% ] _update_scan_actions | pathfinder_elf_sheet.png
+[  22% ] _update_scan_actions | pathfinder_man_sheet.png
+[  22% ] _update_scan_actions | vaultwarden_dwarf_sheet.png
+[  22% ] _update_scan_actions | vaultwarden_elf_sheet.png
+[  22% ] _update_scan_actions | vaultwarden_man_sheet.png
+[  23% ] _update_scan_actions | captain_dwarf_sheet.png
+[  23% ] _update_scan_actions | captain_elf_sheet.png
+[  23% ] _update_scan_actions | captain_man_sheet.png
+[  23% ] _update_scan_actions | lorekeeper_dwarf_sheet.png
+[  23% ] _update_scan_actions | lorekeeper_elf_sheet.png
+[  23% ] _update_scan_actions | lorekeeper_man_sheet.png
+[  23% ] _update_scan_actions | pathfinder_dwarf_sheet.png
+[  24% ] _update_scan_actions | pathfinder_elf_sheet.png
+[  24% ] _update_scan_actions | pathfinder_man_sheet.png
+[  24% ] _update_scan_actions | vaultwarden_dwarf_sheet.png
+[  24% ] _update_scan_actions | vaultwarden_elf_sheet.png
+[  24% ] _update_scan_actions | vaultwarden_man_sheet.png
+[  24% ] _update_scan_actions | captain_dwarf_sheet.png
+[  24% ] _update_scan_actions | captain_elf_sheet.png
+[  25% ] _update_scan_actions | captain_man_sheet.png
+[  25% ] _update_scan_actions | lorekeeper_dwarf_sheet.png
+[  25% ] _update_scan_actions | lorekeeper_elf_sheet.png
+[  25% ] _update_scan_actions | lorekeeper_man_sheet.png
+[  25% ] _update_scan_actions | pathfinder_dwarf_sheet.png
+[  25% ] _update_scan_actions | pathfinder_elf_sheet.png
+[  25% ] _update_scan_actions | pathfinder_man_sheet.png
+[  26% ] _update_scan_actions | vaultwarden_dwarf_sheet.png
+[  26% ] _update_scan_actions | vaultwarden_elf_sheet.png
+[  26% ] _update_scan_actions | vaultwarden_man_sheet.png
+[  26% ] _update_scan_actions | guard_448aef30.png
+[  26% ] _update_scan_actions | stun_448aef30.png
+[  26% ] _update_scan_actions | elite_ELT_3_40_east.png
+[  26% ] _update_scan_actions | elite_ELT_3_40_north.png
+[  27% ] _update_scan_actions | elite_ELT_3_40_south.png
+[  27% ] _update_scan_actions | elite_ELT_3_40_west.png
+[  27% ] _update_scan_actions | elite_ELT_4_40_east.png
+[  27% ] _update_scan_actions | elite_ELT_4_40_north.png
+[  27% ] _update_scan_actions | elite_ELT_4_40_south.png
+[  27% ] _update_scan_actions | elite_ELT_4_40_west.png
+[  27% ] _update_scan_actions | elite_ELT_5_40_east.png
+[  28% ] _update_scan_actions | elite_ELT_5_40_north.png
+[  28% ] _update_scan_actions | elite_ELT_5_40_south.png
+[  28% ] _update_scan_actions | elite_ELT_5_40_west.png
+[  28% ] _update_scan_actions | elite_ELT_6_40_east.png
+[  28% ] _update_scan_actions | elite_ELT_6_40_north.png
+[  28% ] _update_scan_actions | elite_ELT_6_40_south.png
+[  28% ] _update_scan_actions | elite_ELT_6_40_west.png
+[  29% ] _update_scan_actions | event_chest_back_32225798.png
+[  29% ] _update_scan_actions | event_chest_front_32225798.png
+[  29% ] _update_scan_actions | event_chest_left_32225798.png
+[  29% ] _update_scan_actions | event_chest_right_32225798.png
+[  29% ] _update_scan_actions | event_chest_top_32225798.png
+[  29% ] _update_scan_actions | event_gold_back_32225798.png
+[  29% ] _update_scan_actions | event_gold_front_32225798.png
+[  30% ] _update_scan_actions | event_gold_left_32225798.png
+[  30% ] _update_scan_actions | event_gold_right_32225798.png
+[  30% ] _update_scan_actions | event_gold_top_32225798.png
+[  30% ] _update_scan_actions | event_skeleton_back_32225798.png
+[  30% ] _update_scan_actions | event_skeleton_front_32225798.png
+[  30% ] _update_scan_actions | event_skeleton_left_32225798.png
+[  30% ] _update_scan_actions | event_skeleton_right_32225798.png
+[  31% ] _update_scan_actions | event_skeleton_top_32225798.png
+[  31% ] _update_scan_actions | hero_dwarf_captain_east_idle_0_7252185e.png
+[  31% ] _update_scan_actions | hero_dwarf_captain_east_idle_1_7252185e.png
+[  31% ] _update_scan_actions | hero_dwarf_captain_east_walk_1_7252185e.png
+[  31% ] _update_scan_actions | hero_dwarf_captain_east_walk_2_7252185e.png
+[  31% ] _update_scan_actions | hero_dwarf_captain_north_idle_0_7252185e.png
+[  31% ] _update_scan_actions | hero_dwarf_captain_north_idle_1_7252185e.png
+[  32% ] _update_scan_actions | hero_dwarf_captain_north_walk_1_7252185e.png
+[  32% ] _update_scan_actions | hero_dwarf_captain_north_walk_2_7252185e.png
+[  32% ] _update_scan_actions | hero_dwarf_captain_south_idle_0_7252185e.png
+[  32% ] _update_scan_actions | hero_dwarf_captain_south_idle_1_7252185e.png
+[  32% ] _update_scan_actions | hero_dwarf_captain_south_walk_1_7252185e.png
+[  32% ] _update_scan_actions | hero_dwarf_captain_south_walk_2_7252185e.png
+[  32% ] _update_scan_actions | hero_dwarf_captain_west_idle_0_7252185e.png
+[  33% ] _update_scan_actions | hero_dwarf_captain_west_idle_1_7252185e.png
+[  33% ] _update_scan_actions | hero_dwarf_captain_west_walk_1_7252185e.png
+[  33% ] _update_scan_actions | hero_dwarf_captain_west_walk_2_7252185e.png
+[  33% ] _update_scan_actions | hero_dwarf_lorekeeper_east_idle_0_7252185e.png
+[  33% ] _update_scan_actions | hero_dwarf_lorekeeper_east_idle_1_7252185e.png
+[  33% ] _update_scan_actions | hero_dwarf_lorekeeper_east_walk_1_7252185e.png
+[  33% ] _update_scan_actions | hero_dwarf_lorekeeper_east_walk_2_7252185e.png
+[  33% ] _update_scan_actions | hero_dwarf_lorekeeper_north_idle_0_7252185e.png
+[  34% ] _update_scan_actions | hero_dwarf_lorekeeper_north_idle_1_7252185e.png
+[  34% ] _update_scan_actions | hero_dwarf_lorekeeper_north_walk_1_7252185e.png
+[  34% ] _update_scan_actions | hero_dwarf_lorekeeper_north_walk_2_7252185e.png
+[  34% ] _update_scan_actions | hero_dwarf_lorekeeper_south_idle_0_7252185e.png
+[  34% ] _update_scan_actions | hero_dwarf_lorekeeper_south_idle_1_7252185e.png
+[  34% ] _update_scan_actions | hero_dwarf_lorekeeper_south_walk_1_7252185e.png
+[  34% ] _update_scan_actions | hero_dwarf_lorekeeper_south_walk_2_7252185e.png
+[  35% ] _update_scan_actions | hero_dwarf_lorekeeper_west_idle_0_7252185e.png
+[  35% ] _update_scan_actions | hero_dwarf_lorekeeper_west_idle_1_7252185e.png
+[  35% ] _update_scan_actions | hero_dwarf_lorekeeper_west_walk_1_7252185e.png
+[  35% ] _update_scan_actions | hero_dwarf_lorekeeper_west_walk_2_7252185e.png
+[  35% ] _update_scan_actions | hero_dwarf_pathfinder_east_idle_0_7252185e.png
+[  35% ] _update_scan_actions | hero_dwarf_pathfinder_east_idle_1_7252185e.png
+[  35% ] _update_scan_actions | hero_dwarf_pathfinder_east_walk_1_7252185e.png
+[  36% ] _update_scan_actions | hero_dwarf_pathfinder_east_walk_2_7252185e.png
+[  36% ] _update_scan_actions | hero_dwarf_pathfinder_north_idle_0_7252185e.png
+[  36% ] _update_scan_actions | hero_dwarf_pathfinder_north_idle_1_7252185e.png
+[  36% ] _update_scan_actions | hero_dwarf_pathfinder_north_walk_1_7252185e.png
+[  36% ] _update_scan_actions | hero_dwarf_pathfinder_north_walk_2_7252185e.png
+[  36% ] _update_scan_actions | hero_dwarf_pathfinder_south_idle_0_7252185e.png
+[  36% ] _update_scan_actions | hero_dwarf_pathfinder_south_idle_1_7252185e.png
+[  37% ] _update_scan_actions | hero_dwarf_pathfinder_south_walk_1_7252185e.png
+[  37% ] _update_scan_actions | hero_dwarf_pathfinder_south_walk_2_7252185e.png
+[  37% ] _update_scan_actions | hero_dwarf_pathfinder_west_idle_0_7252185e.png
+[  37% ] _update_scan_actions | hero_dwarf_pathfinder_west_idle_1_7252185e.png
+[  37% ] _update_scan_actions | hero_dwarf_pathfinder_west_walk_1_7252185e.png
+[  37% ] _update_scan_actions | hero_dwarf_pathfinder_west_walk_2_7252185e.png
+[  37% ] _update_scan_actions | hero_dwarf_vaultwarden_east_idle_0_7252185e.png
+[  38% ] _update_scan_actions | hero_dwarf_vaultwarden_east_idle_1_7252185e.png
+[  38% ] _update_scan_actions | hero_dwarf_vaultwarden_east_walk_1_7252185e.png
+[  38% ] _update_scan_actions | hero_dwarf_vaultwarden_east_walk_2_7252185e.png
+[  38% ] _update_scan_actions | hero_dwarf_vaultwarden_north_idle_0_7252185e.png
+[  38% ] _update_scan_actions | hero_dwarf_vaultwarden_north_idle_1_7252185e.png
+[  38% ] _update_scan_actions | hero_dwarf_vaultwarden_north_walk_1_7252185e.png
+[  38% ] _update_scan_actions | hero_dwarf_vaultwarden_north_walk_2_7252185e.png
+[  39% ] _update_scan_actions | hero_dwarf_vaultwarden_south_idle_0_7252185e.png
+[  39% ] _update_scan_actions | hero_dwarf_vaultwarden_south_idle_1_7252185e.png
+[  39% ] _update_scan_actions | hero_dwarf_vaultwarden_south_walk_1_7252185e.png
+[  39% ] _update_scan_actions | hero_dwarf_vaultwarden_south_walk_2_7252185e.png
+[  39% ] _update_scan_actions | hero_dwarf_vaultwarden_west_idle_0_7252185e.png
+[  39% ] _update_scan_actions | hero_dwarf_vaultwarden_west_idle_1_7252185e.png
+[  39% ] _update_scan_actions | hero_dwarf_vaultwarden_west_walk_1_7252185e.png
+[  40% ] _update_scan_actions | hero_dwarf_vaultwarden_west_walk_2_7252185e.png
+[  40% ] _update_scan_actions | hero_elf_captain_east_idle_0_7252185e.png
+[  40% ] _update_scan_actions | hero_elf_captain_east_idle_1_7252185e.png
+[  40% ] _update_scan_actions | hero_elf_captain_east_walk_1_7252185e.png
+[  40% ] _update_scan_actions | hero_elf_captain_east_walk_2_7252185e.png
+[  40% ] _update_scan_actions | hero_elf_captain_north_idle_0_7252185e.png
+[  40% ] _update_scan_actions | hero_elf_captain_north_idle_1_7252185e.png
+[  41% ] _update_scan_actions | hero_elf_captain_north_walk_1_7252185e.png
+[  41% ] _update_scan_actions | hero_elf_captain_north_walk_2_7252185e.png
+[  41% ] _update_scan_actions | hero_elf_captain_south_idle_0_7252185e.png
+[  41% ] _update_scan_actions | hero_elf_captain_south_idle_1_7252185e.png
+[  41% ] _update_scan_actions | hero_elf_captain_south_walk_1_7252185e.png
+[  41% ] _update_scan_actions | hero_elf_captain_south_walk_2_7252185e.png
+[  41% ] _update_scan_actions | hero_elf_captain_west_idle_0_7252185e.png
+[  42% ] _update_scan_actions | hero_elf_captain_west_idle_1_7252185e.png
+[  42% ] _update_scan_actions | hero_elf_captain_west_walk_1_7252185e.png
+[  42% ] _update_scan_actions | hero_elf_captain_west_walk_2_7252185e.png
+[  42% ] _update_scan_actions | hero_elf_lorekeeper_east_idle_0_7252185e.png
+[  42% ] _update_scan_actions | hero_elf_lorekeeper_east_idle_1_7252185e.png
+[  42% ] _update_scan_actions | hero_elf_lorekeeper_east_walk_1_7252185e.png
+[  42% ] _update_scan_actions | hero_elf_lorekeeper_east_walk_2_7252185e.png
+[  43% ] _update_scan_actions | hero_elf_lorekeeper_north_idle_0_7252185e.png
+[  43% ] _update_scan_actions | hero_elf_lorekeeper_north_idle_1_7252185e.png
+[  43% ] _update_scan_actions | hero_elf_lorekeeper_north_walk_1_7252185e.png
+[  43% ] _update_scan_actions | hero_elf_lorekeeper_north_walk_2_7252185e.png
+[  43% ] _update_scan_actions | hero_elf_lorekeeper_south_idle_0_7252185e.png
+[  43% ] _update_scan_actions | hero_elf_lorekeeper_south_idle_1_7252185e.png
+[  43% ] _update_scan_actions | hero_elf_lorekeeper_south_walk_1_7252185e.png
+[  44% ] _update_scan_actions | hero_elf_lorekeeper_south_walk_2_7252185e.png
+[  44% ] _update_scan_actions | hero_elf_lorekeeper_west_idle_0_7252185e.png
+[  44% ] _update_scan_actions | hero_elf_lorekeeper_west_idle_1_7252185e.png
+[  44% ] _update_scan_actions | hero_elf_lorekeeper_west_walk_1_7252185e.png
+[  44% ] _update_scan_actions | hero_elf_lorekeeper_west_walk_2_7252185e.png
+[  44% ] _update_scan_actions | hero_elf_pathfinder_east_idle_0_7252185e.png
+[  44% ] _update_scan_actions | hero_elf_pathfinder_east_idle_1_7252185e.png
+[  45% ] _update_scan_actions | hero_elf_pathfinder_east_walk_1_7252185e.png
+[  45% ] _update_scan_actions | hero_elf_pathfinder_east_walk_2_7252185e.png
+[  45% ] _update_scan_actions | hero_elf_pathfinder_north_idle_0_7252185e.png
+[  45% ] _update_scan_actions | hero_elf_pathfinder_north_idle_1_7252185e.png
+[  45% ] _update_scan_actions | hero_elf_pathfinder_north_walk_1_7252185e.png
+[  45% ] _update_scan_actions | hero_elf_pathfinder_north_walk_2_7252185e.png
+[  45% ] _update_scan_actions | hero_elf_pathfinder_south_idle_0_7252185e.png
+[  46% ] _update_scan_actions | hero_elf_pathfinder_south_idle_1_7252185e.png
+[  46% ] _update_scan_actions | hero_elf_pathfinder_south_walk_1_7252185e.png
+[  46% ] _update_scan_actions | hero_elf_pathfinder_south_walk_2_7252185e.png
+[  46% ] _update_scan_actions | hero_elf_pathfinder_west_idle_0_7252185e.png
+[  46% ] _update_scan_actions | hero_elf_pathfinder_west_idle_1_7252185e.png
+[  46% ] _update_scan_actions | hero_elf_pathfinder_west_walk_1_7252185e.png
+[  46% ] _update_scan_actions | hero_elf_pathfinder_west_walk_2_7252185e.png
+[  47% ] _update_scan_actions | hero_elf_vaultwarden_east_idle_0_7252185e.png
+[  47% ] _update_scan_actions | hero_elf_vaultwarden_east_idle_1_7252185e.png
+[  47% ] _update_scan_actions | hero_elf_vaultwarden_east_walk_1_7252185e.png
+[  47% ] _update_scan_actions | hero_elf_vaultwarden_east_walk_2_7252185e.png
+[  47% ] _update_scan_actions | hero_elf_vaultwarden_north_idle_0_7252185e.png
+[  47% ] _update_scan_actions | hero_elf_vaultwarden_north_idle_1_7252185e.png
+[  47% ] _update_scan_actions | hero_elf_vaultwarden_north_walk_1_7252185e.png
+[  48% ] _update_scan_actions | hero_elf_vaultwarden_north_walk_2_7252185e.png
+[  48% ] _update_scan_actions | hero_elf_vaultwarden_south_idle_0_7252185e.png
+[  48% ] _update_scan_actions | hero_elf_vaultwarden_south_idle_1_7252185e.png
+[  48% ] _update_scan_actions | hero_elf_vaultwarden_south_walk_1_7252185e.png
+[  48% ] _update_scan_actions | hero_elf_vaultwarden_south_walk_2_7252185e.png
+[  48% ] _update_scan_actions | hero_elf_vaultwarden_west_idle_0_7252185e.png
+[  48% ] _update_scan_actions | hero_elf_vaultwarden_west_idle_1_7252185e.png
+[  49% ] _update_scan_actions | hero_elf_vaultwarden_west_walk_1_7252185e.png
+[  49% ] _update_scan_actions | hero_elf_vaultwarden_west_walk_2_7252185e.png
+[  49% ] _update_scan_actions | hero_man_captain_east_idle_0_7252185e.png
+[  49% ] _update_scan_actions | hero_man_captain_east_idle_1_7252185e.png
+[  49% ] _update_scan_actions | hero_man_captain_east_walk_1_7252185e.png
+[  49% ] _update_scan_actions | hero_man_captain_east_walk_2_7252185e.png
+[  49% ] _update_scan_actions | hero_man_captain_north_idle_0_7252185e.png
+[  50% ] _update_scan_actions | hero_man_captain_north_idle_1_7252185e.png
+[  50% ] _update_scan_actions | hero_man_captain_north_walk_1_7252185e.png
+[  50% ] _update_scan_actions | hero_man_captain_north_walk_2_7252185e.png
+[  50% ] _update_scan_actions | hero_man_captain_south_idle_0_7252185e.png
+[  50% ] _update_scan_actions | hero_man_captain_south_idle_1_7252185e.png
+[  50% ] _update_scan_actions | hero_man_captain_south_walk_1_7252185e.png
+[  50% ] _update_scan_actions | hero_man_captain_south_walk_2_7252185e.png
+[  50% ] _update_scan_actions | hero_man_captain_west_idle_0_7252185e.png
+[  51% ] _update_scan_actions | hero_man_captain_west_idle_1_7252185e.png
+[  51% ] _update_scan_actions | hero_man_captain_west_walk_1_7252185e.png
+[  51% ] _update_scan_actions | hero_man_captain_west_walk_2_7252185e.png
+[  51% ] _update_scan_actions | hero_man_lorekeeper_east_idle_0_7252185e.png
+[  51% ] _update_scan_actions | hero_man_lorekeeper_east_idle_1_7252185e.png
+[  51% ] _update_scan_actions | hero_man_lorekeeper_east_walk_1_7252185e.png
+[  51% ] _update_scan_actions | hero_man_lorekeeper_east_walk_2_7252185e.png
+[  52% ] _update_scan_actions | hero_man_lorekeeper_north_idle_0_7252185e.png
+[  52% ] _update_scan_actions | hero_man_lorekeeper_north_idle_1_7252185e.png
+[  52% ] _update_scan_actions | hero_man_lorekeeper_north_walk_1_7252185e.png
+[  52% ] _update_scan_actions | hero_man_lorekeeper_north_walk_2_7252185e.png
+[  52% ] _update_scan_actions | hero_man_lorekeeper_south_idle_0_7252185e.png
+[  52% ] _update_scan_actions | hero_man_lorekeeper_south_idle_1_7252185e.png
+[  52% ] _update_scan_actions | hero_man_lorekeeper_south_walk_1_7252185e.png
+[  53% ] _update_scan_actions | hero_man_lorekeeper_south_walk_2_7252185e.png
+[  53% ] _update_scan_actions | hero_man_lorekeeper_west_idle_0_7252185e.png
+[  53% ] _update_scan_actions | hero_man_lorekeeper_west_idle_1_7252185e.png
+[  53% ] _update_scan_actions | hero_man_lorekeeper_west_walk_1_7252185e.png
+[  53% ] _update_scan_actions | hero_man_lorekeeper_west_walk_2_7252185e.png
+[  53% ] _update_scan_actions | hero_man_pathfinder_east_idle_0_7252185e.png
+[  53% ] _update_scan_actions | hero_man_pathfinder_east_idle_1_7252185e.png
+[  54% ] _update_scan_actions | hero_man_pathfinder_east_walk_1_7252185e.png
+[  54% ] _update_scan_actions | hero_man_pathfinder_east_walk_2_7252185e.png
+[  54% ] _update_scan_actions | hero_man_pathfinder_north_idle_0_7252185e.png
+[  54% ] _update_scan_actions | hero_man_pathfinder_north_idle_1_7252185e.png
+[  54% ] _update_scan_actions | hero_man_pathfinder_north_walk_1_7252185e.png
+[  54% ] _update_scan_actions | hero_man_pathfinder_north_walk_2_7252185e.png
+[  54% ] _update_scan_actions | hero_man_pathfinder_south_idle_0_7252185e.png
+[  55% ] _update_scan_actions | hero_man_pathfinder_south_idle_1_7252185e.png
+[  55% ] _update_scan_actions | hero_man_pathfinder_south_walk_1_7252185e.png
+[  55% ] _update_scan_actions | hero_man_pathfinder_south_walk_2_7252185e.png
+[  55% ] _update_scan_actions | hero_man_pathfinder_west_idle_0_7252185e.png
+[  55% ] _update_scan_actions | hero_man_pathfinder_west_idle_1_7252185e.png
+[  55% ] _update_scan_actions | hero_man_pathfinder_west_walk_1_7252185e.png
+[  55% ] _update_scan_actions | hero_man_pathfinder_west_walk_2_7252185e.png
+[  56% ] _update_scan_actions | hero_man_vaultwarden_east_idle_0_7252185e.png
+[  56% ] _update_scan_actions | hero_man_vaultwarden_east_idle_1_7252185e.png
+[  56% ] _update_scan_actions | hero_man_vaultwarden_east_walk_1_7252185e.png
+[  56% ] _update_scan_actions | hero_man_vaultwarden_east_walk_2_7252185e.png
+[  56% ] _update_scan_actions | hero_man_vaultwarden_north_idle_0_7252185e.png
+[  56% ] _update_scan_actions | hero_man_vaultwarden_north_idle_1_7252185e.png
+[  56% ] _update_scan_actions | hero_man_vaultwarden_north_walk_1_7252185e.png
+[  57% ] _update_scan_actions | hero_man_vaultwarden_north_walk_2_7252185e.png
+[  57% ] _update_scan_actions | hero_man_vaultwarden_south_idle_0_7252185e.png
+[  57% ] _update_scan_actions | hero_man_vaultwarden_south_idle_1_7252185e.png
+[  57% ] _update_scan_actions | hero_man_vaultwarden_south_walk_1_7252185e.png
+[  57% ] _update_scan_actions | hero_man_vaultwarden_south_walk_2_7252185e.png
+[  57% ] _update_scan_actions | hero_man_vaultwarden_west_idle_0_7252185e.png
+[  57% ] _update_scan_actions | hero_man_vaultwarden_west_idle_1_7252185e.png
+[  58% ] _update_scan_actions | hero_man_vaultwarden_west_walk_1_7252185e.png
+[  58% ] _update_scan_actions | hero_man_vaultwarden_west_walk_2_7252185e.png
+[  58% ] _update_scan_actions | DungeonTile_1fef0064.png
+[  58% ] _update_scan_actions | X-tile_1fef0064.png
+[  58% ] _update_scan_actions | troll_40.png
+[  58% ] _update_scan_actions | troll_40_east_idle.png
+[  58% ] _update_scan_actions | troll_40_east_walk_1.png
+[  59% ] _update_scan_actions | troll_40_east_walk_2.png
+[  59% ] _update_scan_actions | troll_40_north_idle.png
+[  59% ] _update_scan_actions | troll_40_north_walk_1.png
+[  59% ] _update_scan_actions | troll_40_north_walk_2.png
+[  59% ] _update_scan_actions | troll_40_south_walk_1.png
+[  59% ] _update_scan_actions | troll_40_south_walk_2.png
+[  59% ] _update_scan_actions | troll_40_west_idle.png
+[  60% ] _update_scan_actions | troll_40_west_walk_1.png
+[  60% ] _update_scan_actions | troll_40_west_walk_2.png
+[  60% ] _update_scan_actions | troll_64.png
+[  60% ] _update_scan_actions | famed_logo.png
+[  60% ] _update_scan_actions | btn_frame.png
+[  60% ] _update_scan_actions | btn_frame_hover.png
+[  60% ] _update_scan_actions | btn_frame_press.png
+[  61% ] _update_scan_actions | card_frame.png
+[  61% ] _update_scan_actions | card_frame_locked.png
+[  61% ] _update_scan_actions | card_frame_pick.png
+[  61% ] _update_scan_actions | class_captain.png
+[  61% ] _update_scan_actions | class_captain_locked.png
+[  61% ] _update_scan_actions | class_lorekeeper.png
+[  61% ] _update_scan_actions | class_lorekeeper_locked.png
+[  62% ] _update_scan_actions | class_pathfinder.png
+[  62% ] _update_scan_actions | class_pathfinder_locked.png
+[  62% ] _update_scan_actions | class_vaultwarden.png
+[  62% ] _update_scan_actions | class_vaultwarden_locked.png
+[  62% ] _update_scan_actions | icon_begin.png
+[  62% ] _update_scan_actions | icon_begin_hover.png
+[  62% ] _update_scan_actions | icon_fight.png
+[  63% ] _update_scan_actions | icon_fight_hover.png
+[  63% ] _update_scan_actions | icon_menu.png
+[  63% ] _update_scan_actions | icon_menu_hover.png
+[  63% ] _update_scan_actions | icon_quit.png
+[  63% ] _update_scan_actions | icon_quit_hover.png
+[  63% ] _update_scan_actions | icon_settings.png
+[  63% ] _update_scan_actions | icon_settings_hover.png
+[  64% ] _update_scan_actions | logo_famed.png
+[  64% ] _update_scan_actions | logo_famed_px.png
+[  64% ] _update_scan_actions | ATK_01.png
+[  64% ] _update_scan_actions | ATK_02.png
+[  64% ] _update_scan_actions | ATK_03.png
+[  64% ] _update_scan_actions | BSS_01.png
+[  64% ] _update_scan_actions | artifact_spent.png
+[  65% ] _update_scan_actions | frame_box.png
+[  65% ] _update_scan_actions | frame_round.png
+[  65% ] _update_scan_actions | frame_sheet.png
+[  65% ] _update_scan_actions | keystone_slot.png
+[  65% ] _update_scan_actions | keystone_slot_filled.png
+[  65% ] _update_scan_actions | pile_deck.png
+[  65% ] _update_scan_actions | pile_discard.png
+[  66% ] _update_scan_actions | pile_hand.png
+[  66% ] _update_scan_actions | stat_cell.png
+[  66% ] _update_scan_actions | stat_craft.png
+[  66% ] _update_scan_actions | stat_nimble.png
+[  66% ] _update_scan_actions | stat_prowess.png
+[  66% ] _update_scan_actions | stat_wits.png
+[  66% ] _update_scan_actions | swirl_corner.png
+[  66% ] _update_scan_actions | back_artifacts.png
+[  67% ] _update_scan_actions | back_burden.png
+[  67% ] _update_scan_actions | back_combat_black.png
+[  67% ] _update_scan_actions | back_combat_red.png
+[  67% ] _update_scan_actions | back_consumables.png
+[  67% ] _update_scan_actions | back_discard.png
+[  67% ] _update_scan_actions | back_dungeon.png
+[  67% ] _update_scan_actions | back_dungeon_discard.png
+[  68% ] _update_scan_actions | back_elite_e.png
+[  68% ] _update_scan_actions | back_landscape.png
+[  68% ] _update_scan_actions | back_rfd.png
+[  68% ] _update_scan_actions | back_skills.png
+[  68% ] _update_scan_actions | buff_area_immune.png
+[  68% ] _update_scan_actions | buff_area_immune_negative.png
+[  68% ] _update_scan_actions | buff_artifact_shield.png
+[  69% ] _update_scan_actions | buff_artifact_shield_negative.png
+[  69% ] _update_scan_actions | buff_attack_and_defend.png
+[  69% ] _update_scan_actions | buff_attack_and_defend_negative.png
+[  69% ] _update_scan_actions | buff_bypass_check.png
+[  69% ] _update_scan_actions | buff_bypass_check_negative.png
+[  69% ] _update_scan_actions | buff_bypass_rollDiff_2.png
+[  69% ] _update_scan_actions | buff_bypass_rollDiff_2_negative.png
+[  70% ] _update_scan_actions | buff_damage_bonus.png
+[  70% ] _update_scan_actions | buff_damage_bonus_negative.png
+[  70% ] _update_scan_actions | buff_discard_to_rfd_negative.png
+[  70% ] _update_scan_actions | buff_double_damage.png
+[  70% ] _update_scan_actions | buff_double_damage_negative.png
+[  70% ] _update_scan_actions | buff_draw_on_combat.png
+[  70% ] _update_scan_actions | buff_draw_on_combat_negative.png
+[  71% ] _update_scan_actions | buff_extra_attack.png
+[  71% ] _update_scan_actions | buff_extra_attack_negative.png
+[  71% ] _update_scan_actions | buff_extra_burden_negative.png
+[  71% ] _update_scan_actions | buff_extra_discard_negative.png
+[  71% ] _update_scan_actions | buff_ignore_attacks.png
+[  71% ] _update_scan_actions | buff_ignore_attacks_negative.png
+[  71% ] _update_scan_actions | buff_immune_negative.png
+[  72% ] _update_scan_actions | buff_immune_negative_negative.png
+[  72% ] _update_scan_actions | buff_move_bonus.png
+[  72% ] _update_scan_actions | buff_move_bonus_negative.png
+[  72% ] _update_scan_actions | buff_move_limit_negative.png
+[  72% ] _update_scan_actions | buff_no_cards_negative.png
+[  72% ] _update_scan_actions | buff_no_damage.png
+[  72% ] _update_scan_actions | buff_no_damage_negative.png
+[  73% ] _update_scan_actions | buff_no_move_negative.png
+[  73% ] _update_scan_actions | buff_reroll.png
+[  73% ] _update_scan_actions | buff_reroll_attack.png
+[  73% ] _update_scan_actions | buff_reroll_attack_negative.png
+[  73% ] _update_scan_actions | buff_reroll_check.png
+[  73% ] _update_scan_actions | buff_reroll_check_negative.png
+[  73% ] _update_scan_actions | buff_reroll_check_nimble.png
+[  74% ] _update_scan_actions | buff_reroll_check_nimble_negative.png
+[  74% ] _update_scan_actions | buff_reroll_combat.png
+[  74% ] _update_scan_actions | buff_reroll_combat_negative.png
+[  74% ] _update_scan_actions | buff_reroll_defense.png
+[  74% ] _update_scan_actions | buff_reroll_defense_negative.png
+[  74% ] _update_scan_actions | buff_reroll_negative.png
+[  74% ] _update_scan_actions | buff_rest.png
+[  75% ] _update_scan_actions | buff_rest_negative.png
+[  75% ] _update_scan_actions | buff_roll_attack.png
+[  75% ] _update_scan_actions | buff_roll_attack_negative.png
+[  75% ] _update_scan_actions | buff_roll_defense.png
+[  75% ] _update_scan_actions | buff_roll_defense_negative.png
+[  75% ] _update_scan_actions | buff_stun_on_hit.png
+[  75% ] _update_scan_actions | buff_stun_on_hit_negative.png
+[  76% ] _update_scan_actions | buff_trigger.png
+[  76% ] _update_scan_actions | buff_trigger_negative.png
+[  76% ] _update_scan_actions | buff_untargetable.png
+[  76% ] _update_scan_actions | buff_untargetable_negative.png
+[  76% ] _update_scan_actions | status_defending.png
+[  76% ] _update_scan_actions | status_sleeping.png
+[  76% ] _update_scan_actions | bag_cyan.png
+[  77% ] _update_scan_actions | bag_gold.png
+[  77% ] _update_scan_actions | bag_purple.png
+[  77% ] _update_scan_actions | bean_cyan.png
+[  77% ] _update_scan_actions | bean_gold.png
+[  77% ] _update_scan_actions | bean_purple.png
+[  77% ] _update_scan_actions | guard.png
+[  77% ] _update_scan_actions | stun.png
+[  78% ] _update_scan_actions | board.png
+[  78% ] _update_scan_actions | die_blue.png
+[  78% ] _update_scan_actions | die_green.png
+[  78% ] _update_scan_actions | die_grey.png
+[  78% ] _update_scan_actions | die_red.png
+[  78% ] _update_scan_actions | die_yellow.png
+[  78% ] _update_scan_actions | elite_ELT_3_40_east.png
+[  79% ] _update_scan_actions | elite_ELT_3_40_north.png
+[  79% ] _update_scan_actions | elite_ELT_3_40_sheet.png
+[  79% ] _update_scan_actions | elite_ELT_3_40_south.png
+[  79% ] _update_scan_actions | elite_ELT_3_40_west.png
+[  79% ] _update_scan_actions | elite_ELT_4_40_east.png
+[  79% ] _update_scan_actions | elite_ELT_4_40_north.png
+[  79% ] _update_scan_actions | elite_ELT_4_40_sheet.png
+[  80% ] _update_scan_actions | elite_ELT_4_40_south.png
+[  80% ] _update_scan_actions | elite_ELT_4_40_west.png
+[  80% ] _update_scan_actions | elite_ELT_5_40_east.png
+[  80% ] _update_scan_actions | elite_ELT_5_40_north.png
+[  80% ] _update_scan_actions | elite_ELT_5_40_sheet.png
+[  80% ] _update_scan_actions | elite_ELT_5_40_south.png
+[  80% ] _update_scan_actions | elite_ELT_5_40_west.png
+[  81% ] _update_scan_actions | elite_ELT_6_40_east.png
+[  81% ] _update_scan_actions | elite_ELT_6_40_north.png
+[  81% ] _update_scan_actions | elite_ELT_6_40_sheet.png
+[  81% ] _update_scan_actions | elite_ELT_6_40_south.png
+[  81% ] _update_scan_actions | elite_ELT_6_40_west.png
+[  81% ] _update_scan_actions | map_bauglir.png
+[  81% ] _update_scan_actions | sheet_captain.png
+[  82% ] _update_scan_actions | sheet_lorekeeper.png
+[  82% ] _update_scan_actions | sheet_pathfinder.png
+[  82% ] _update_scan_actions | sheet_vaultwarden.png
+[  82% ] _update_scan_actions | token_plus0.png
+[  82% ] _update_scan_actions | token_plus1.png
+[  82% ] _update_scan_actions | token_plus2.png
+[  82% ] _update_scan_actions | token_plus3.png
+[  83% ] _update_scan_actions | token_plus4.png
+[  83% ] _update_scan_actions | token_plus5.png
+[  83% ] _update_scan_actions | token_plus6.png
+[  83% ] _update_scan_actions | token_plus7.png
+[  83% ] _update_scan_actions | token_plus8.png
+[  83% ] _update_scan_actions | token_plus9.png
+[  83% ] _update_scan_actions | troll_40.png
+[  83% ] _update_scan_actions | troll_40_east.png
+[  84% ] _update_scan_actions | troll_40_east_idle.png
+[  84% ] _update_scan_actions | troll_40_east_walk_1.png
+[  84% ] _update_scan_actions | troll_40_east_walk_2.png
+[  84% ] _update_scan_actions | troll_40_north.png
+[  84% ] _update_scan_actions | troll_40_north_idle.png
+[  84% ] _update_scan_actions | troll_40_north_walk_1.png
+[  84% ] _update_scan_actions | troll_40_north_walk_2.png
+[  85% ] _update_scan_actions | troll_40_sheet.png
+[  85% ] _update_scan_actions | troll_40_south.png
+[  85% ] _update_scan_actions | troll_40_south_walk_1.png
+[  85% ] _update_scan_actions | troll_40_south_walk_2.png
+[  85% ] _update_scan_actions | troll_40_west.png
+[  85% ] _update_scan_actions | troll_40_west_idle.png
+[  85% ] _update_scan_actions | troll_40_west_walk_1.png
+[  86% ] _update_scan_actions | troll_40_west_walk_2.png
+[  86% ] _update_scan_actions | troll_64.png
+[  86% ] _update_scan_actions | troll_64_actions.png
+[  86% ] _update_scan_actions | arrow_down.png
+[  86% ] _update_scan_actions | arrow_left.png
+[  86% ] _update_scan_actions | arrow_right.png
+[  86% ] _update_scan_actions | arrow_shadow.png
+[  87% ] _update_scan_actions | arrow_up.png
+[  87% ] _update_scan_actions | btn_close.png
+[  87% ] _update_scan_actions | btn_close_hover.png
+[  87% ] _update_scan_actions | btn_keep.png
+[  87% ] _update_scan_actions | btn_keep_hover.png
+[  87% ] _update_scan_actions | icon_best_card.png
+[  87% ] _update_scan_actions | icon_cards_health.png
+[  88% ] _update_scan_actions | icon_legal.png
+[  88% ] _update_scan_actions | icon_response.png
+[  88% ] _update_scan_actions | icon_rule_tip.png
+[  88% ] _update_scan_actions | icon_switch_ai.png
+[  88% ] _update_scan_actions | panel_tip.png
+[  88% ] _update_scan_actions | panel_tip_title.png
+[  88% ] _update_scan_actions | pointer_click.png
+[  89% ] _update_scan_actions | ring_0.png
+[  89% ] _update_scan_actions | ring_1.png
+[  89% ] _update_scan_actions | ring_2.png
+[  89% ] _update_scan_actions | spot_0.png
+[  89% ] _update_scan_actions | spot_1.png
+[  89% ] _update_scan_actions | spot_2.png
+[  89% ] _update_scan_actions | toggle_stops_off.png
+[  90% ] _update_scan_actions | toggle_stops_on.png
+[  90% ] _update_scan_actions | toggle_tutorial_off.png
+[  90% ] _update_scan_actions | toggle_tutorial_on.png
+[  90% ] _update_scan_actions | banner_victory.png
+[  90% ] _update_scan_actions | confetti.png
+[  90% ] _update_scan_actions | firework.png
+[  90% ] _update_scan_actions | icon_close_tab.png
+[  91% ] _update_scan_actions | icon_close_tab_hover.png
+[  91% ] _update_scan_actions | icon_restart.png
+[  91% ] _update_scan_actions | icon_restart_hover.png
+[  91% ] _update_scan_actions | laurel_left.png
+[  91% ] _update_scan_actions | laurel_right.png
+[  91% ] _update_scan_actions | rays.png
+[  91% ] _update_scan_actions | sparkle.png
+[  92% ] _update_scan_actions | star.png
+[  92% ] _update_scan_actions | thanks_plaque.png
+[  92% ] _update_scan_actions | trophy.png
+[  92% ] _update_scan_actions | 01_torchlit_descent.ogg
+[  92% ] _update_scan_actions | 02_crypt_of_echoes.ogg
+[  92% ] _update_scan_actions | 03_iron_gate_march.ogg
+[  92% ] _update_scan_actions | 04_goblin_warrens.ogg
+[  93% ] _update_scan_actions | 05_mossy_catacombs.ogg
+[  93% ] _update_scan_actions | 06_trolls_lair.ogg
+[  93% ] _update_scan_actions | 07_underground_river.ogg
+[  93% ] _update_scan_actions | 08_forgotten_shrine.ogg
+[  93% ] _update_scan_actions | 09_trap_corridor.ogg
+[  93% ] _update_scan_actions | 10_last_torch.ogg
+[  93% ] _update_scan_actions | dungeon_combat.ogg
+[  94% ] _update_scan_actions | g9-road-theme.wav
+[  94% ] _update_scan_actions | g19-campfire-rest.wav
+[  94% ] _update_scan_actions | g19-torchlit-hall.wav
+[  94% ] _update_scan_actions | g19-trolls-stair.wav
+[  94% ] _update_scan_actions | intro.ogg
+[  94% ] _update_scan_actions | main_menu.ogg
+[  94% ] _update_scan_actions | race_select.ogg
+[  95% ] _update_scan_actions | victory.ogg
+[  95% ] _update_scan_actions | a05-brush-stroke.wav
+[  95% ] _update_scan_actions | a14-canvas-tap.wav
+[  95% ] _update_scan_actions | a22-two-bells.wav
+[  95% ] _update_scan_actions | a25-stamp.wav
+[  95% ] _update_scan_actions | r07-powerdown.wav
+[  95% ] _update_scan_actions | r14-saw-growl.wav
+[  96% ] _update_scan_actions | r28-deep-core.wav
+[  96% ] _update_scan_actions | artifacts.csv
+[  96% ] _update_scan_actions | bad_rewards.csv
+[  96% ] _update_scan_actions | boss_combat.csv
+[  96% ] _update_scan_actions | character.csv
+[  96% ] _update_scan_actions | consumables.csv
+[  96% ] _update_scan_actions | grid.csv
+[  97% ] _update_scan_actions | heritage.csv
+[  97% ] _update_scan_actions | keystones.csv
+[  97% ] _update_scan_actions | landscape.csv
+[  97% ] _update_scan_actions | skills.csv
+[  97% ] _update_scan_actions | traps.csv
+[  97% ] _update_scan_actions | unique_boss.csv
+[  97% ] _update_scan_actions | website_title_S02.png
+[  98% ] _update_scan_actions | g7_four_checked.png
+[  98% ] _update_scan_actions | g7_one_checked.png
+[  98% ] _update_scan_actions | g7_panel_pair.png
+[  98% ] _update_scan_actions | game_menu.png
+[  98% ] _update_scan_actions | menu_1920x1080.png
+[  98% ] _update_scan_actions | menu_borderless.png
+[  98% ] _update_scan_actions | fight_0.png
+[  99% ] _update_scan_actions | fight_1.png
+[  99% ] _update_scan_actions | title_0.png
+[  99% ] _update_scan_actions | title_1.png
+[  99% ] _update_scan_actions | breath_0.png
+[  99% ] _update_scan_actions | breath_1.png
+[  99% ] _update_scan_actions | breath_pair.png
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started (Re)Importing Assets (694 steps)
+[   0% ] reimport | Preparing files to reimport...
+[   0% ] reimport | Preparing files to reimport...
+[   0% ] reimport | Preparing files to reimport...
+[   0% ] reimport | Preparing files to reimport...
+[   0% ] reimport | Preparing files to reimport...
+[   0% ] reimport | Preparing files to reimport...
+[   0% ] reimport | Preparing files to reimport...
+[   1% ] reimport | Preparing files to reimport...
+[   1% ] reimport | Preparing files to reimport...
+[   1% ] reimport | Preparing files to reimport...
+[   1% ] reimport | Preparing files to reimport...
+[   1% ] reimport | Preparing files to reimport...
+[   1% ] reimport | Preparing files to reimport...
+[   1% ] reimport | Preparing files to reimport...
+[   2% ] reimport | Preparing files to reimport...
+[   2% ] reimport | Preparing files to reimport...
+[   2% ] reimport | Preparing files to reimport...
+[   2% ] reimport | Preparing files to reimport...
+[   2% ] reimport | Preparing files to reimport...
+[   2% ] reimport | Preparing files to reimport...
+[   2% ] reimport | Preparing files to reimport...
+[   3% ] reimport | Preparing files to reimport...
+[   3% ] reimport | Preparing files to reimport...
+[   3% ] reimport | Preparing files to reimport...
+[   3% ] reimport | Preparing files to reimport...
+[   3% ] reimport | Preparing files to reimport...
+[   3% ] reimport | Preparing files to reimport...
+[   3% ] reimport | Preparing files to reimport...
+[   4% ] reimport | Preparing files to reimport...
+[   4% ] reimport | Preparing files to reimport...
+[   4% ] reimport | Preparing files to reimport...
+[   4% ] reimport | Preparing files to reimport...
+[   4% ] reimport | Preparing files to reimport...
+[   4% ] reimport | Preparing files to reimport...
+[   4% ] reimport | Preparing files to reimport...
+[   5% ] reimport | Preparing files to reimport...
+[   5% ] reimport | Preparing files to reimport...
+[   5% ] reimport | Preparing files to reimport...
+[   5% ] reimport | Preparing files to reimport...
+[   5% ] reimport | Preparing files to reimport...
+[   5% ] reimport | Preparing files to reimport...
+[   5% ] reimport | Preparing files to reimport...
+[   6% ] reimport | Preparing files to reimport...
+[   6% ] reimport | Preparing files to reimport...
+[   6% ] reimport | Preparing files to reimport...
+[   6% ] reimport | Preparing files to reimport...
+[   6% ] reimport | Preparing files to reimport...
+[   6% ] reimport | Preparing files to reimport...
+[   6% ] reimport | Preparing files to reimport...
+[   7% ] reimport | Preparing files to reimport...
+[   7% ] reimport | Preparing files to reimport...
+[   7% ] reimport | Preparing files to reimport...
+[   7% ] reimport | Preparing files to reimport...
+[   7% ] reimport | Preparing files to reimport...
+[   7% ] reimport | Preparing files to reimport...
+[   7% ] reimport | Preparing files to reimport...
+[   8% ] reimport | Preparing files to reimport...
+[   8% ] reimport | Preparing files to reimport...
+[   8% ] reimport | Preparing files to reimport...
+[   8% ] reimport | Preparing files to reimport...
+[   8% ] reimport | Preparing files to reimport...
+[   8% ] reimport | Preparing files to reimport...
+[   8% ] reimport | Preparing files to reimport...
+[   9% ] reimport | Preparing files to reimport...
+[   9% ] reimport | Preparing files to reimport...
+[   9% ] reimport | Preparing files to reimport...
+[   9% ] reimport | Preparing files to reimport...
+[   9% ] reimport | Preparing files to reimport...
+[   9% ] reimport | Preparing files to reimport...
+[   9% ] reimport | Preparing files to reimport...
+[  10% ] reimport | Preparing files to reimport...
+[  10% ] reimport | Preparing files to reimport...
+[  10% ] reimport | Preparing files to reimport...
+[  10% ] reimport | Preparing files to reimport...
+[  10% ] reimport | Preparing files to reimport...
+[  10% ] reimport | Preparing files to reimport...
+[  10% ] reimport | Preparing files to reimport...
+[  11% ] reimport | Preparing files to reimport...
+[  11% ] reimport | Preparing files to reimport...
+[  11% ] reimport | Preparing files to reimport...
+[  11% ] reimport | Preparing files to reimport...
+[  11% ] reimport | Preparing files to reimport...
+[  11% ] reimport | Preparing files to reimport...
+[  11% ] reimport | Preparing files to reimport...
+[  12% ] reimport | Preparing files to reimport...
+[  12% ] reimport | Preparing files to reimport...
+[  12% ] reimport | Preparing files to reimport...
+[  12% ] reimport | Preparing files to reimport...
+[  12% ] reimport | Preparing files to reimport...
+[  12% ] reimport | Preparing files to reimport...
+[  12% ] reimport | Preparing files to reimport...
+[  13% ] reimport | Preparing files to reimport...
+[  13% ] reimport | Preparing files to reimport...
+[  13% ] reimport | Preparing files to reimport...
+[  13% ] reimport | Preparing files to reimport...
+[  13% ] reimport | Preparing files to reimport...
+[  13% ] reimport | Preparing files to reimport...
+[  13% ] reimport | Preparing files to reimport...
+[  14% ] reimport | Preparing files to reimport...
+[  14% ] reimport | Preparing files to reimport...
+[  14% ] reimport | Preparing files to reimport...
+[  14% ] reimport | Preparing files to reimport...
+[  14% ] reimport | Preparing files to reimport...
+[  14% ] reimport | Preparing files to reimport...
+[  14% ] reimport | Preparing files to reimport...
+[  15% ] reimport | Preparing files to reimport...
+[  15% ] reimport | Preparing files to reimport...
+[  15% ] reimport | Preparing files to reimport...
+[  15% ] reimport | Preparing files to reimport...
+[  15% ] reimport | Preparing files to reimport...
+[  15% ] reimport | Preparing files to reimport...
+[  15% ] reimport | Preparing files to reimport...
+[  16% ] reimport | Preparing files to reimport...
+[  16% ] reimport | Preparing files to reimport...
+[  16% ] reimport | Preparing files to reimport...
+[  16% ] reimport | Preparing files to reimport...
+[  16% ] reimport | Preparing files to reimport...
+[  16% ] reimport | Preparing files to reimport...
+[  16% ] reimport | Preparing files to reimport...
+[  17% ] reimport | Preparing files to reimport...
+[  17% ] reimport | Preparing files to reimport...
+[  17% ] reimport | Preparing files to reimport...
+[  17% ] reimport | Preparing files to reimport...
+[  17% ] reimport | Preparing files to reimport...
+[  17% ] reimport | Preparing files to reimport...
+[  17% ] reimport | Preparing files to reimport...
+[  18% ] reimport | Preparing files to reimport...
+[  18% ] reimport | Preparing files to reimport...
+[  18% ] reimport | Preparing files to reimport...
+[  18% ] reimport | Preparing files to reimport...
+[  18% ] reimport | Preparing files to reimport...
+[  18% ] reimport | Preparing files to reimport...
+[  18% ] reimport | Preparing files to reimport...
+[  19% ] reimport | Preparing files to reimport...
+[  19% ] reimport | Preparing files to reimport...
+[  19% ] reimport | Preparing files to reimport...
+[  19% ] reimport | Preparing files to reimport...
+[  19% ] reimport | Preparing files to reimport...
+[  19% ] reimport | Preparing files to reimport...
+[  20% ] reimport | Preparing files to reimport...
+[  20% ] reimport | Preparing files to reimport...
+[  20% ] reimport | Preparing files to reimport...
+[  20% ] reimport | Preparing files to reimport...
+[  20% ] reimport | Preparing files to reimport...
+[  20% ] reimport | Preparing files to reimport...
+[  20% ] reimport | Preparing files to reimport...
+[  21% ] reimport | Preparing files to reimport...
+[  21% ] reimport | Preparing files to reimport...
+[  21% ] reimport | Preparing files to reimport...
+[  21% ] reimport | Preparing files to reimport...
+[  21% ] reimport | Preparing files to reimport...
+[  21% ] reimport | Preparing files to reimport...
+[  21% ] reimport | Preparing files to reimport...
+[  22% ] reimport | Preparing files to reimport...
+[  22% ] reimport | Preparing files to reimport...
+[  22% ] reimport | Preparing files to reimport...
+[  22% ] reimport | Preparing files to reimport...
+[  22% ] reimport | Preparing files to reimport...
+[  22% ] reimport | Preparing files to reimport...
+[  22% ] reimport | Preparing files to reimport...
+[  23% ] reimport | Preparing files to reimport...
+[  23% ] reimport | Preparing files to reimport...
+[  23% ] reimport | Preparing files to reimport...
+[  23% ] reimport | Preparing files to reimport...
+[  23% ] reimport | Preparing files to reimport...
+[  23% ] reimport | Preparing files to reimport...
+[  23% ] reimport | Preparing files to reimport...
+[  24% ] reimport | Preparing files to reimport...
+[  24% ] reimport | Preparing files to reimport...
+[  24% ] reimport | Preparing files to reimport...
+[  24% ] reimport | Preparing files to reimport...
+[  24% ] reimport | Preparing files to reimport...
+[  24% ] reimport | Preparing files to reimport...
+[  24% ] reimport | Preparing files to reimport...
+[  25% ] reimport | Preparing files to reimport...
+[  25% ] reimport | Preparing files to reimport...
+[  25% ] reimport | Preparing files to reimport...
+[  25% ] reimport | Preparing files to reimport...
+[  25% ] reimport | Preparing files to reimport...
+[  25% ] reimport | Preparing files to reimport...
+[  25% ] reimport | Preparing files to reimport...
+[  26% ] reimport | Preparing files to reimport...
+[  26% ] reimport | Preparing files to reimport...
+[  26% ] reimport | Preparing files to reimport...
+[  26% ] reimport | Preparing files to reimport...
+[  26% ] reimport | Preparing files to reimport...
+[  26% ] reimport | Preparing files to reimport...
+[  26% ] reimport | Preparing files to reimport...
+[  27% ] reimport | Preparing files to reimport...
+[  27% ] reimport | Preparing files to reimport...
+[  27% ] reimport | Preparing files to reimport...
+[  27% ] reimport | Preparing files to reimport...
+[  27% ] reimport | Preparing files to reimport...
+[  27% ] reimport | Preparing files to reimport...
+[  27% ] reimport | Preparing files to reimport...
+[  28% ] reimport | Preparing files to reimport...
+[  28% ] reimport | Preparing files to reimport...
+[  28% ] reimport | Preparing files to reimport...
+[  28% ] reimport | Preparing files to reimport...
+[  28% ] reimport | Preparing files to reimport...
+[  28% ] reimport | Preparing files to reimport...
+[  28% ] reimport | Preparing files to reimport...
+[  29% ] reimport | Preparing files to reimport...
+[  29% ] reimport | Preparing files to reimport...
+[  29% ] reimport | Preparing files to reimport...
+[  29% ] reimport | Preparing files to reimport...
+[  29% ] reimport | Preparing files to reimport...
+[  29% ] reimport | Preparing files to reimport...
+[  29% ] reimport | Preparing files to reimport...
+[  30% ] reimport | Preparing files to reimport...
+[  30% ] reimport | Preparing files to reimport...
+[  30% ] reimport | Preparing files to reimport...
+[  30% ] reimport | Preparing files to reimport...
+[  30% ] reimport | Preparing files to reimport...
+[  30% ] reimport | Preparing files to reimport...
+[  30% ] reimport | Preparing files to reimport...
+[  31% ] reimport | Preparing files to reimport...
+[  31% ] reimport | Preparing files to reimport...
+[  31% ] reimport | Preparing files to reimport...
+[  31% ] reimport | Preparing files to reimport...
+[  31% ] reimport | Preparing files to reimport...
+[  31% ] reimport | Preparing files to reimport...
+[  31% ] reimport | Preparing files to reimport...
+[  32% ] reimport | Preparing files to reimport...
+[  32% ] reimport | Preparing files to reimport...
+[  32% ] reimport | Preparing files to reimport...
+[  32% ] reimport | Preparing files to reimport...
+[  32% ] reimport | Preparing files to reimport...
+[  32% ] reimport | Preparing files to reimport...
+[  32% ] reimport | Preparing files to reimport...
+[  33% ] reimport | Preparing files to reimport...
+[  33% ] reimport | Preparing files to reimport...
+[  33% ] reimport | Preparing files to reimport...
+[  33% ] reimport | Preparing files to reimport...
+[  33% ] reimport | Preparing files to reimport...
+[  33% ] reimport | Preparing files to reimport...
+[  33% ] reimport | Preparing files to reimport...
+[  34% ] reimport | Preparing files to reimport...
+[  34% ] reimport | Preparing files to reimport...
+[  34% ] reimport | Preparing files to reimport...
+[  34% ] reimport | Preparing files to reimport...
+[  34% ] reimport | Preparing files to reimport...
+[  34% ] reimport | Preparing files to reimport...
+[  34% ] reimport | Preparing files to reimport...
+[  35% ] reimport | Preparing files to reimport...
+[  35% ] reimport | Preparing files to reimport...
+[  35% ] reimport | Preparing files to reimport...
+[  35% ] reimport | Preparing files to reimport...
+[  35% ] reimport | Preparing files to reimport...
+[  35% ] reimport | Preparing files to reimport...
+[  35% ] reimport | Preparing files to reimport...
+[  36% ] reimport | Preparing files to reimport...
+[  36% ] reimport | Preparing files to reimport...
+[  36% ] reimport | Preparing files to reimport...
+[  36% ] reimport | Preparing files to reimport...
+[  36% ] reimport | Preparing files to reimport...
+[  36% ] reimport | Preparing files to reimport...
+[  36% ] reimport | Preparing files to reimport...
+[  37% ] reimport | Preparing files to reimport...
+[  37% ] reimport | Preparing files to reimport...
+[  37% ] reimport | Preparing files to reimport...
+[  37% ] reimport | Preparing files to reimport...
+[  37% ] reimport | Preparing files to reimport...
+[  37% ] reimport | Preparing files to reimport...
+[  37% ] reimport | Preparing files to reimport...
+[  38% ] reimport | Preparing files to reimport...
+[  38% ] reimport | Preparing files to reimport...
+[  38% ] reimport | Preparing files to reimport...
+[  38% ] reimport | Preparing files to reimport...
+[  38% ] reimport | Preparing files to reimport...
+[  38% ] reimport | Preparing files to reimport...
+[  38% ] reimport | Preparing files to reimport...
+[  39% ] reimport | Preparing files to reimport...
+[  39% ] reimport | Preparing files to reimport...
+[  39% ] reimport | Preparing files to reimport...
+[  39% ] reimport | Preparing files to reimport...
+[  39% ] reimport | Preparing files to reimport...
+[  39% ] reimport | Preparing files to reimport...
+[  40% ] reimport | Preparing files to reimport...
+[  40% ] reimport | Preparing files to reimport...
+[  40% ] reimport | Preparing files to reimport...
+[  40% ] reimport | Preparing files to reimport...
+[  40% ] reimport | Preparing files to reimport...
+[  40% ] reimport | Preparing files to reimport...
+[  40% ] reimport | Preparing files to reimport...
+[  41% ] reimport | Preparing files to reimport...
+[  41% ] reimport | Preparing files to reimport...
+[  41% ] reimport | Preparing files to reimport...
+[  41% ] reimport | Preparing files to reimport...
+[  41% ] reimport | Preparing files to reimport...
+[  41% ] reimport | Preparing files to reimport...
+[  41% ] reimport | Preparing files to reimport...
+[  42% ] reimport | Preparing files to reimport...
+[  42% ] reimport | Preparing files to reimport...
+[  42% ] reimport | Preparing files to reimport...
+[  42% ] reimport | Preparing files to reimport...
+[  42% ] reimport | Preparing files to reimport...
+[  42% ] reimport | Preparing files to reimport...
+[  42% ] reimport | Preparing files to reimport...
+[  43% ] reimport | Preparing files to reimport...
+[  43% ] reimport | Preparing files to reimport...
+[  43% ] reimport | Preparing files to reimport...
+[  43% ] reimport | Preparing files to reimport...
+[  43% ] reimport | Preparing files to reimport...
+[  43% ] reimport | Preparing files to reimport...
+[  43% ] reimport | Preparing files to reimport...
+[  44% ] reimport | Preparing files to reimport...
+[  44% ] reimport | Preparing files to reimport...
+[  44% ] reimport | Preparing files to reimport...
+[  44% ] reimport | Preparing files to reimport...
+[  44% ] reimport | Preparing files to reimport...
+[  44% ] reimport | Preparing files to reimport...
+[  44% ] reimport | Preparing files to reimport...
+[  45% ] reimport | Preparing files to reimport...
+[  45% ] reimport | Preparing files to reimport...
+[  45% ] reimport | Preparing files to reimport...
+[  45% ] reimport | Preparing files to reimport...
+[  45% ] reimport | Preparing files to reimport...
+[  45% ] reimport | Preparing files to reimport...
+[  45% ] reimport | Preparing files to reimport...
+[  46% ] reimport | Preparing files to reimport...
+[  46% ] reimport | Preparing files to reimport...
+[  46% ] reimport | Preparing files to reimport...
+[  46% ] reimport | Preparing files to reimport...
+[  46% ] reimport | Preparing files to reimport...
+[  46% ] reimport | Preparing files to reimport...
+[  46% ] reimport | Preparing files to reimport...
+[  47% ] reimport | Preparing files to reimport...
+[  47% ] reimport | Preparing files to reimport...
+[  47% ] reimport | Preparing files to reimport...
+[  47% ] reimport | Preparing files to reimport...
+[  47% ] reimport | Preparing files to reimport...
+[  47% ] reimport | Preparing files to reimport...
+[  47% ] reimport | Preparing files to reimport...
+[  48% ] reimport | Preparing files to reimport...
+[  48% ] reimport | Preparing files to reimport...
+[  48% ] reimport | Preparing files to reimport...
+[  48% ] reimport | Preparing files to reimport...
+[  48% ] reimport | Preparing files to reimport...
+[  48% ] reimport | Preparing files to reimport...
+[  48% ] reimport | Preparing files to reimport...
+[  49% ] reimport | Preparing files to reimport...
+[  49% ] reimport | Preparing files to reimport...
+[  49% ] reimport | Preparing files to reimport...
+[  49% ] reimport | Preparing files to reimport...
+[  49% ] reimport | Preparing files to reimport...
+[  49% ] reimport | Preparing files to reimport...
+[  49% ] reimport | Preparing files to reimport...
+[  50% ] reimport | Preparing files to reimport...
+[  50% ] reimport | Preparing files to reimport...
+[  50% ] reimport | Preparing files to reimport...
+[  50% ] reimport | Preparing files to reimport...
+[  50% ] reimport | Preparing files to reimport...
+[  50% ] reimport | Preparing files to reimport...
+[  50% ] reimport | Preparing files to reimport...
+[  51% ] reimport | Preparing files to reimport...
+[  51% ] reimport | Preparing files to reimport...
+[  51% ] reimport | Preparing files to reimport...
+[  51% ] reimport | Preparing files to reimport...
+[  51% ] reimport | Preparing files to reimport...
+[  51% ] reimport | Preparing files to reimport...
+[  51% ] reimport | Preparing files to reimport...
+[  52% ] reimport | Preparing files to reimport...
+[  52% ] reimport | Preparing files to reimport...
+[  52% ] reimport | Preparing files to reimport...
+[  52% ] reimport | Preparing files to reimport...
+[  52% ] reimport | Preparing files to reimport...
+[  52% ] reimport | Preparing files to reimport...
+[  52% ] reimport | Preparing files to reimport...
+[  53% ] reimport | Preparing files to reimport...
+[  53% ] reimport | Preparing files to reimport...
+[  53% ] reimport | Preparing files to reimport...
+[  53% ] reimport | Preparing files to reimport...
+[  53% ] reimport | Preparing files to reimport...
+[  53% ] reimport | Preparing files to reimport...
+[  53% ] reimport | Preparing files to reimport...
+[  54% ] reimport | Preparing files to reimport...
+[  54% ] reimport | Preparing files to reimport...
+[  54% ] reimport | Preparing files to reimport...
+[  54% ] reimport | Preparing files to reimport...
+[  54% ] reimport | Preparing files to reimport...
+[  54% ] reimport | Preparing files to reimport...
+[  54% ] reimport | Preparing files to reimport...
+[  55% ] reimport | Preparing files to reimport...
+[  55% ] reimport | Preparing files to reimport...
+[  55% ] reimport | Preparing files to reimport...
+[  55% ] reimport | Preparing files to reimport...
+[  55% ] reimport | Preparing files to reimport...
+[  55% ] reimport | Preparing files to reimport...
+[  55% ] reimport | Preparing files to reimport...
+[  56% ] reimport | Preparing files to reimport...
+[  56% ] reimport | Preparing files to reimport...
+[  56% ] reimport | Preparing files to reimport...
+[  56% ] reimport | Preparing files to reimport...
+[  56% ] reimport | Preparing files to reimport...
+[  56% ] reimport | Preparing files to reimport...
+[  56% ] reimport | Preparing files to reimport...
+[  57% ] reimport | Preparing files to reimport...
+[  57% ] reimport | Preparing files to reimport...
+[  57% ] reimport | Preparing files to reimport...
+[  57% ] reimport | Preparing files to reimport...
+[  57% ] reimport | Preparing files to reimport...
+[  57% ] reimport | Preparing files to reimport...
+[  57% ] reimport | Preparing files to reimport...
+[  58% ] reimport | Preparing files to reimport...
+[  58% ] reimport | Preparing files to reimport...
+[  58% ] reimport | Preparing files to reimport...
+[  58% ] reimport | Preparing files to reimport...
+[  58% ] reimport | Preparing files to reimport...
+[  58% ] reimport | Preparing files to reimport...
+[  58% ] reimport | Preparing files to reimport...
+[  59% ] reimport | Preparing files to reimport...
+[  59% ] reimport | Preparing files to reimport...
+[  59% ] reimport | Preparing files to reimport...
+[  59% ] reimport | Preparing files to reimport...
+[  59% ] reimport | Preparing files to reimport...
+[  59% ] reimport | Preparing files to reimport...
+[  60% ] reimport | Preparing files to reimport...
+[  60% ] reimport | Preparing files to reimport...
+[  60% ] reimport | Preparing files to reimport...
+[  60% ] reimport | Preparing files to reimport...
+[  60% ] reimport | Preparing files to reimport...
+[  60% ] reimport | Preparing files to reimport...
+[  60% ] reimport | Preparing files to reimport...
+[  61% ] reimport | Preparing files to reimport...
+[  61% ] reimport | Preparing files to reimport...
+[  61% ] reimport | Preparing files to reimport...
+[  61% ] reimport | Preparing files to reimport...
+[  61% ] reimport | Preparing files to reimport...
+[  61% ] reimport | Preparing files to reimport...
+[  61% ] reimport | Preparing files to reimport...
+[  62% ] reimport | Preparing files to reimport...
+[  62% ] reimport | Preparing files to reimport...
+[  62% ] reimport | Preparing files to reimport...
+[  62% ] reimport | Preparing files to reimport...
+[  62% ] reimport | Preparing files to reimport...
+[  62% ] reimport | Preparing files to reimport...
+[  62% ] reimport | Preparing files to reimport...
+[  63% ] reimport | Preparing files to reimport...
+[  63% ] reimport | Preparing files to reimport...
+[  63% ] reimport | Preparing files to reimport...
+[  63% ] reimport | Preparing files to reimport...
+[  63% ] reimport | Preparing files to reimport...
+[  63% ] reimport | Preparing files to reimport...
+[  63% ] reimport | Preparing files to reimport...
+[  64% ] reimport | Preparing files to reimport...
+[  64% ] reimport | Preparing files to reimport...
+[  64% ] reimport | Preparing files to reimport...
+[  64% ] reimport | Preparing files to reimport...
+[  64% ] reimport | Preparing files to reimport...
+[  64% ] reimport | Preparing files to reimport...
+[  64% ] reimport | Preparing files to reimport...
+[  65% ] reimport | Preparing files to reimport...
+[  65% ] reimport | Preparing files to reimport...
+[  65% ] reimport | Preparing files to reimport...
+[  65% ] reimport | Preparing files to reimport...
+[  65% ] reimport | Preparing files to reimport...
+[  65% ] reimport | Preparing files to reimport...
+[  65% ] reimport | Preparing files to reimport...
+[  66% ] reimport | Preparing files to reimport...
+[  66% ] reimport | Preparing files to reimport...
+[  66% ] reimport | Preparing files to reimport...
+[  66% ] reimport | Preparing files to reimport...
+[  66% ] reimport | Preparing files to reimport...
+[  66% ] reimport | Preparing files to reimport...
+[  66% ] reimport | Preparing files to reimport...
+[  67% ] reimport | Preparing files to reimport...
+[  67% ] reimport | Preparing files to reimport...
+[  67% ] reimport | Preparing files to reimport...
+[  67% ] reimport | Preparing files to reimport...
+[  67% ] reimport | Preparing files to reimport...
+[  67% ] reimport | Preparing files to reimport...
+[  67% ] reimport | Preparing files to reimport...
+[  68% ] reimport | Preparing files to reimport...
+[  68% ] reimport | Preparing files to reimport...
+[  68% ] reimport | Preparing files to reimport...
+[  68% ] reimport | Preparing files to reimport...
+[  68% ] reimport | Preparing files to reimport...
+[  68% ] reimport | Preparing files to reimport...
+[  68% ] reimport | Preparing files to reimport...
+[  69% ] reimport | Preparing files to reimport...
+[  69% ] reimport | Preparing files to reimport...
+[  69% ] reimport | Preparing files to reimport...
+[  69% ] reimport | Preparing files to reimport...
+[  69% ] reimport | Preparing files to reimport...
+[  69% ] reimport | Preparing files to reimport...
+[  69% ] reimport | Preparing files to reimport...
+[  70% ] reimport | Preparing files to reimport...
+[  70% ] reimport | Preparing files to reimport...
+[  70% ] reimport | Preparing files to reimport...
+[  70% ] reimport | Preparing files to reimport...
+[  70% ] reimport | Preparing files to reimport...
+[  70% ] reimport | Preparing files to reimport...
+[  70% ] reimport | Preparing files to reimport...
+[  71% ] reimport | Preparing files to reimport...
+[  71% ] reimport | Preparing files to reimport...
+[  71% ] reimport | Preparing files to reimport...
+[  71% ] reimport | Preparing files to reimport...
+[  71% ] reimport | Preparing files to reimport...
+[  71% ] reimport | Preparing files to reimport...
+[  71% ] reimport | Preparing files to reimport...
+[  72% ] reimport | Preparing files to reimport...
+[  72% ] reimport | Preparing files to reimport...
+[  72% ] reimport | Preparing files to reimport...
+[  72% ] reimport | Preparing files to reimport...
+[  72% ] reimport | Preparing files to reimport...
+[  72% ] reimport | Preparing files to reimport...
+[  72% ] reimport | Preparing files to reimport...
+[  73% ] reimport | Preparing files to reimport...
+[  73% ] reimport | Preparing files to reimport...
+[  73% ] reimport | Preparing files to reimport...
+[  73% ] reimport | Preparing files to reimport...
+[  73% ] reimport | Preparing files to reimport...
+[  73% ] reimport | Preparing files to reimport...
+[  73% ] reimport | Preparing files to reimport...
+[  74% ] reimport | Preparing files to reimport...
+[  74% ] reimport | Preparing files to reimport...
+[  74% ] reimport | Preparing files to reimport...
+[  74% ] reimport | Preparing files to reimport...
+[  74% ] reimport | Preparing files to reimport...
+[  74% ] reimport | Preparing files to reimport...
+[  74% ] reimport | Preparing files to reimport...
+[  75% ] reimport | Preparing files to reimport...
+[  75% ] reimport | Preparing files to reimport...
+[  75% ] reimport | Preparing files to reimport...
+[  75% ] reimport | Preparing files to reimport...
+[  75% ] reimport | Preparing files to reimport...
+[  75% ] reimport | Preparing files to reimport...
+[  75% ] reimport | Preparing files to reimport...
+[  76% ] reimport | Preparing files to reimport...
+[  76% ] reimport | Preparing files to reimport...
+[  76% ] reimport | Preparing files to reimport...
+[  76% ] reimport | Preparing files to reimport...
+[  76% ] reimport | Preparing files to reimport...
+[  76% ] reimport | Preparing files to reimport...
+[  76% ] reimport | Preparing files to reimport...
+[  77% ] reimport | Preparing files to reimport...
+[  77% ] reimport | Preparing files to reimport...
+[  77% ] reimport | Preparing files to reimport...
+[  77% ] reimport | Preparing files to reimport...
+[  77% ] reimport | Preparing files to reimport...
+[  77% ] reimport | Preparing files to reimport...
+[  77% ] reimport | Preparing files to reimport...
+[  78% ] reimport | Preparing files to reimport...
+[  78% ] reimport | Preparing files to reimport...
+[  78% ] reimport | Preparing files to reimport...
+[  78% ] reimport | Preparing files to reimport...
+[  78% ] reimport | Preparing files to reimport...
+[  78% ] reimport | Preparing files to reimport...
+[  78% ] reimport | Preparing files to reimport...
+[  79% ] reimport | Preparing files to reimport...
+[  79% ] reimport | Preparing files to reimport...
+[  79% ] reimport | Preparing files to reimport...
+[  79% ] reimport | Preparing files to reimport...
+[  79% ] reimport | Preparing files to reimport...
+[  79% ] reimport | Preparing files to reimport...
+[  80% ] reimport | Preparing files to reimport...
+[  80% ] reimport | Preparing files to reimport...
+[  80% ] reimport | Preparing files to reimport...
+[  80% ] reimport | Preparing files to reimport...
+[  80% ] reimport | Preparing files to reimport...
+[  80% ] reimport | Preparing files to reimport...
+[  80% ] reimport | Preparing files to reimport...
+[  81% ] reimport | Preparing files to reimport...
+[  81% ] reimport | Preparing files to reimport...
+[  81% ] reimport | Preparing files to reimport...
+[  81% ] reimport | Preparing files to reimport...
+[  81% ] reimport | Preparing files to reimport...
+[  81% ] reimport | Preparing files to reimport...
+[  81% ] reimport | Preparing files to reimport...
+[  82% ] reimport | Preparing files to reimport...
+[  82% ] reimport | Preparing files to reimport...
+[  82% ] reimport | Preparing files to reimport...
+[  82% ] reimport | Preparing files to reimport...
+[  82% ] reimport | Preparing files to reimport...
+[  82% ] reimport | Preparing files to reimport...
+[  82% ] reimport | Preparing files to reimport...
+[  83% ] reimport | Preparing files to reimport...
+[  83% ] reimport | Preparing files to reimport...
+[  83% ] reimport | Preparing files to reimport...
+[  83% ] reimport | Preparing files to reimport...
+[  83% ] reimport | Preparing files to reimport...
+[  83% ] reimport | Preparing files to reimport...
+[  83% ] reimport | Preparing files to reimport...
+[  84% ] reimport | Preparing files to reimport...
+[  84% ] reimport | Preparing files to reimport...
+[  84% ] reimport | Preparing files to reimport...
+[  84% ] reimport | Preparing files to reimport...
+[  84% ] reimport | Preparing files to reimport...
+[  84% ] reimport | Preparing files to reimport...
+[  84% ] reimport | Preparing files to reimport...
+[  85% ] reimport | Preparing files to reimport...
+[  85% ] reimport | Preparing files to reimport...
+[  85% ] reimport | Preparing files to reimport...
+[  85% ] reimport | Preparing files to reimport...
+[  85% ] reimport | Preparing files to reimport...
+[  85% ] reimport | Preparing files to reimport...
+[  85% ] reimport | Preparing files to reimport...
+[  86% ] reimport | Preparing files to reimport...
+[  86% ] reimport | Preparing files to reimport...
+[  86% ] reimport | Preparing files to reimport...
+[  86% ] reimport | Preparing files to reimport...
+[  86% ] reimport | Preparing files to reimport...
+[  86% ] reimport | Preparing files to reimport...
+[  86% ] reimport | Preparing files to reimport...
+[  87% ] reimport | Preparing files to reimport...
+[  87% ] reimport | Preparing files to reimport...
+[  87% ] reimport | Preparing files to reimport...
+[  87% ] reimport | Preparing files to reimport...
+[  87% ] reimport | Preparing files to reimport...
+[  87% ] reimport | Preparing files to reimport...
+[  87% ] reimport | Preparing files to reimport...
+[  88% ] reimport | Preparing files to reimport...
+[  88% ] reimport | Preparing files to reimport...
+[  88% ] reimport | Preparing files to reimport...
+[  88% ] reimport | Preparing files to reimport...
+[  88% ] reimport | Preparing files to reimport...
+[  88% ] reimport | Preparing files to reimport...
+[  88% ] reimport | Preparing files to reimport...
+[  89% ] reimport | Preparing files to reimport...
+[  89% ] reimport | Preparing files to reimport...
+[  89% ] reimport | Preparing files to reimport...
+[  89% ] reimport | Preparing files to reimport...
+[  89% ] reimport | Preparing files to reimport...
+[  89% ] reimport | Preparing files to reimport...
+[  89% ] reimport | Preparing files to reimport...
+[  90% ] reimport | Preparing files to reimport...
+[  90% ] reimport | Preparing files to reimport...
+[  90% ] reimport | Preparing files to reimport...
+[  90% ] reimport | Preparing files to reimport...
+[  90% ] reimport | Preparing files to reimport...
+[  90% ] reimport | Preparing files to reimport...
+[  90% ] reimport | Preparing files to reimport...
+[  91% ] reimport | Preparing files to reimport...
+[  91% ] reimport | Preparing files to reimport...
+[  91% ] reimport | Preparing files to reimport...
+[  91% ] reimport | Preparing files to reimport...
+[  91% ] reimport | Preparing files to reimport...
+[  91% ] reimport | Preparing files to reimport...
+[  91% ] reimport | Preparing files to reimport...
+[  92% ] reimport | Preparing files to reimport...
+[  92% ] reimport | Preparing files to reimport...
+[  92% ] reimport | Preparing files to reimport...
+[  92% ] reimport | Preparing files to reimport...
+[  92% ] reimport | Preparing files to reimport...
+[  92% ] reimport | Preparing files to reimport...
+[  92% ] reimport | Preparing files to reimport...
+[  93% ] reimport | Preparing files to reimport...
+[  93% ] reimport | Preparing files to reimport...
+[  93% ] reimport | Preparing files to reimport...
+[  93% ] reimport | Preparing files to reimport...
+[  93% ] reimport | Preparing files to reimport...
+[  93% ] reimport | Preparing files to reimport...
+[  93% ] reimport | Preparing files to reimport...
+[  94% ] reimport | Preparing files to reimport...
+[  94% ] reimport | Preparing files to reimport...
+[  94% ] reimport | Preparing files to reimport...
+[  94% ] reimport | Preparing files to reimport...
+[  94% ] reimport | Preparing files to reimport...
+[  94% ] reimport | Preparing files to reimport...
+[  94% ] reimport | Preparing files to reimport...
+[  95% ] reimport | Preparing files to reimport...
+[  95% ] reimport | Preparing files to reimport...
+[  95% ] reimport | Preparing files to reimport...
+[  95% ] reimport | Preparing files to reimport...
+[  95% ] reimport | Preparing files to reimport...
+[  95% ] reimport | Preparing files to reimport...
+[  95% ] reimport | Preparing files to reimport...
+[  96% ] reimport | Preparing files to reimport...
+[  96% ] reimport | Preparing files to reimport...
+[  96% ] reimport | Preparing files to reimport...
+[  96% ] reimport | Preparing files to reimport...
+[  96% ] reimport | Preparing files to reimport...
+[  96% ] reimport | Preparing files to reimport...
+[  96% ] reimport | Preparing files to reimport...
+[  97% ] reimport | Preparing files to reimport...
+[  97% ] reimport | Preparing files to reimport...
+[  97% ] reimport | Preparing files to reimport...
+[  97% ] reimport | Preparing files to reimport...
+[  97% ] reimport | Preparing files to reimport...
+[  97% ] reimport | Preparing files to reimport...
+[  97% ] reimport | Preparing files to reimport...
+[  98% ] reimport | Preparing files to reimport...
+[  98% ] reimport | Preparing files to reimport...
+[  98% ] reimport | Preparing files to reimport...
+[  98% ] reimport | Preparing files to reimport...
+[  98% ] reimport | Preparing files to reimport...
+[  98% ] reimport | Preparing files to reimport...
+[  98% ] reimport | Preparing files to reimport...
+[  99% ] reimport | Preparing files to reimport...
+[  99% ] reimport | Preparing files to reimport...
+[  99% ] reimport | Preparing files to reimport...
+[  99% ] reimport | Preparing files to reimport...
+[  99% ] reimport | Preparing files to reimport...
+[   0% ] reimport | Executing pre-reimport operations...
+[   0% ] reimport | artifacts.csv
+[   0% ] reimport | IMFellDWPica-Regular.ttf
+[   0% ] reimport | artifacts.csv
+[   0% ] reimport | IMFellDWPica-Regular.ttf
+[   0% ] reimport | 08_forgotten_shrine.ogg
+[   0% ] reimport | 09_trap_corridor.ogg
+[   0% ] reimport | 10_last_torch.ogg
+[   1% ] reimport | dungeon_combat.ogg
+[   1% ] reimport | intro.ogg
+[   1% ] reimport | main_menu.ogg
+[   1% ] reimport | race_select.ogg
+[   1% ] reimport | victory.ogg
+[   1% ] reimport | 07_underground_river.ogg
+[   1% ] reimport | 06_trolls_lair.ogg
+[   2% ] reimport | 05_mossy_catacombs.ogg
+[   2% ] reimport | 04_goblin_warrens.ogg
+[   2% ] reimport | 03_iron_gate_march.ogg
+[   2% ] reimport | artifacts.csv
+[   2% ] reimport | IMFellDWPica-Regular.ttf
+[   2% ] reimport | 08_forgotten_shrine.ogg
+[   2% ] reimport | 09_trap_corridor.ogg
+[   3% ] reimport | 10_last_torch.ogg
+[   3% ] reimport | dungeon_combat.ogg
+[   3% ] reimport | intro.ogg
+[   3% ] reimport | main_menu.ogg
+[   3% ] reimport | race_select.ogg
+[   3% ] reimport | victory.ogg
+[   3% ] reimport | 07_underground_river.ogg
+[   4% ] reimport | 06_trolls_lair.ogg
+[   4% ] reimport | 05_mossy_catacombs.ogg
+[   4% ] reimport | 04_goblin_warrens.ogg
+[   4% ] reimport | 03_iron_gate_march.ogg
+[   4% ] reimport | 02_crypt_of_echoes.ogg
+[   4% ] reimport | 01_torchlit_descent.ogg
+[   4% ] reimport | icon_settings.png
+[   5% ] reimport | icon_quit_hover.png
+[   5% ] reimport | icon_quit.png
+[   5% ] reimport | icon_menu_hover.png
+[   5% ] reimport | icon_menu.png
+[   5% ] reimport | icon_fight_hover.png
+[   5% ] reimport | icon_settings_hover.png
+[   5% ] reimport | logo_famed.png
+[   6% ] reimport | logo_famed_px.png
+[   6% ] reimport | ATK_01.png
+[   6% ] reimport | ATK_02.png
+[   6% ] reimport | ATK_03.png
+[   6% ] reimport | BSS_01.png
+[   6% ] reimport | artifact_spent.png
+[   6% ] reimport | frame_box.png
+[   7% ] reimport | frame_round.png
+[   7% ] reimport | frame_sheet.png
+[   7% ] reimport | keystone_slot.png
+[   7% ] reimport | keystone_slot_filled.png
+[   7% ] reimport | troll_40_west_walk_1.png
+[   7% ] reimport | troll_40_west_walk_2.png
+[   7% ] reimport | troll_64.png
+[   8% ] reimport | famed_logo.png
+[   8% ] reimport | btn_frame.png
+[   8% ] reimport | btn_frame_hover.png
+[   8% ] reimport | btn_frame_press.png
+[   8% ] reimport | card_frame.png
+[   8% ] reimport | card_frame_locked.png
+[   8% ] reimport | card_frame_pick.png
+[   9% ] reimport | class_captain.png
+[   9% ] reimport | class_captain_locked.png
+[   9% ] reimport | class_lorekeeper.png
+[   9% ] reimport | class_lorekeeper_locked.png
+[   9% ] reimport | class_pathfinder.png
+[   9% ] reimport | class_pathfinder_locked.png
+[   9% ] reimport | class_vaultwarden.png
+[  10% ] reimport | class_vaultwarden_locked.png
+[  10% ] reimport | icon_begin.png
+[  10% ] reimport | icon_begin_hover.png
+[  10% ] reimport | icon_fight.png
+[  10% ] reimport | back_skills.png
+[  10% ] reimport | buff_area_immune.png
+[  10% ] reimport | buff_area_immune_negative.png
+[  11% ] reimport | buff_artifact_shield.png
+[  11% ] reimport | buff_artifact_shield_negative.png
+[  11% ] reimport | buff_attack_and_defend.png
+[  11% ] reimport | buff_attack_and_defend_negative.png
+[  11% ] reimport | buff_bypass_check.png
+[  11% ] reimport | buff_bypass_check_negative.png
+[  11% ] reimport | buff_bypass_rollDiff_2.png
+[  12% ] reimport | buff_bypass_rollDiff_2_negative.png
+[  12% ] reimport | buff_damage_bonus.png
+[  12% ] reimport | buff_damage_bonus_negative.png
+[  12% ] reimport | buff_discard_to_rfd_negative.png
+[  12% ] reimport | buff_double_damage.png
+[  12% ] reimport | buff_double_damage_negative.png
+[  12% ] reimport | buff_draw_on_combat.png
+[  13% ] reimport | buff_draw_on_combat_negative.png
+[  13% ] reimport | buff_extra_attack.png
+[  13% ] reimport | buff_extra_attack_negative.png
+[  13% ] reimport | pile_deck.png
+[  13% ] reimport | pile_discard.png
+[  13% ] reimport | pile_hand.png
+[  13% ] reimport | stat_cell.png
+[  14% ] reimport | stat_craft.png
+[  14% ] reimport | stat_nimble.png
+[  14% ] reimport | stat_prowess.png
+[  14% ] reimport | stat_wits.png
+[  14% ] reimport | swirl_corner.png
+[  14% ] reimport | back_artifacts.png
+[  14% ] reimport | back_burden.png
+[  15% ] reimport | back_combat_black.png
+[  15% ] reimport | back_combat_red.png
+[  15% ] reimport | back_consumables.png
+[  15% ] reimport | back_discard.png
+[  15% ] reimport | back_dungeon.png
+[  15% ] reimport | back_dungeon_discard.png
+[  15% ] reimport | back_elite_e.png
+[  16% ] reimport | back_landscape.png
+[  16% ] reimport | back_rfd.png
+[  16% ] reimport | hero_man_captain_west_walk_2_7252185e.png
+[  16% ] reimport | hero_man_lorekeeper_east_idle_0_7252185e.png
+[  16% ] reimport | hero_man_lorekeeper_east_idle_1_7252185e.png
+[  16% ] reimport | hero_man_lorekeeper_east_walk_1_7252185e.png
+[  16% ] reimport | hero_man_lorekeeper_east_walk_2_7252185e.png
+[  17% ] reimport | hero_man_lorekeeper_north_idle_0_7252185e.png
+[  17% ] reimport | hero_man_lorekeeper_north_idle_1_7252185e.png
+[  17% ] reimport | hero_man_lorekeeper_north_walk_1_7252185e.png
+[  17% ] reimport | hero_man_lorekeeper_north_walk_2_7252185e.png
+[  17% ] reimport | hero_man_lorekeeper_south_idle_0_7252185e.png
+[  17% ] reimport | hero_man_lorekeeper_south_idle_1_7252185e.png
+[  17% ] reimport | hero_man_lorekeeper_south_walk_1_7252185e.png
+[  18% ] reimport | hero_man_lorekeeper_south_walk_2_7252185e.png
+[  18% ] reimport | hero_man_lorekeeper_west_idle_0_7252185e.png
+[  18% ] reimport | hero_man_lorekeeper_west_idle_1_7252185e.png
+[  18% ] reimport | hero_man_lorekeeper_west_walk_1_7252185e.png
+[  18% ] reimport | hero_man_lorekeeper_west_walk_2_7252185e.png
+[  18% ] reimport | hero_man_pathfinder_east_idle_0_7252185e.png
+[  18% ] reimport | hero_man_pathfinder_east_idle_1_7252185e.png
+[  19% ] reimport | hero_man_pathfinder_east_walk_1_7252185e.png
+[  19% ] reimport | hero_elf_vaultwarden_south_walk_1_7252185e.png
+[  19% ] reimport | hero_elf_vaultwarden_south_walk_2_7252185e.png
+[  19% ] reimport | hero_elf_vaultwarden_west_idle_0_7252185e.png
+[  19% ] reimport | hero_elf_vaultwarden_west_idle_1_7252185e.png
+[  19% ] reimport | hero_elf_vaultwarden_west_walk_1_7252185e.png
+[  20% ] reimport | hero_elf_vaultwarden_west_walk_2_7252185e.png
+[  20% ] reimport | hero_man_captain_east_idle_0_7252185e.png
+[  20% ] reimport | hero_man_captain_east_idle_1_7252185e.png
+[  20% ] reimport | hero_man_captain_east_walk_1_7252185e.png
+[  20% ] reimport | hero_man_captain_east_walk_2_7252185e.png
+[  20% ] reimport | hero_man_captain_north_idle_0_7252185e.png
+[  20% ] reimport | hero_man_captain_north_idle_1_7252185e.png
+[  21% ] reimport | hero_man_captain_north_walk_1_7252185e.png
+[  21% ] reimport | hero_man_captain_north_walk_2_7252185e.png
+[  21% ] reimport | hero_man_captain_south_idle_0_7252185e.png
+[  21% ] reimport | hero_man_captain_south_idle_1_7252185e.png
+[  21% ] reimport | hero_man_captain_south_walk_1_7252185e.png
+[  21% ] reimport | hero_man_captain_south_walk_2_7252185e.png
+[  21% ] reimport | hero_man_captain_west_idle_0_7252185e.png
+[  22% ] reimport | hero_man_captain_west_idle_1_7252185e.png
+[  22% ] reimport | hero_man_captain_west_walk_1_7252185e.png
+[  22% ] reimport | hero_man_vaultwarden_south_idle_0_7252185e.png
+[  22% ] reimport | hero_man_vaultwarden_south_idle_1_7252185e.png
+[  22% ] reimport | hero_man_vaultwarden_south_walk_1_7252185e.png
+[  22% ] reimport | hero_man_vaultwarden_south_walk_2_7252185e.png
+[  22% ] reimport | hero_man_vaultwarden_west_idle_0_7252185e.png
+[  23% ] reimport | hero_man_vaultwarden_west_idle_1_7252185e.png
+[  23% ] reimport | hero_man_vaultwarden_west_walk_1_7252185e.png
+[  23% ] reimport | hero_man_vaultwarden_west_walk_2_7252185e.png
+[  23% ] reimport | DungeonTile_1fef0064.png
+[  23% ] reimport | X-tile_1fef0064.png
+[  23% ] reimport | troll_40.png
+[  23% ] reimport | troll_40_east_idle.png
+[  24% ] reimport | troll_40_east_walk_1.png
+[  24% ] reimport | troll_40_east_walk_2.png
+[  24% ] reimport | troll_40_north_idle.png
+[  24% ] reimport | troll_40_north_walk_1.png
+[  24% ] reimport | troll_40_north_walk_2.png
+[  24% ] reimport | troll_40_south_walk_1.png
+[  24% ] reimport | troll_40_south_walk_2.png
+[  25% ] reimport | troll_40_west_idle.png
+[  25% ] reimport | hero_man_pathfinder_east_walk_2_7252185e.png
+[  25% ] reimport | hero_man_pathfinder_north_idle_0_7252185e.png
+[  25% ] reimport | hero_man_pathfinder_north_idle_1_7252185e.png
+[  25% ] reimport | hero_man_pathfinder_north_walk_1_7252185e.png
+[  25% ] reimport | hero_man_pathfinder_north_walk_2_7252185e.png
+[  25% ] reimport | hero_man_pathfinder_south_idle_0_7252185e.png
+[  26% ] reimport | hero_man_pathfinder_south_idle_1_7252185e.png
+[  26% ] reimport | hero_man_pathfinder_south_walk_1_7252185e.png
+[  26% ] reimport | hero_man_pathfinder_south_walk_2_7252185e.png
+[  26% ] reimport | hero_man_pathfinder_west_idle_0_7252185e.png
+[  26% ] reimport | hero_man_pathfinder_west_idle_1_7252185e.png
+[  26% ] reimport | hero_man_pathfinder_west_walk_1_7252185e.png
+[  26% ] reimport | hero_man_pathfinder_west_walk_2_7252185e.png
+[  27% ] reimport | hero_man_vaultwarden_east_idle_0_7252185e.png
+[  27% ] reimport | hero_man_vaultwarden_east_idle_1_7252185e.png
+[  27% ] reimport | hero_man_vaultwarden_east_walk_1_7252185e.png
+[  27% ] reimport | hero_man_vaultwarden_east_walk_2_7252185e.png
+[  27% ] reimport | hero_man_vaultwarden_north_idle_0_7252185e.png
+[  27% ] reimport | hero_man_vaultwarden_north_idle_1_7252185e.png
+[  27% ] reimport | hero_man_vaultwarden_north_walk_1_7252185e.png
+[  28% ] reimport | hero_man_vaultwarden_north_walk_2_7252185e.png
+[  28% ] reimport | troll_40_west_idle.png
+[  28% ] reimport | troll_40_west_walk_1.png
+[  28% ] reimport | troll_40_west_walk_2.png
+[  28% ] reimport | troll_64.png
+[  28% ] reimport | troll_64_actions.png
+[  28% ] reimport | arrow_down.png
+[  29% ] reimport | arrow_left.png
+[  29% ] reimport | arrow_right.png
+[  29% ] reimport | arrow_shadow.png
+[  29% ] reimport | arrow_up.png
+[  29% ] reimport | btn_close.png
+[  29% ] reimport | btn_close_hover.png
+[  29% ] reimport | btn_keep.png
+[  30% ] reimport | btn_keep_hover.png
+[  30% ] reimport | icon_best_card.png
+[  30% ] reimport | icon_cards_health.png
+[  30% ] reimport | icon_legal.png
+[  30% ] reimport | icon_response.png
+[  30% ] reimport | icon_rule_tip.png
+[  30% ] reimport | icon_switch_ai.png
+[  31% ] reimport | token_plus4.png
+[  31% ] reimport | token_plus5.png
+[  31% ] reimport | token_plus6.png
+[  31% ] reimport | token_plus7.png
+[  31% ] reimport | token_plus8.png
+[  31% ] reimport | token_plus9.png
+[  31% ] reimport | troll_40.png
+[  32% ] reimport | troll_40_east.png
+[  32% ] reimport | troll_40_east_idle.png
+[  32% ] reimport | troll_40_east_walk_1.png
+[  32% ] reimport | troll_40_east_walk_2.png
+[  32% ] reimport | troll_40_north.png
+[  32% ] reimport | troll_40_north_idle.png
+[  32% ] reimport | troll_40_north_walk_1.png
+[  33% ] reimport | troll_40_north_walk_2.png
+[  33% ] reimport | troll_40_sheet.png
+[  33% ] reimport | troll_40_south.png
+[  33% ] reimport | troll_40_south_walk_1.png
+[  33% ] reimport | troll_40_south_walk_2.png
+[  33% ] reimport | troll_40_west.png
+[  33% ] reimport | laurel_right.png
+[  34% ] reimport | rays.png
+[  34% ] reimport | sparkle.png
+[  34% ] reimport | star.png
+[  34% ] reimport | thanks_plaque.png
+[  34% ] reimport | trophy.png
+[  34% ] reimport | website_title_S02.png
+[  34% ] reimport | g7_four_checked.png
+[  35% ] reimport | g7_one_checked.png
+[  35% ] reimport | g7_panel_pair.png
+[  35% ] reimport | game_menu.png
+[  35% ] reimport | menu_1920x1080.png
+[  35% ] reimport | menu_borderless.png
+[  35% ] reimport | fight_0.png
+[  35% ] reimport | fight_1.png
+[  36% ] reimport | title_0.png
+[  36% ] reimport | title_1.png
+[  36% ] reimport | breath_0.png
+[  36% ] reimport | breath_1.png
+[  36% ] reimport | breath_pair.png
+[  36% ] reimport | panel_tip.png
+[  36% ] reimport | panel_tip_title.png
+[  37% ] reimport | pointer_click.png
+[  37% ] reimport | ring_0.png
+[  37% ] reimport | ring_1.png
+[  37% ] reimport | ring_2.png
+[  37% ] reimport | spot_0.png
+[  37% ] reimport | spot_1.png
+[  37% ] reimport | spot_2.png
+[  38% ] reimport | toggle_stops_off.png
+[  38% ] reimport | toggle_stops_on.png
+[  38% ] reimport | toggle_tutorial_off.png
+[  38% ] reimport | toggle_tutorial_on.png
+[  38% ] reimport | banner_victory.png
+[  38% ] reimport | confetti.png
+[  38% ] reimport | firework.png
+[  39% ] reimport | icon_close_tab.png
+[  39% ] reimport | icon_close_tab_hover.png
+[  39% ] reimport | icon_restart.png
+[  39% ] reimport | icon_restart_hover.png
+[  39% ] reimport | laurel_left.png
+[  39% ] reimport | buff_reroll_combat_negative.png
+[  40% ] reimport | buff_reroll_defense.png
+[  40% ] reimport | buff_reroll_defense_negative.png
+[  40% ] reimport | buff_reroll_negative.png
+[  40% ] reimport | buff_rest.png
+[  40% ] reimport | buff_rest_negative.png
+[  40% ] reimport | buff_roll_attack.png
+[  40% ] reimport | buff_roll_attack_negative.png
+[  41% ] reimport | buff_roll_defense.png
+[  41% ] reimport | buff_roll_defense_negative.png
+[  41% ] reimport | buff_stun_on_hit.png
+[  41% ] reimport | buff_stun_on_hit_negative.png
+[  41% ] reimport | buff_trigger.png
+[  41% ] reimport | buff_trigger_negative.png
+[  41% ] reimport | buff_untargetable.png
+[  42% ] reimport | buff_untargetable_negative.png
+[  42% ] reimport | status_defending.png
+[  42% ] reimport | status_sleeping.png
+[  42% ] reimport | bag_cyan.png
+[  42% ] reimport | bag_gold.png
+[  42% ] reimport | buff_extra_burden_negative.png
+[  42% ] reimport | buff_extra_discard_negative.png
+[  43% ] reimport | buff_ignore_attacks.png
+[  43% ] reimport | buff_ignore_attacks_negative.png
+[  43% ] reimport | buff_immune_negative.png
+[  43% ] reimport | buff_immune_negative_negative.png
+[  43% ] reimport | buff_move_bonus.png
+[  43% ] reimport | buff_move_bonus_negative.png
+[  43% ] reimport | buff_move_limit_negative.png
+[  44% ] reimport | buff_no_cards_negative.png
+[  44% ] reimport | buff_no_damage.png
+[  44% ] reimport | buff_no_damage_negative.png
+[  44% ] reimport | buff_no_move_negative.png
+[  44% ] reimport | buff_reroll.png
+[  44% ] reimport | buff_reroll_attack.png
+[  44% ] reimport | buff_reroll_attack_negative.png
+[  45% ] reimport | buff_reroll_check.png
+[  45% ] reimport | buff_reroll_check_negative.png
+[  45% ] reimport | buff_reroll_check_nimble.png
+[  45% ] reimport | buff_reroll_check_nimble_negative.png
+[  45% ] reimport | buff_reroll_combat.png
+[  45% ] reimport | elite_ELT_4_40_west.png
+[  45% ] reimport | elite_ELT_5_40_east.png
+[  46% ] reimport | elite_ELT_5_40_north.png
+[  46% ] reimport | elite_ELT_5_40_sheet.png
+[  46% ] reimport | elite_ELT_5_40_south.png
+[  46% ] reimport | elite_ELT_5_40_west.png
+[  46% ] reimport | elite_ELT_6_40_east.png
+[  46% ] reimport | elite_ELT_6_40_north.png
+[  46% ] reimport | elite_ELT_6_40_sheet.png
+[  47% ] reimport | elite_ELT_6_40_south.png
+[  47% ] reimport | elite_ELT_6_40_west.png
+[  47% ] reimport | map_bauglir.png
+[  47% ] reimport | sheet_captain.png
+[  47% ] reimport | sheet_lorekeeper.png
+[  47% ] reimport | sheet_pathfinder.png
+[  47% ] reimport | sheet_vaultwarden.png
+[  48% ] reimport | token_plus0.png
+[  48% ] reimport | token_plus1.png
+[  48% ] reimport | token_plus2.png
+[  48% ] reimport | token_plus3.png
+[  48% ] reimport | bag_purple.png
+[  48% ] reimport | bean_cyan.png
+[  48% ] reimport | bean_gold.png
+[  49% ] reimport | bean_purple.png
+[  49% ] reimport | guard.png
+[  49% ] reimport | stun.png
+[  49% ] reimport | board.png
+[  49% ] reimport | die_blue.png
+[  49% ] reimport | die_green.png
+[  49% ] reimport | die_grey.png
+[  50% ] reimport | die_red.png
+[  50% ] reimport | die_yellow.png
+[  50% ] reimport | elite_ELT_3_40_east.png
+[  50% ] reimport | elite_ELT_3_40_north.png
+[  50% ] reimport | elite_ELT_3_40_sheet.png
+[  50% ] reimport | elite_ELT_3_40_south.png
+[  50% ] reimport | elite_ELT_3_40_west.png
+[  51% ] reimport | elite_ELT_4_40_east.png
+[  51% ] reimport | elite_ELT_4_40_north.png
+[  51% ] reimport | elite_ELT_4_40_sheet.png
+[  51% ] reimport | elite_ELT_4_40_south.png
+[  51% ] reimport | die_role_green_4.png
+[  51% ] reimport | die_role_green_5.png
+[  51% ] reimport | die_role_green_6.png
+[  52% ] reimport | die_role_green_blank.png
+[  52% ] reimport | die_role_green_none.png
+[  52% ] reimport | die_role_red_1.png
+[  52% ] reimport | die_role_red_2.png
+[  52% ] reimport | die_role_red_3.png
+[  52% ] reimport | die_role_red_4.png
+[  52% ] reimport | die_role_red_5.png
+[  53% ] reimport | die_role_red_6.png
+[  53% ] reimport | die_role_red_blank.png
+[  53% ] reimport | die_role_red_none.png
+[  53% ] reimport | die_role_yellow_1.png
+[  53% ] reimport | die_role_yellow_2.png
+[  53% ] reimport | die_role_yellow_3.png
+[  53% ] reimport | die_role_yellow_4.png
+[  54% ] reimport | die_role_yellow_5.png
+[  54% ] reimport | die_role_yellow_6.png
+[  54% ] reimport | die_role_yellow_blank.png
+[  54% ] reimport | die_role_yellow_none.png
+[  54% ] reimport | die_combat_red_blank.png
+[  54% ] reimport | die_combat_red_none.png
+[  54% ] reimport | die_gold_1.png
+[  55% ] reimport | die_gold_2.png
+[  55% ] reimport | die_gold_3.png
+[  55% ] reimport | die_gold_4.png
+[  55% ] reimport | die_gold_5.png
+[  55% ] reimport | die_gold_6.png
+[  55% ] reimport | die_gold_blank.png
+[  55% ] reimport | die_gold_none.png
+[  56% ] reimport | die_role_blue_1.png
+[  56% ] reimport | die_role_blue_2.png
+[  56% ] reimport | die_role_blue_3.png
+[  56% ] reimport | die_role_blue_4.png
+[  56% ] reimport | die_role_blue_5.png
+[  56% ] reimport | die_role_blue_6.png
+[  56% ] reimport | die_role_blue_blank.png
+[  57% ] reimport | die_role_blue_none.png
+[  57% ] reimport | die_role_green_1.png
+[  57% ] reimport | die_role_green_2.png
+[  57% ] reimport | die_role_green_3.png
+[  57% ] reimport | event_skeleton_top.png
+[  57% ] reimport | captain_dwarf_sheet.png
+[  57% ] reimport | captain_elf_sheet.png
+[  58% ] reimport | captain_man_sheet.png
+[  58% ] reimport | lorekeeper_dwarf_sheet.png
+[  58% ] reimport | lorekeeper_elf_sheet.png
+[  58% ] reimport | lorekeeper_man_sheet.png
+[  58% ] reimport | pathfinder_dwarf_sheet.png
+[  58% ] reimport | pathfinder_elf_sheet.png
+[  58% ] reimport | pathfinder_man_sheet.png
+[  59% ] reimport | vaultwarden_dwarf_sheet.png
+[  59% ] reimport | vaultwarden_elf_sheet.png
+[  59% ] reimport | vaultwarden_man_sheet.png
+[  59% ] reimport | captain_dwarf_sheet.png
+[  59% ] reimport | captain_elf_sheet.png
+[  59% ] reimport | captain_man_sheet.png
+[  60% ] reimport | lorekeeper_dwarf_sheet.png
+[  60% ] reimport | lorekeeper_elf_sheet.png
+[  60% ] reimport | lorekeeper_man_sheet.png
+[  60% ] reimport | pathfinder_dwarf_sheet.png
+[  60% ] reimport | pathfinder_elf_sheet.png
+[  60% ] reimport | die_shadow.png
+[  60% ] reimport | faces_combat_grey.png
+[  61% ] reimport | faces_combat_red.png
+[  61% ] reimport | faces_gold.png
+[  61% ] reimport | faces_role_blue.png
+[  61% ] reimport | faces_role_green.png
+[  61% ] reimport | faces_role_red.png
+[  61% ] reimport | faces_role_yellow.png
+[  61% ] reimport | event_chest_back.png
+[  62% ] reimport | event_chest_front.png
+[  62% ] reimport | event_chest_left.png
+[  62% ] reimport | event_chest_right.png
+[  62% ] reimport | event_chest_top.png
+[  62% ] reimport | event_gold_back.png
+[  62% ] reimport | event_gold_front.png
+[  62% ] reimport | event_gold_left.png
+[  63% ] reimport | event_gold_right.png
+[  63% ] reimport | event_gold_top.png
+[  63% ] reimport | event_skeleton_back.png
+[  63% ] reimport | event_skeleton_front.png
+[  63% ] reimport | event_skeleton_left.png
+[  63% ] reimport | event_skeleton_right.png
+[  63% ] reimport | ART_03.png
+[  64% ] reimport | ART_04.png
+[  64% ] reimport | DOM_01.png
+[  64% ] reimport | DOM_02.png
+[  64% ] reimport | DOM_03.png
+[  64% ] reimport | HRO_01.png
+[  64% ] reimport | HRO_02.png
+[  64% ] reimport | HRO_03.png
+[  65% ] reimport | LND_01.png
+[  65% ] reimport | LND_02.png
+[  65% ] reimport | LND_03.png
+[  65% ] reimport | LND_04.png
+[  65% ] reimport | MNS_01.png
+[  65% ] reimport | MNS_02.png
+[  65% ] reimport | MNS_03.png
+[  66% ] reimport | MNS_04.png
+[  66% ] reimport | PPL_01.png
+[  66% ] reimport | PPL_02.png
+[  66% ] reimport | PPL_03.png
+[  66% ] reimport | PPL_04.png
+[  66% ] reimport | STC_01.png
+[  66% ] reimport | ART_01.png
+[  67% ] reimport | ART_02.png
+[  67% ] reimport | ART_03.png
+[  67% ] reimport | ART_04.png
+[  67% ] reimport | BAD_01.png
+[  67% ] reimport | BAD_02.png
+[  67% ] reimport | BAD_03.png
+[  67% ] reimport | ATK_01.png
+[  68% ] reimport | ATK_02.png
+[  68% ] reimport | ATK_03.png
+[  68% ] reimport | CB1_01.png
+[  68% ] reimport | CB1_02.png
+[  68% ] reimport | CB1_03.png
+[  68% ] reimport | CB1_04.png
+[  68% ] reimport | CB1_05.png
+[  69% ] reimport | CB1_06.png
+[  69% ] reimport | HRT_01.png
+[  69% ] reimport | HRT_02.png
+[  69% ] reimport | HRT_03.png
+[  69% ] reimport | ART_01.png
+[  69% ] reimport | ART_02.png
+[  69% ] reimport | TRP_04.png
+[  70% ] reimport | TRP_05.png
+[  70% ] reimport | TRP_06.png
+[  70% ] reimport | TRP_07.png
+[  70% ] reimport | TRP_08.png
+[  70% ] reimport | TRP_09.png
+[  70% ] reimport | BSS_01.png
+[  70% ] reimport | ELT_3.png
+[  71% ] reimport | ELT_4.png
+[  71% ] reimport | ELT_5.png
+[  71% ] reimport | ELT_6.png
+[  71% ] reimport | die_combat_grey_0.png
+[  71% ] reimport | die_combat_grey_1.png
+[  71% ] reimport | die_combat_grey_2.png
+[  71% ] reimport | die_combat_grey_3.png
+[  72% ] reimport | die_combat_grey_blank.png
+[  72% ] reimport | die_combat_grey_none.png
+[  72% ] reimport | die_combat_red_0.png
+[  72% ] reimport | die_combat_red_1.png
+[  72% ] reimport | die_combat_red_2.png
+[  72% ] reimport | die_combat_red_3.png
+[  72% ] reimport | STC_02.png
+[  73% ] reimport | STC_03.png
+[  73% ] reimport | STC_04.png
+[  73% ] reimport | SK1_01.png
+[  73% ] reimport | SK1_02.png
+[  73% ] reimport | SK1_03.png
+[  73% ] reimport | SK1_04.png
+[  73% ] reimport | SK2_01.png
+[  74% ] reimport | SK2_02.png
+[  74% ] reimport | SK2_03.png
+[  74% ] reimport | SK2_04.png
+[  74% ] reimport | SK3_01.png
+[  74% ] reimport | SK3_02.png
+[  74% ] reimport | SK3_03.png
+[  74% ] reimport | SK3_04.png
+[  75% ] reimport | SK4_01.png
+[  75% ] reimport | SK4_02.png
+[  75% ] reimport | SK4_03.png
+[  75% ] reimport | SK4_04.png
+[  75% ] reimport | TRP_01.png
+[  75% ] reimport | TRP_02.png
+[  75% ] reimport | TRP_03.png
+[  76% ] reimport | hero_dwarf_vaultwarden_south_walk_1_7252185e.png
+[  76% ] reimport | hero_dwarf_vaultwarden_south_walk_2_7252185e.png
+[  76% ] reimport | hero_dwarf_vaultwarden_west_idle_0_7252185e.png
+[  76% ] reimport | hero_dwarf_vaultwarden_west_idle_1_7252185e.png
+[  76% ] reimport | hero_dwarf_vaultwarden_west_walk_1_7252185e.png
+[  76% ] reimport | hero_dwarf_vaultwarden_west_walk_2_7252185e.png
+[  76% ] reimport | hero_elf_captain_east_idle_0_7252185e.png
+[  77% ] reimport | hero_elf_captain_east_idle_1_7252185e.png
+[  77% ] reimport | hero_elf_captain_east_walk_1_7252185e.png
+[  77% ] reimport | hero_elf_captain_east_walk_2_7252185e.png
+[  77% ] reimport | hero_elf_captain_north_idle_0_7252185e.png
+[  77% ] reimport | hero_elf_captain_north_idle_1_7252185e.png
+[  77% ] reimport | hero_elf_captain_north_walk_1_7252185e.png
+[  77% ] reimport | hero_elf_captain_north_walk_2_7252185e.png
+[  78% ] reimport | hero_elf_captain_south_idle_0_7252185e.png
+[  78% ] reimport | hero_elf_captain_south_idle_1_7252185e.png
+[  78% ] reimport | hero_elf_captain_south_walk_1_7252185e.png
+[  78% ] reimport | hero_elf_captain_south_walk_2_7252185e.png
+[  78% ] reimport | hero_elf_captain_west_idle_0_7252185e.png
+[  78% ] reimport | hero_elf_captain_west_idle_1_7252185e.png
+[  78% ] reimport | hero_elf_captain_west_walk_1_7252185e.png
+[  79% ] reimport | hero_dwarf_pathfinder_north_idle_1_7252185e.png
+[  79% ] reimport | hero_dwarf_pathfinder_north_walk_1_7252185e.png
+[  79% ] reimport | hero_dwarf_pathfinder_north_walk_2_7252185e.png
+[  79% ] reimport | hero_dwarf_pathfinder_south_idle_0_7252185e.png
+[  79% ] reimport | hero_dwarf_pathfinder_south_idle_1_7252185e.png
+[  79% ] reimport | hero_dwarf_pathfinder_south_walk_1_7252185e.png
+[  80% ] reimport | hero_dwarf_pathfinder_south_walk_2_7252185e.png
+[  80% ] reimport | hero_dwarf_pathfinder_west_idle_0_7252185e.png
+[  80% ] reimport | hero_dwarf_pathfinder_west_idle_1_7252185e.png
+[  80% ] reimport | hero_dwarf_pathfinder_west_walk_1_7252185e.png
+[  80% ] reimport | hero_dwarf_pathfinder_west_walk_2_7252185e.png
+[  80% ] reimport | hero_dwarf_vaultwarden_east_idle_0_7252185e.png
+[  80% ] reimport | hero_dwarf_vaultwarden_east_idle_1_7252185e.png
+[  81% ] reimport | hero_dwarf_vaultwarden_east_walk_1_7252185e.png
+[  81% ] reimport | hero_dwarf_vaultwarden_east_walk_2_7252185e.png
+[  81% ] reimport | hero_dwarf_vaultwarden_north_idle_0_7252185e.png
+[  81% ] reimport | hero_dwarf_vaultwarden_north_idle_1_7252185e.png
+[  81% ] reimport | hero_dwarf_vaultwarden_north_walk_1_7252185e.png
+[  81% ] reimport | hero_dwarf_vaultwarden_north_walk_2_7252185e.png
+[  81% ] reimport | hero_dwarf_vaultwarden_south_idle_0_7252185e.png
+[  82% ] reimport | hero_dwarf_vaultwarden_south_idle_1_7252185e.png
+[  82% ] reimport | hero_elf_pathfinder_north_idle_1_7252185e.png
+[  82% ] reimport | hero_elf_pathfinder_north_walk_1_7252185e.png
+[  82% ] reimport | hero_elf_pathfinder_north_walk_2_7252185e.png
+[  82% ] reimport | hero_elf_pathfinder_south_idle_0_7252185e.png
+[  82% ] reimport | hero_elf_pathfinder_south_idle_1_7252185e.png
+[  82% ] reimport | hero_elf_pathfinder_south_walk_1_7252185e.png
+[  83% ] reimport | hero_elf_pathfinder_south_walk_2_7252185e.png
+[  83% ] reimport | hero_elf_pathfinder_west_idle_0_7252185e.png
+[  83% ] reimport | hero_elf_pathfinder_west_idle_1_7252185e.png
+[  83% ] reimport | hero_elf_pathfinder_west_walk_1_7252185e.png
+[  83% ] reimport | hero_elf_pathfinder_west_walk_2_7252185e.png
+[  83% ] reimport | hero_elf_vaultwarden_east_idle_0_7252185e.png
+[  83% ] reimport | hero_elf_vaultwarden_east_idle_1_7252185e.png
+[  84% ] reimport | hero_elf_vaultwarden_east_walk_1_7252185e.png
+[  84% ] reimport | hero_elf_vaultwarden_east_walk_2_7252185e.png
+[  84% ] reimport | hero_elf_vaultwarden_north_idle_0_7252185e.png
+[  84% ] reimport | hero_elf_vaultwarden_north_idle_1_7252185e.png
+[  84% ] reimport | hero_elf_vaultwarden_north_walk_1_7252185e.png
+[  84% ] reimport | hero_elf_vaultwarden_north_walk_2_7252185e.png
+[  84% ] reimport | hero_elf_vaultwarden_south_idle_0_7252185e.png
+[  85% ] reimport | hero_elf_vaultwarden_south_idle_1_7252185e.png
+[  85% ] reimport | hero_elf_captain_west_walk_2_7252185e.png
+[  85% ] reimport | hero_elf_lorekeeper_east_idle_0_7252185e.png
+[  85% ] reimport | hero_elf_lorekeeper_east_idle_1_7252185e.png
+[  85% ] reimport | hero_elf_lorekeeper_east_walk_1_7252185e.png
+[  85% ] reimport | hero_elf_lorekeeper_east_walk_2_7252185e.png
+[  85% ] reimport | hero_elf_lorekeeper_north_idle_0_7252185e.png
+[  86% ] reimport | hero_elf_lorekeeper_north_idle_1_7252185e.png
+[  86% ] reimport | hero_elf_lorekeeper_north_walk_1_7252185e.png
+[  86% ] reimport | hero_elf_lorekeeper_north_walk_2_7252185e.png
+[  86% ] reimport | hero_elf_lorekeeper_south_idle_0_7252185e.png
+[  86% ] reimport | hero_elf_lorekeeper_south_idle_1_7252185e.png
+[  86% ] reimport | hero_elf_lorekeeper_south_walk_1_7252185e.png
+[  86% ] reimport | hero_elf_lorekeeper_south_walk_2_7252185e.png
+[  87% ] reimport | hero_elf_lorekeeper_west_idle_0_7252185e.png
+[  87% ] reimport | hero_elf_lorekeeper_west_idle_1_7252185e.png
+[  87% ] reimport | hero_elf_lorekeeper_west_walk_1_7252185e.png
+[  87% ] reimport | hero_elf_lorekeeper_west_walk_2_7252185e.png
+[  87% ] reimport | hero_elf_pathfinder_east_idle_0_7252185e.png
+[  87% ] reimport | hero_elf_pathfinder_east_idle_1_7252185e.png
+[  87% ] reimport | hero_elf_pathfinder_east_walk_1_7252185e.png
+[  88% ] reimport | hero_elf_pathfinder_east_walk_2_7252185e.png
+[  88% ] reimport | hero_elf_pathfinder_north_idle_0_7252185e.png
+[  88% ] reimport | elite_ELT_4_40_east.png
+[  88% ] reimport | elite_ELT_4_40_north.png
+[  88% ] reimport | elite_ELT_4_40_south.png
+[  88% ] reimport | elite_ELT_4_40_west.png
+[  88% ] reimport | elite_ELT_5_40_east.png
+[  89% ] reimport | elite_ELT_5_40_north.png
+[  89% ] reimport | elite_ELT_5_40_south.png
+[  89% ] reimport | elite_ELT_5_40_west.png
+[  89% ] reimport | elite_ELT_6_40_east.png
+[  89% ] reimport | elite_ELT_6_40_north.png
+[  89% ] reimport | elite_ELT_6_40_south.png
+[  89% ] reimport | elite_ELT_6_40_west.png
+[  90% ] reimport | event_chest_back_32225798.png
+[  90% ] reimport | event_chest_front_32225798.png
+[  90% ] reimport | event_chest_left_32225798.png
+[  90% ] reimport | event_chest_right_32225798.png
+[  90% ] reimport | event_chest_top_32225798.png
+[  90% ] reimport | event_gold_back_32225798.png
+[  90% ] reimport | event_gold_front_32225798.png
+[  91% ] reimport | event_gold_left_32225798.png
+[  91% ] reimport | event_gold_right_32225798.png
+[  91% ] reimport | pathfinder_man_sheet.png
+[  91% ] reimport | vaultwarden_dwarf_sheet.png
+[  91% ] reimport | vaultwarden_elf_sheet.png
+[  91% ] reimport | vaultwarden_man_sheet.png
+[  91% ] reimport | captain_dwarf_sheet.png
+[  92% ] reimport | captain_elf_sheet.png
+[  92% ] reimport | captain_man_sheet.png
+[  92% ] reimport | lorekeeper_dwarf_sheet.png
+[  92% ] reimport | lorekeeper_elf_sheet.png
+[  92% ] reimport | lorekeeper_man_sheet.png
+[  92% ] reimport | pathfinder_dwarf_sheet.png
+[  92% ] reimport | pathfinder_elf_sheet.png
+[  93% ] reimport | pathfinder_man_sheet.png
+[  93% ] reimport | vaultwarden_dwarf_sheet.png
+[  93% ] reimport | vaultwarden_elf_sheet.png
+[  93% ] reimport | vaultwarden_man_sheet.png
+[  93% ] reimport | guard_448aef30.png
+[  93% ] reimport | stun_448aef30.png
+[  93% ] reimport | elite_ELT_3_40_east.png
+[  94% ] reimport | elite_ELT_3_40_north.png
+[  94% ] reimport | elite_ELT_3_40_south.png
+[  94% ] reimport | elite_ELT_3_40_west.png
+[  94% ] reimport | hero_dwarf_lorekeeper_east_idle_0_7252185e.png
+[  94% ] reimport | hero_dwarf_lorekeeper_east_idle_1_7252185e.png
+[  94% ] reimport | hero_dwarf_lorekeeper_east_walk_1_7252185e.png
+[  94% ] reimport | hero_dwarf_lorekeeper_east_walk_2_7252185e.png
+[  95% ] reimport | hero_dwarf_lorekeeper_north_idle_0_7252185e.png
+[  95% ] reimport | hero_dwarf_lorekeeper_north_idle_1_7252185e.png
+[  95% ] reimport | hero_dwarf_lorekeeper_north_walk_1_7252185e.png
+[  95% ] reimport | hero_dwarf_lorekeeper_north_walk_2_7252185e.png
+[  95% ] reimport | hero_dwarf_lorekeeper_south_idle_0_7252185e.png
+[  95% ] reimport | hero_dwarf_lorekeeper_south_idle_1_7252185e.png
+[  95% ] reimport | hero_dwarf_lorekeeper_south_walk_1_7252185e.png
+[  96% ] reimport | hero_dwarf_lorekeeper_south_walk_2_7252185e.png
+[  96% ] reimport | hero_dwarf_lorekeeper_west_idle_0_7252185e.png
+[  96% ] reimport | hero_dwarf_lorekeeper_west_idle_1_7252185e.png
+[  96% ] reimport | hero_dwarf_lorekeeper_west_walk_1_7252185e.png
+[  96% ] reimport | hero_dwarf_lorekeeper_west_walk_2_7252185e.png
+[  96% ] reimport | hero_dwarf_pathfinder_east_idle_0_7252185e.png
+[  96% ] reimport | hero_dwarf_pathfinder_east_idle_1_7252185e.png
+[  97% ] reimport | hero_dwarf_pathfinder_east_walk_1_7252185e.png
+[  97% ] reimport | hero_dwarf_pathfinder_east_walk_2_7252185e.png
+[  97% ] reimport | hero_dwarf_pathfinder_north_idle_0_7252185e.png
+[  97% ] reimport | event_gold_top_32225798.png
+[  97% ] reimport | event_skeleton_back_32225798.png
+[  97% ] reimport | event_skeleton_front_32225798.png
+[  97% ] reimport | event_skeleton_left_32225798.png
+[  98% ] reimport | event_skeleton_right_32225798.png
+[  98% ] reimport | artifacts.csv
+[  98% ] reimport | IMFellDWPica-Regular.ttf
+[  98% ] reimport | 08_forgotten_shrine.ogg
+[  98% ] reimport | 09_trap_corridor.ogg
+[  98% ] reimport | 10_last_torch.ogg
+[  98% ] reimport | dungeon_combat.ogg
+[  99% ] reimport | intro.ogg
+[  99% ] reimport | main_menu.ogg
+[  99% ] reimport | race_select.ogg
+[  99% ] reimport | victory.ogg
+[  99% ] reimport | 07_underground_river.ogg
+[  99% ] reimport | Finalizing Asset Import...
+[ DONE ] reimport
+
+[   0% ] reimport | Started (Re)Importing Assets (694 steps)
+[   0% ] reimport | Executing post-reimport operations...
+[ DONE ] reimport
+
+[   0% ] loading_editor_layout | Started Loading editor (5 steps)
+[   0% ] loading_editor_layout | Loading editor layout...
+[ DONE ] loading_editor_layout
+
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2514)
+ERROR: 5 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:795)

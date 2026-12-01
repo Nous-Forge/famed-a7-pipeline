@@ -1,0 +1,33 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] _update_scan_actions | Started Scanning actions... (11 steps)
+[   0% ] _update_scan_actions | bad_rewards.csv
+[   8% ] _update_scan_actions | boss_combat.csv
+[  16% ] _update_scan_actions | character.csv
+[  25% ] _update_scan_actions | consumables.csv
+[  33% ] _update_scan_actions | grid.csv
+[  41% ] _update_scan_actions | heritage.csv
+[  50% ] _update_scan_actions | keystones.csv
+[  58% ] _update_scan_actions | landscape.csv
+[  66% ] _update_scan_actions | skills.csv
+[  75% ] _update_scan_actions | traps.csv
+[  83% ] _update_scan_actions | unique_boss.csv
+[ DONE ] _update_scan_actions
+
+[   0% ] loading_editor_layout | Started Loading editor (5 steps)
+[   0% ] loading_editor_layout | Loading editor layout...
+[ DONE ] loading_editor_layout
+
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2514)
+ERROR: 5 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:795)

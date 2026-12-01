@@ -1,12 +1,20 @@
-# engine-godot: the engine link, from the real game
+# Game rules and the code that reads them
 
-Two real files from FAMED. They show that Godot reads what an agent wrote, with no manual reformatting.
+I share game rules and part of the screen that displays them in Godot.
+Open these files to see how game data reaches the engine.
+This folder is also a small Godot project: open it, press Play, and the 54 rules the agent wrote appear on screen.
 
-| File | What it is |
+![The sample running in Godot](sample-running.png)
+
+| File | What it does |
 |---|---|
-| `rules.json` | Written by an agent in Run 6-special (2026-11-29). The job it got is in `pipeline/run/sample-job/task.txt`. It holds the rules entries of the in-game Encyclopedia. |
-| `encyclopedia.gd` | The game's Encyclopedia window script. It opens every `.json` file in the data folder (lines 82 to 84) and shows the entries. Nobody edits the agent's file by hand. |
+| [The rule data](rules.json) | Holds 54 rule entries |
+| [The rule-reading code](encyclopedia.gd) | Reads JSON (a text format for named data) and builds the entry list |
+| [The data-writing instructions](../pipeline/run/sample-job/task.txt) | Tell an agent which rules to write |
+| [The saved file comparison](../one-fix-start-to-end/run6/04-identical-blobs.txt) | Compares data in the saved work and build |
+| [The build notes](../one-fix-start-to-end/run6/05-build-notes.md) | Describe the Rules & Encyclopedia buttons |
+| [How to run the sample](HOW-TO-RUN.md) | Three steps to open this folder in Godot and press Play |
 
-The chain for this one job: `task.txt` (the order) -> agent writes `rules.json` on its own branch -> checks -> merge -> `encyclopedia.gd` loads it in the game.
-
-The full game source stays private. These two files are a sample.
+The shared data differs from the data in that comparison.
+The original reader needs the full game's other screen code.
+The [test with a visible game window](../one-fix-start-to-end/run6/05-windowed300.log) reports an error when the game quits.

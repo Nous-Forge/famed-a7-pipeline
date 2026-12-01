@@ -1,10 +1,15 @@
-# Assignment 4 Godot combat laboratory
+# Trying game data in Godot for Assignment 4
 
-This folder shows the last step of the pipeline: the game engine reads the file the agents made, with no manual reformatting.
+I used these two scripts to turn generated content into a combat test.
+Open them to see how the engine reads the data and runs a fight.
 
 | File | What it does |
 |---|---|
-| `main.gd` | The Godot scene script. At start it reads the pipeline's content file with `JSON.parse_string` (line 21) and builds the fight from it: crew, cards, enemy. |
-| `combat_adapter.gd` | The combat rules in Godot. It takes that data (cards, energy, enemy moves) and runs the rounds. |
+| [The starting script](main.gd) | Reads first-version data and creates the characters, cards, and enemy |
+| [The combat script](combat_adapter.gd) | Uses those characters and cards to run combat rounds |
+| [The later data sample](../a4-sample-output/content.v2.json) | Shows second-version data from a later format |
 
-Honest note: these two scripts come from my Assignment 4 combat laboratory, where this engine link was first built. They read version 1 of the content file (`content.v1.json`). The sample in `a4-sample-output/` is version 2, a later output of the same pipeline. The full game today uses the same idea at a larger scale: agents write Godot scripts, scenes and data files on a branch, and Godot imports them as they are.
+These scripts expect first-version data.
+The later sample needs changes before these scripts can read it.
+This folder also needs the Godot project and scene from my private game to run.
+My [Assignment 7 engine guide](../../engine-godot/README.md) shows the newer rules example.

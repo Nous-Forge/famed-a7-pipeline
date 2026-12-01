@@ -1,0 +1,13 @@
+Created only [rules.json](/X:/FAMED_worktrees/r6s-ency/game/godot/data/encyclopedia/rules.json) with **54 entries**. Validation printed `54`; UTF-8, JSON schema, length limits, unique IDs and all cross-references passed.
+
+Sources read under `game/godot/`:
+
+- `scripts/`: `rules.gd`, `combat.gd`, `main.gd`, `encounter.gd`, `ogre_fight.gd`, `turn_sequence.gd`, `seat_ai.gd`, `agent/exhaust.gd`.
+- `scripts/v8e/`: `L8_shell.gd`, `L8_encounter.gd`, `L8_combat.gd`, `L8_turn_sequence.gd`, `L8_path.gd`, `L8_place.gd`, `L8_event_flow.gd`, `L8_rules_view.gd`.
+- `data/`: `encounter/dungeon.json`, `boss/ogre.json`, and `cards/{traps,artifacts,keystones}/{same-name}.json`.
+
+Unconfirmed: automatic player-discard recycling suggested by tutorial text, intended behavior when persistent terrain blocks Boss placement, and canonical definitions behind commented Elite-movement/stun defaults. Entries follow executable behavior. Ground Slam uses **2/5 discards**, despite conflicting prose in its data.
+
+No remote commands, deletions, branch changes, staging or commits.
+
+Weekly usage: unknown.

@@ -1,0 +1,62 @@
+[
+  {
+    "term": "Run 5D-special",
+    "meaning": "The measured work period.",
+    "source": "run5d/01-run-window.txt"
+  },
+  {
+    "term": "Run 6-special",
+    "meaning": "A later work period.",
+    "source": "run6/01-job-list.md"
+  },
+  {
+    "term": "fix25d",
+    "meaning": "The branch for board and window display fixes.",
+    "source": "run5d/01-fix-commit.txt"
+  },
+  {
+    "term": "16-rules",
+    "meaning": "The task that writes encyclopedia rule data.",
+    "source": "run6/01-task.txt"
+  },
+  {
+    "term": "trunk",
+    "meaning": "The branch that receives fixes.",
+    "source": "run5d/03-status.txt"
+  },
+  {
+    "term": "blob",
+    "meaning": "A Git object that holds file content.",
+    "source": "git rev-parse REV:PATH"
+  },
+  {
+    "term": "gate",
+    "meaning": "A check before the next step.",
+    "source": "reference/short-gate-go.diff"
+  },
+  {
+    "term": "headless",
+    "meaning": "A run without a game window.",
+    "source": "run5d/05-build-notes.md"
+  },
+  {
+    "term": "windowed",
+    "meaning": "A run with a game window.",
+    "source": "run5d/05-build-notes.md"
+  },
+  {
+    "term": "merge train",
+    "meaning": "A group of branches merged before one shared test run.",
+    "source": "reference/methods-test-gate.md"
+  },
+  {
+    "term": "checker",
+    "meaning": "An agent that reads or tests a change.",
+    "source": "reference/PIPELINE-RULES.md"
+  },
+  {
+    "term": "import",
+    "meaning": "The engine step that reads project resources.",
+    "source": "reference/package_pc-93efef05.py"
+  }
+]

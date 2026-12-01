@@ -1,0 +1,44 @@
+Search limits
+
+Source: data/T12-search-index.json and this script.
+X:/FAMED/studio/v8f-chain: 441 text files read.
+X:/FAMED/studio/v8e-chain: 365 text files read.
+X:/FAMED/studio/run-d-especial: 20 text files read.
+C:/Users/USER/OneDrive/Documentos/KhiRho_studios/.claude/worktrees/studio-audit-report-b8d357/docs/studio/reports/2026-11-28_run-d-especial: 5 text files read.
+C:/Users/USER/OneDrive/Documentos/KhiRho_studios/.claude/worktrees/khirho-local-env-setup-d77745/docs/studio: 2065 text files read.
+
+Search terms: fix25d, 72bad95f, sleeper-attack, 2657aaaf, c25a0163, 33a0b8f8, 16-rules, git merge.
+Files over 1000000 bytes were not read by the text search.
+Mailboxes and prompt files were excluded.
+No chat transcript or private reasoning was copied.
+
+Run 5D-special fix25d: agent job text and final message: not found.
+Run 5D-special fix25d: two reviews bound to the commit: not found.
+Run 6-special 16-rules: two reviews bound to the commit: not found.
+Reviewer names, times, verdicts and check details for these fixes: unknown.
+A rule permits one Auditor result in Run 5C: reference/PIPELINE-RULES.md.
+That rule does not prove a review for these fixes.
+No rule or complete job list for one-checker exceptions in Run 5D-special was found.
+
+The exact merge caller or shell command history for these fixes: not found.
+No record proves that no script was used.
+merge_queue.py selects claude/* branches and targets studio main.
+It does not select the v8f-trap branches in these records.
+The v8e guard targets godot-v8e.
+Its first line after the shebang marks it retired.
+The short gate copy names Run 5B.
+Neither copy proves use in Run 5D-special.
+
+Status says fix25d was merged.
+Git shows 72bad95f as the first parent of the next trunk merge.
+No separate merge commit for fix25d was found.
+A fast-forward can leave this structure.
+The structure does not prove the caller or command flags.
+
+No exact pre-build gate driver for these builds was found.
+The package script creates the folder before its install test.
+The copied v8f wrapper targets godot-v8f, not v8f-trap/responses.
+Do not cite it as the exact caller for this build.
+The gate logs have no numeric script-error summary line.
+The supplied counts count matching log lines.
+They are not a copied engine total.

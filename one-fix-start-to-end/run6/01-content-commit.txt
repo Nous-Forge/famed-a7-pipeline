@@ -1,0 +1,17 @@
+33a0b8f8d8b5d3761c1b5dc869a9f8d5fd4ddff1
+Parents: 3847c9f162dbe36cdad906f74d0b4fb01425b06f
+Date: 2026-11-29T17:39:04-08:00
+Subject: Run 6-special jobs 15, 16, 17: encyclopedia window (quick rules, area tabs, search, links) and content data: rules 54, cards 82, dice 18, monsters 18, other 55, lore 6, development 4; no push
+
+ game/godot/data/encyclopedia/cards.json           | 1296 +++++++++++++++++++++
+ game/godot/data/encyclopedia/development.json     |   42 +
+ game/godot/data/encyclopedia/dice.json            |  168 +++
+ game/godot/data/encyclopedia/lore.json            |   60 +
+ game/godot/data/encyclopedia/monsters.json        |  324 ++++++
+ game/godot/data/encyclopedia/other.json           |  869 ++++++++++++++
+ game/godot/data/encyclopedia/rules.json           |   60 +
+ game/godot/scripts/encyclopedia.gd                |  280 +++++
+ game/godot/tests/fixtures/encyclopedia/cards.json |    7 +
+ game/godot/tests/fixtures/encyclopedia/rules.json |    8 +
+ game/godot/tests/job15_encyclopedia.gd            |   72 ++
+ 11 files changed, 3186 insertions(+)

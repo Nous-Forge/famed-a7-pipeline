@@ -1,0 +1,372 @@
+{
+  "source": "scripts/T12-stage.py; scripts/T12-repair-manifest.py",
+  "personal_path_change": "C:/Users/NAME becomes C:/Users/USER",
+  "records": [
+    {
+      "path": "run5d/01-fix-commit.txt",
+      "bytes": 598,
+      "lines": 10,
+      "sha256": "92def8353e23bc066522c673f49fa24f945a592804bafdf32f04c37099cc9415",
+      "source": "git show --stat --format=%H%nParents: %P%nDate: %ad%nSubject: %s --date=iso-strict 72bad95f",
+      "kind": "command output"
+    },
+    {
+      "path": "run5d/01-branch.txt",
+      "bytes": 39,
+      "lines": 2,
+      "sha256": "a99b35e9cea58809647e8bca34c63791b2e7230f2a01e8f3669ebecea9c0ec80",
+      "source": "git branch -a --list *fix25d* *responses*",
+      "kind": "command output"
+    },
+    {
+      "path": "run5d/03-trunk-commit.txt",
+      "bytes": 911,
+      "lines": 16,
+      "sha256": "ed784de738b3595575016cc3dfc89295ce8f32d4c962e4000302bb7db65df288",
+      "source": "git show --stat --format=%H%nParents: %P%nDate: %ad%nSubject: %s --date=iso-strict 93efef05",
+      "kind": "command output"
+    },
+    {
+      "path": "run5d/03-first-parent.txt",
+      "bytes": 221,
+      "lines": 4,
+      "sha256": "e0e8ea59b37c38fb6140a651a4304eadfde073dadc3d09a5776841e30878f737",
+      "source": "git log --first-parent --format=%H%nParents: %P%nDate: %ad%nSubject: %s --date=iso-strict 72bad95f..93efef05",
+      "kind": "command output"
+    },
+    {
+      "path": "run5d/01-run-window.txt",
+      "bytes": 1123,
+      "lines": 15,
+      "sha256": "c9df22b6fa847e1241cdbddd6f4b2c647882bb803c0550d12bfc02dca9055f5c",
+      "source": "C:/Users/USER/OneDrive/Documentos/KhiRho_studios/.claude/worktrees/studio-audit-report-b8d357/docs/studio/reports/2026-11-28_run-d-especial/NUMBERS.md",
+      "kind": "record",
+      "original_sha256": "2337c48a94c905b77d70876a78251b960aa7141beea33650e8c4fb5ceae959bb"
+    },
+    {
+      "path": "run5d/01-fix-register.txt",
+      "bytes": 2782,
+      "lines": 34,
+      "sha256": "93eed78107627cb2731c877d63540e506384eb0ce018cc65fa2a3a66d753b199",
+      "source": "X:/FAMED/studio/run-d-especial/fixes-11-28.md",
+      "kind": "record",
+      "original_sha256": "eedde67f49ec6309d3c642cde5ba2cf6fadffc0ff68df6d4ec7fae041d0c052d"
+    },
+    {
+      "path": "run5d/03-status.txt",
+      "bytes": 731,
+      "lines": 5,
+      "sha256": "9af92df64120c4d639681040021eb7898672959b2f611bcd5242b53361f049a4",
+      "source": "X:/FAMED/studio/v8f-chain/status.txt",
+      "kind": "record",
+      "original_sha256": "88ba673227c279ffd3be9bfc24b2e6e489ee7e83c34b866ef9f5fdf123240150"
+    },
+    {
+      "path": "run5d/05-build-notes.md",
+      "bytes": 1213,
+      "lines": 18,
+      "sha256": "100d2ab759d665ebcaf4ff740f794643402db3b4d2564f6afc7b92ec15298b81",
+      "source": "X:/FAMED/studio/v8f-chain/build-notes-93efef05.md",
+      "kind": "record",
+      "original_sha256": "b50c13b1c76ced8887284e82047075b64ef8a5fdbbbf03c07fba078000c875be"
+    },
+    {
+      "path": "run5d/05-import1.log",
+      "bytes": 2751,
+      "lines": 44,
+      "sha256": "9aa0aa6779b6ca89f0f831c90031d91c5eae46384ff263f6462fdc5b490100cd",
+      "source": "X:/FAMED/studio/v8f-chain/gate-93efef05/import1.log",
+      "kind": "record",
+      "original_sha256": "9aa0aa6779b6ca89f0f831c90031d91c5eae46384ff263f6462fdc5b490100cd"
+    },
+    {
+      "path": "run5d/05-import2.log",
+      "bytes": 2115,
+      "lines": 33,
+      "sha256": "78921b3cd75e73dbe66dbae4ea7ee7b47637f1cc6b6103fc273bfbaa33e039dc",
+      "source": "X:/FAMED/studio/v8f-chain/gate-93efef05/import2.log",
+      "kind": "record",
+      "original_sha256": "78921b3cd75e73dbe66dbae4ea7ee7b47637f1cc6b6103fc273bfbaa33e039dc"
+    },
+    {
+      "path": "run5d/05-headless200.log",
+      "bytes": 315,
+      "lines": 6,
+      "sha256": "ae5ff02b0ae5710974a50278470ae907e3fd5b67b9725fa0f90aa66d23c4b6fd",
+      "source": "X:/FAMED/studio/v8f-chain/gate-93efef05/headless200.log",
+      "kind": "record",
+      "original_sha256": "ae5ff02b0ae5710974a50278470ae907e3fd5b67b9725fa0f90aa66d23c4b6fd"
+    },
+    {
+      "path": "run5d/05-windowed300.log",
+      "bytes": 397,
+      "lines": 7,
+      "sha256": "3add7e0e741a16fad4e47e74701d6e0eed154717edea0b93d49e8ac4a2028bcf",
+      "source": "X:/FAMED/studio/v8f-chain/gate-93efef05/windowed300.log",
+      "kind": "record",
+      "original_sha256": "3add7e0e741a16fad4e47e74701d6e0eed154717edea0b93d49e8ac4a2028bcf"
+    },
+    {
+      "path": "run5d/04-identical-blobs.txt",
+      "bytes": 736,
+      "lines": 8,
+      "sha256": "a55c7870cc524312dd8154c821a33cbe8aee154d86e2a54681eaeb5f9ec8abe9",
+      "source": "git rev-parse and git diff",
+      "kind": "command output"
+    },
+    {
+      "path": "run6/01-task.txt",
+      "bytes": 1595,
+      "lines": 7,
+      "sha256": "bad645de400f4ae531ee84e58b8bd101c3ae174ddf81f52a5b7f8f7c0e900e66",
+      "source": "X:/FAMED/studio/v8f-chain/run-6-special/jobs/16-rules/task.txt",
+      "kind": "record",
+      "original_sha256": "bad645de400f4ae531ee84e58b8bd101c3ae174ddf81f52a5b7f8f7c0e900e66"
+    },
+    {
+      "path": "run6/01-final-message.txt",
+      "bytes": 1083,
+      "lines": 13,
+      "sha256": "da8d978f3541df965906686f7f27fe8f53995d332af08d7a6b816c411620a687",
+      "source": "X:/FAMED/studio/v8f-chain/run-6-special/jobs/16-rules/16-rules.message.txt",
+      "kind": "record",
+      "original_sha256": "da8d978f3541df965906686f7f27fe8f53995d332af08d7a6b816c411620a687"
+    },
+    {
+      "path": "run6/01-status.txt",
+      "bytes": 284,
+      "lines": 5,
+      "sha256": "3124f90af91bdf3922aa531e17aee0b9992d902649631e1e290d7cefae94efe1",
+      "source": "X:/FAMED/studio/v8f-chain/run-6-special/jobs/16-rules/16-rules.status",
+      "kind": "record",
+      "original_sha256": "3124f90af91bdf3922aa531e17aee0b9992d902649631e1e290d7cefae94efe1"
+    },
+    {
+      "path": "run6/01-job-list.md",
+      "bytes": 4361,
+      "lines": 34,
+      "sha256": "22a152f83dbe71aced6885cb79bbf468eca2691ba8d614dcc9a001d8e09f07d9",
+      "source": "X:/FAMED/studio/v8f-chain/run-6-special/JOB-LIST.md",
+      "kind": "record",
+      "original_sha256": "34d0a274e7e9162820684b9d918f507f242e82d60c6e9d9dfbdcf5971c07a561"
+    },
+    {
+      "path": "run6/01-content-commit.txt",
+      "bytes": 1068,
+      "lines": 17,
+      "sha256": "cb13638d13cc74473f50cc45a9c46d001d1c8678cba26d54bd6f741bb3bd55d1",
+      "source": "git show --stat --format=%H%nParents: %P%nDate: %ad%nSubject: %s --date=iso-strict 33a0b8f8",
+      "kind": "command output"
+    },
+    {
+      "path": "run6/03-merge-commit.txt",
+      "bytes": 237,
+      "lines": 4,
+      "sha256": "562d22d3c4be17d466810958fff4c1de0de00cc134b92a4058bed33ed87d350d",
+      "source": "git show -s --format=%H%nParents: %P%nDate: %ad%nSubject: %s --date=iso-strict 1472b0de",
+      "kind": "command output"
+    },
+    {
+      "path": "run6/04-identical-blobs.txt",
+      "bytes": 316,
+      "lines": 5,
+      "sha256": "6ae425e83b166719d4b0f6753588e6c362ba4b3931b04f3fdd01a86dee43bbe5",
+      "source": "git rev-parse and git diff",
+      "kind": "command output"
+    },
+    {
+      "path": "run6/05-build-notes.md",
+      "bytes": 1858,
+      "lines": 24,
+      "sha256": "85df845a20df1fd1370f1b82d5b19b2984470885f68c7b380d88a377ffc137a7",
+      "source": "X:/FAMED/studio/v8f-chain/build-notes-3cf72d38.md",
+      "kind": "record",
+      "original_sha256": "5a1ebce8cd73f41c16e2d8d081a71854a9368f1812b6842693a996fe1963ad0b"
+    },
+    {
+      "path": "run6/05-import1.log",
+      "bytes": 139451,
+      "lines": 2780,
+      "sha256": "d7905fcefb4c20dd5f1a64ca7600c42d0b6a5702651ecdd8f7580999ef0d6480",
+      "source": "X:/FAMED/studio/v8f-chain/gate-r6s-merge/import1.log",
+      "kind": "record",
+      "original_sha256": "d7905fcefb4c20dd5f1a64ca7600c42d0b6a5702651ecdd8f7580999ef0d6480"
+    },
+    {
+      "path": "run6/05-import2.log",
+      "bytes": 1530,
+      "lines": 33,
+      "sha256": "6d5e1e27c5ae36adaa8594317db8a76cc98435ad188b5dfc3967b26c36f3875e",
+      "source": "X:/FAMED/studio/v8f-chain/gate-r6s-merge/import2.log",
+      "kind": "record",
+      "original_sha256": "6d5e1e27c5ae36adaa8594317db8a76cc98435ad188b5dfc3967b26c36f3875e"
+    },
+    {
+      "path": "run6/05-headless200.log",
+      "bytes": 309,
+      "lines": 6,
+      "sha256": "57acff3fb3e4328f83612e791aeb81e1549255389caa51ce644e9909cf18a69e",
+      "source": "X:/FAMED/studio/v8f-chain/gate-r6s-merge/headless200.log",
+      "kind": "record",
+      "original_sha256": "57acff3fb3e4328f83612e791aeb81e1549255389caa51ce644e9909cf18a69e"
+    },
+    {
+      "path": "run6/05-windowed300.log",
+      "bytes": 647,
+      "lines": 11,
+      "sha256": "34f9ed38e8579147f2137a35e3fef8dfd375956d6835ffd8a2be378b6d35e33b",
+      "source": "X:/FAMED/studio/v8f-chain/gate-r6s-merge/windowed300.log",
+      "kind": "record",
+      "original_sha256": "34f9ed38e8579147f2137a35e3fef8dfd375956d6835ffd8a2be378b6d35e33b"
+    },
+    {
+      "path": "run6/05-build-run.log",
+      "bytes": 313,
+      "lines": 6,
+      "sha256": "94972a2652be5b686ee85204c175bd762b1d92457497b11109c65c21b5792167",
+      "source": "X:/FAMED/studio/v8f-chain/gate-r6s-merge/build-run.log",
+      "kind": "record",
+      "original_sha256": "94972a2652be5b686ee85204c175bd762b1d92457497b11109c65c21b5792167"
+    },
+    {
+      "path": "reference/merge_queue.py",
+      "bytes": 7342,
+      "lines": 145,
+      "sha256": "c7c0b3db5e55bb35acf9ff6c1fff11d9982f1ddf85c770aa7c78f70eaca4aa5d",
+      "source": "C:/Users/USER/OneDrive/Documentos/KhiRho_studios/.claude/worktrees/studio-audit-report-b8d357/tools/git-flow/merge_queue.py",
+      "kind": "record",
+      "original_sha256": "c7c0b3db5e55bb35acf9ff6c1fff11d9982f1ddf85c770aa7c78f70eaca4aa5d"
+    },
+    {
+      "path": "reference/test_merge_queue.py",
+      "bytes": 6254,
+      "lines": 123,
+      "sha256": "ed1447a9e7879584b2d991ba730922c9307eddf5700331b0970096269639e108",
+      "source": "C:/Users/USER/OneDrive/Documentos/KhiRho_studios/.claude/worktrees/khirho-local-env-setup-d77745/tools/git-flow/test_merge_queue.py",
+      "kind": "record",
+      "original_sha256": "ed1447a9e7879584b2d991ba730922c9307eddf5700331b0970096269639e108"
+    },
+    {
+      "path": "reference/v8e_guard_merge.sh",
+      "bytes": 6298,
+      "lines": 86,
+      "sha256": "527e230c4e9548f934a32f0c0a4609b9dbdcbfc479e9e1ba6b08737a900a53a6",
+      "source": "X:/FAMED/studio/v8e-chain/v8e_guard_merge.sh",
+      "kind": "record",
+      "original_sha256": "527e230c4e9548f934a32f0c0a4609b9dbdcbfc479e9e1ba6b08737a900a53a6"
+    },
+    {
+      "path": "reference/v8e_guard_merge_g1.short.sh",
+      "bytes": 8880,
+      "lines": 122,
+      "sha256": "ad51bd4c263cd333933a252d6898000726f520dc53b36ba5bc9e406dc923f026",
+      "source": "X:/FAMED/studio/v8e-chain/v8e_guard_merge_g1.short.sh",
+      "kind": "record",
+      "original_sha256": "ad51bd4c263cd333933a252d6898000726f520dc53b36ba5bc9e406dc923f026"
+    },
+    {
+      "path": "reference/short-gate-go.diff",
+      "bytes": 31297,
+      "lines": 651,
+      "sha256": "71b4283b8936f257cdc74e501c2f846cb0b98a4a12935dcdaccfad8433bb5702",
+      "source": "X:/FAMED/studio/v8e-chain/short-gate-go.diff",
+      "kind": "record",
+      "original_sha256": "71b4283b8936f257cdc74e501c2f846cb0b98a4a12935dcdaccfad8433bb5702"
+    },
+    {
+      "path": "reference/PIPELINE-RULES.md",
+      "bytes": 893,
+      "lines": 6,
+      "sha256": "abd856cfd49c1e3d32efcdaa801e06feff8a6af765e02ef226e3cc08f3a2f5bd",
+      "source": "X:/FAMED/studio/v8f-chain/PIPELINE-RULES.md",
+      "kind": "record",
+      "original_sha256": "abd856cfd49c1e3d32efcdaa801e06feff8a6af765e02ef226e3cc08f3a2f5bd"
+    },
+    {
+      "path": "reference/methods-test-gate.md",
+      "bytes": 2617,
+      "lines": 15,
+      "sha256": "1f3faf49ff02fe8fb8fae1263634f39f52a4e3a1a9186be86e6063a3467b75d1",
+      "source": "X:/FAMED/studio/v8f-chain/METHODS-SINCE-2026-11-22.md",
+      "kind": "record",
+      "original_sha256": "d97a6214befbc7e9ee37c04a008b842ff6ed507c43b4c383d1a1b58748580bcc"
+    },
+    {
+      "path": "run5d/05-lead-build-command.txt",
+      "bytes": 554,
+      "lines": 6,
+      "sha256": "d65e9fbbb2f34f3a787d1bc3e5eec98da57eb1d1c92997393d7bbe81aa71693a",
+      "source": "C:/Users/USER/OneDrive/Documentos/KhiRho_studios/.claude/worktrees/khirho-local-env-setup-d77745/docs/studio/handoff-archive/lead-eng/HANDOFF-lead-eng-20261128-2156.md",
+      "kind": "record",
+      "original_sha256": "b19de829ab4c6b0c2348663e81219c5f7b17f33fd2973ca0339af51637efabd4"
+    },
+    {
+      "path": "reference/v8f_build_pc.sh",
+      "bytes": 1805,
+      "lines": 30,
+      "sha256": "af4b0f6d528cbbee4ae7fff6b99b2538d9a92b56a269453c301e6abc31d28ef5",
+      "source": "X:/FAMED/studio/v8f-chain/v8f_build_pc.sh",
+      "kind": "record",
+      "original_sha256": "af4b0f6d528cbbee4ae7fff6b99b2538d9a92b56a269453c301e6abc31d28ef5"
+    },
+    {
+      "path": "reference/godot_quiet.py",
+      "bytes": 1272,
+      "lines": 20,
+      "sha256": "66b642f69b1178e4384509834ad8758c5876f3885deee84f91ac933b5229a20d",
+      "source": "X:/FAMED/studio/v8f-chain/run-6-special/godot_quiet.py",
+      "kind": "record",
+      "original_sha256": "66b642f69b1178e4384509834ad8758c5876f3885deee84f91ac933b5229a20d"
+    },
+    {
+      "path": "reference/package_pc-93efef05.py",
+      "bytes": 8575,
+      "lines": 173,
+      "sha256": "86e27e4b79b9dff1504227036433663905ff53948fcb45e9126b631e49dce9fe",
+      "source": "93efef05:game/godot/package_pc.py",
+      "kind": "git source"
+    },
+    {
+      "path": "run5d/03-other-real-merge.txt",
+      "bytes": 236,
+      "lines": 4,
+      "sha256": "dce15e0377422dcf674ac22ca2cb801dc7ec582771d4be9565bb9c9716fe2308",
+      "source": "git show -s --format=%H%nParents: %P%nDate: %ad%nSubject: %s --date=iso-strict c25a0163",
+      "kind": "command output"
+    },
+    {
+      "path": "run5d/04-other-merge-difference.txt",
+      "bytes": 2154,
+      "lines": 37,
+      "sha256": "838649bd60abadc448f4e446ffc5dd81f01f02d7f9627b79f7c5d6a0d2b09045",
+      "source": "git rev-parse and git diff",
+      "kind": "command output"
+    },
+    {
+      "path": "SEARCH-AND-GAPS.txt",
+      "bytes": 2276,
+      "lines": 44,
+      "sha256": "2bc28625803a62042f163cbbe7ec82d024e28b05cfc0ebac8b7c22c81084eca8",
+      "source": "data/T12-search-index.json; git records; reference scripts",
+      "kind": "analysis"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4203,
+      "lines": 69,
+      "sha256": "2c7a05020ec9108278baa5568a84434052e02c8b6d5d5cd2af921ee2a8e2ac33",
+      "source": "T18 guide; handed-in flow sentences; unchanged staged records named in each step",
+      "kind": "analysis",
+      "staged_sha256": "4468c05ed824a9d813379e3f8bd7503a14739e4e15b83102119153837ccf438a"
+    },
+    {
+      "path": "GLOSSARY.json",
+      "bytes": 1536,
+      "lines": 62,
+      "sha256": "362f5588b383522bd3104c1596df5fbd5836f2895e9fa65c871fcf443900eeab",
+      "source": "files named per entry",
+      "kind": "analysis"
+    }
+  ],
+  "delivery_note": "T18 changes the guide and its metadata only. All other staged files are byte-identical."
+}

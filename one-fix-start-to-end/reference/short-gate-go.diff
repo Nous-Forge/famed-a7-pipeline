@@ -1,0 +1,651 @@
+--- v8e_guard_merge_g1.sh	2026-11-23 21:43:02.487271700 -0800
++++ v8e_guard_merge_g1.short.sh	2026-11-23 22:41:34.847111600 -0800
+@@ -35,7 +35,7 @@
+ # guard 1c (Run 5B G1): independent Auditor receipt for this WP, exact candidate and target tips (g1_receipt_check.py)
+ g1rc=0; g1out=$(python -I -B $OUT/g1_receipt_check.py --wp "$WP" --cand "$TIP" --target "$base") || g1rc=$?
+ [ "$g1rc" -eq 0 ] || refuse "G1 ${g1out#REFUSE: }"
+-floor=$(grep -a " MERGED " $OUT/status.txt 2>/dev/null | tail -1 | awk '{print $NF}')
++floor=$(grep -a " MERGED " $OUT/status.txt 2>/dev/null | grep -av ' short$' | tail -1 | awk '{for(i=1;i<NF;i++) if($i=="passed") p=$(i+1)} END {print p}')  # floor from full runs only
+ [ -n "$floor" ] || floor=$(grep -o '^FLOOR [0-9]*' $OUT/floor.txt | awk '{print $2}')
+ [ -n "$floor" ] || { echo "no suite floor in $OUT/floor.txt"; exit 2; }
+ if [ ! -d $SCR ]; then git worktree add -q -B $TGT-scratch $SCR $base || exit 2; fi
+@@ -74,12 +74,33 @@
+ # guard 3: size cap on script lines (tests and art not counted)
+ size=$(git diff --numstat $base..HEAD -- game/godot/scripts | awk '{a+=$1+$2} END {print a+0}')
+ [ "$size" -le "$SIZECAP" ] || refuse "script diff $size lines > cap $SIZECAP; split the lane"
+-# guard 4: full suite, 0 fail, passed >= floor (re-import when assets change)
++# guard 4 (owner 2026-11-23 22:34 "only 510 passes"): short gate per change; full suite once per train of 10, on the train tip
++# Train: count MERGED ... short lines since the last full MERGED line. The 10th merge runs the full suite.
++SGPY=$OUT/short_gate_draft/short_gate.new.py
++TRAIN=10
++nshort=$(grep -a " MERGED " $OUT/status.txt 2>/dev/null | awk '/ short$/ {c++; next} {c=0} END {print c+0}')
++mode=short; [ "$nshort" -ge $((TRAIN-1)) ] && mode=full
++if [ ! -d game/godot/.godot ] || git diff --name-only $base..HEAD -- game/godot | grep -qiE '\.(png|jpg|jpeg|webp|svg|wav|ogg|mp3|ttf|otf|tscn|tres|import)$'; then (cd game/godot && $GODOT --headless --path . --import > $OUT/$N-import.log 2>&1); fi
++if [ $mode = short ]; then
++  sgrc=0; python -I -B $SGPY $M $base --repo $SCR --execute --end-hold --godot $GODOT > $OUT/$N-short.log 2>&1 || sgrc=$?
++  case $sgrc in
++    0) ;;
++    1) echo "$N ${TIP:0:7} SHORT $(grep -a '^RESULT {' $OUT/$N-short.log)" >> $OUT/status.txt; refuse "short gate failed; see $OUT/$N-short.log";;
++    *) echo "$N short gate exit $sgrc; full suite instead" >> $OUT/status.txt; mode=full;;
++  esac
++fi
++if [ $mode = short ]; then
++  res=$(grep -a '^RESULT {' $OUT/$N-short.log)
++  echo "$N ${TIP:0:7} SHORT $res" >> $OUT/status.txt
++  echo "$res" | grep -q '"failed":0,' || refuse "short gate RESULT not clean: $res"
++  pass=$(echo "$res" | grep -o '"passed":[0-9]*' | grep -o '[0-9]*')
++  [ -n "$pass" ] && [ "$pass" -gt 0 ] || refuse "short gate passed $pass, needs > 0"
++else
++# full suite, 0 fail, passed >= floor (re-import done above)
+ # S1 speed path (owner order): no rerun when trunk tip is an ancestor of TIP and the last suite log is for TIP and passes S1
+ S1PY="python -I -B $OUT/g1_receipt_check.py --wp $WP --cand $TIP --target $base --label $N --s1-suite-log $OUT/$N-suite.log"
+ reuse=0; git merge-base --is-ancestor $base $TIP && $S1PY --reuse-status $OUT/status.txt > /dev/null && reuse=1
+ if [ $reuse -eq 0 ]; then
+-if [ ! -d game/godot/.godot ] || git diff --name-only $base..HEAD -- game/godot | grep -qiE '\.(png|jpg|jpeg|webp|svg|wav|ogg|mp3|ttf|otf|tscn|tres|import)$'; then (cd game/godot && $GODOT --headless --path . --import > $OUT/$N-import.log 2>&1); fi
+ (cd game/godot && $GODOT --headless --path . -s tests/run_tests.gd > $OUT/$N-suite.log 2>&1)
+ fi
+ res=$(grep -a '^RESULT {' $OUT/$N-suite.log)
+@@ -94,7 +115,8 @@
+ fi
+ pass=$(echo "$res" | grep -o '"passed":[0-9]*' | grep -o '[0-9]*')
+ [ -n "$pass" ] && [ "$pass" -ge "$floor" ] || refuse "passed $pass < floor $floor"
++fi
+ [ "$(git rev-parse refs/heads/$BR)" = "$TIP" ] || refuse "branch $BR moved during the run"
+ cd $WT && [ "$(git rev-parse HEAD)" = "$base" ] || refuse "$TGT moved during the run"
+ git merge --ff-only $M -q || refuse "fast-forward failed"
+-echo "$N MERGED $(git rev-parse --short HEAD) passed $pass" >> $OUT/status.txt
++echo "$N MERGED $(git rev-parse --short HEAD) passed $pass $mode" >> $OUT/status.txt
+--- short_gate_draft/short_gate.py	2026-11-23 21:58:20.092374200 -0800
++++ short_gate_draft/short_gate.new.py	2026-11-23 22:40:23.743977600 -0800
+@@ -1,265 +1,269 @@
+-"""Draft diff gate. No guard integration, captures, imports, or Godot by default."""
+-import argparse
+-import importlib.util
+-import json
+-from pathlib import Path
+-import re
+-import subprocess
+-import sys
+-
+-ROOT = Path(__file__).resolve().parents[3]
+-RUNNER = 'game/godot/tests/run_tests.gd'
+-LANES = 'studio/v8e-chain/lane-paths.txt'
+-KEYS = {'passed', 'failed', 'missing_decks'}
+-
+-
+-class FullSuite(Exception):
+-    pass
+-
+-
+-class GateParser(argparse.ArgumentParser):
+-    def error(self, message):
+-        raise ValueError(message)
+-
+-
+-def git(repo, *args):
+-    return subprocess.check_output(['git', '-C', str(repo), *args])
+-
+-
+-def revision(repo, value):
+-    if not re.fullmatch(r'[0-9a-fA-F]{7,40}', value):
+-        raise ValueError('Inputs must be literal commit SHAs (7 to 40 hex digits)')
+-    return git(repo, 'rev-parse', '--verify', value + '^{commit}').decode().strip()
+-
+-
+-def snapshot(repo, sha):
+-    # One batch reads source blobs only. Do not archive art/audio to inspect code.
+-    names = git(repo, 'ls-tree', '-r', '--name-only', '-z', sha, '--', 'game/godot')
+-    paths = [name for name in names.decode().split('\0')
+-             if name.endswith(('.gd', '.tscn', '.tres'))]
+-    if any('\n' in name or '\r' in name for name in paths):
+-        raise FullSuite('Source filename cannot be represented by cat-file batch')
+-    request = ''.join(sha + ':' + name + '\n' for name in paths).encode()
+-    data = subprocess.run(['git', '-C', str(repo), 'cat-file', '--batch'], input=request,
+-                          stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True).stdout
+-    result, position = {}, 0
+-    for name in paths:
+-        end = data.index(b'\n', position)
+-        header = data[position:end].split()
+-        if len(header) != 3 or header[1] != b'blob':
+-            raise ValueError('Missing source blob: ' + name)
+-        size = int(header[2])
+-        position = end + 1
+-        result[name] = data[position:position + size].decode('utf-8-sig')
+-        position += size + 1
+-    return result
+-
+-
+-def ownership(paths, text):
+-    rules = []
+-    for line in text.splitlines():
+-        fields = line.split('#', 1)[0].split()
+-        if not fields:
+-            continue
+-        if len(fields) == 3 and fields[0] == 'OWN' and fields[1].isdigit():
+-            rules.append(('OWN', fields[2]))
+-        elif len(fields) == 2 and fields[0] == 'SHARED':
+-            rules.append(('SHARED', fields[1]))
+-        else:
+-            raise FullSuite('Invalid lane rule: ' + line)
+-    rejected = {}
+-    for path in paths:
+-        matches = [kind for kind, prefix in rules
+-                   if path == prefix or (prefix.endswith('/') and path.startswith(prefix))]
+-        # SHARED always wins, including overlaps with OWN.
+-        if 'SHARED' in matches:
+-            rejected[path] = 'SHARED'
+-        elif not matches:
+-            rejected[path] = 'unowned'
+-    return rejected
+-
+-
+-def code_only(text):
+-    # Strip comments while preserving # characters inside quoted resource paths.
+-    return re.sub(r'("(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\')|#[^\n]*',
+-                  lambda m: m[1] or '', text)
+-
+-
+-def suites(source):
+-    """Read the literal suite dispatch used by run_tests.gd, never filenames as names."""
+-    lines = code_only(source).splitlines()
+-    result, current = {}, []
+-    for line in lines:
+-        branch = re.match(r'^\t\t(?:el)?if (suite.+):\s*$', line)
+-        if branch:
+-            condition = branch[1]
+-            equal = re.fullmatch(r'suite == "([\w]+)"', condition)
+-            group = re.fullmatch(r'suite in \[([\w\s,"\']+)\]', condition)
+-            prefix = re.fullmatch(r'suite\.begins_with\("([\w]+)"\)', condition)
+-            if equal or prefix:
+-                current = [(equal or prefix)[1]]
+-            elif group:
+-                current = re.findall(r'["\'](\w+)["\']', group[1])
+-            else:
+-                raise FullSuite('Unsupported suite dispatch: ' + condition)
+-            for name in current:
+-                if name in result:
+-                    raise FullSuite('Duplicate suite: ' + name)
+-                result[name] = ''
+-        elif re.match(r'^\t\telse:', line):
+-            current = []
+-        elif line.startswith('\t\t\t'):
+-            for name in current:
+-                result[name] += line + '\n'
+-        elif line.strip() and not line.startswith('\t\t\t'):
+-            current = []
+-    if not result:
+-        raise FullSuite('No supported --suite dispatch in merge runner')
+-    return result
+-
+-
+-def dependencies(files):
+-    classes = {}
+-    for path, source in files.items():
+-        match = re.search(r'(?m)^class_name\s+(\w+)', code_only(source))
+-        if match:
+-            if match[1] in classes:
+-                raise FullSuite('Ambiguous class_name: ' + match[1])
+-            classes[match[1]] = path
+-
+-    def refs(source):
+-        source = code_only(source)
+-        found = {'game/godot/' + p for p in re.findall(r'res://([^"\'\s]+)', source)}
+-        words = set(re.findall(r'\b\w+\b', source))
+-        found.update(path for name, path in classes.items() if name in words)
+-        return found
+-
+-    graph = {path: refs(source) for path, source in files.items()}
+-
+-    def reachable(source):
+-        seen, pending = set(), list(refs(source))
+-        while pending:
+-            path = pending.pop()
+-            if path in seen:
+-                continue
+-            seen.add(path)
+-            pending.extend(graph.get(path, set()) - seen)
+-        return seen
+-    return reachable
+-
+-
+-def select(paths, files):
+-    runner = files[RUNNER]
+-    reachable = dependencies(files)
+-    functions = dict(re.findall(r'(?ms)^func (\w+)\([^\n]*\n(.*?)(?=^func |\Z)', runner))
+-    mapping, unsafe = {}, set()
+-    for name, body in suites(runner).items():
+-        # Include helper functions called by this dispatch branch, recursively.
+-        seen, pending = set(), [body]
+-        expanded = body
+-        while pending:
+-            for called in re.findall(r'(?<![.\w])(_\w+)\s*\(', pending.pop()):
+-                if called in functions and called not in seen:
+-                    seen.add(called)
+-                    expanded += '\n' + functions[called]
+-                    pending.append(functions[called])
+-        mapping[name] = reachable(expanded)
+-        if '--log-path' in body or '.preview(' in expanded or 'get_image(' in expanded:
+-            unsafe.add(name)
+-    selected = sorted(name for name, deps in mapping.items() if set(paths) & deps)
+-    covered = set().union(*(mapping[name] for name in selected)) if selected else set()
+-    uncovered = set(paths) - covered
+-    if uncovered:
+-        raise FullSuite('No literal dependency coverage: ' + ', '.join(sorted(uncovered)))
+-    if unsafe.intersection(selected):
+-        raise FullSuite('Suite requires extra context or screen output: ' + ', '.join(sorted(unsafe.intersection(selected))))
+-    return selected
+-
+-
+-def capture_routes(paths, repo):
+-    # Reuse PIE-635 evidence and route variants. Selection only, never execute.
+-    path = ROOT / 'studio/v8e-chain/capture_touched.py'
+-    spec = importlib.util.spec_from_file_location('pie635_capture', path)
+-    module = importlib.util.module_from_spec(spec)
+-    spec.loader.exec_module(module)
+-    return module.select(paths, module.catalog(repo))
+-
+-
+-def result_from(output, suite):
+-    lines = [line[7:] for line in output.splitlines() if line.startswith('RESULT ')]
+-    if len(lines) != 1:
+-        raise ValueError('Expected exactly one child RESULT for ' + suite)
+-    value = json.loads(lines[0])
+-    if value.get('suite') != suite:
+-        raise ValueError('Child RESULT suite mismatch: ' + suite)
+-    for key in ('passed', 'failed'):
+-        if type(value.get(key)) is not int or value[key] < 0:
+-            raise ValueError('Invalid child count: ' + key)
+-    missing = value.get('missing_decks', 0)
+-    if type(missing) is not int or missing < 0 or value['passed'] + value['failed'] == 0:
+-        raise ValueError('Invalid or empty child RESULT: ' + suite)
+-    return {key: value.get(key, 0) for key in KEYS}
+-
+-
+-def main(argv=None):
+-    parser = GateParser(description=__doc__)
+-    parser.add_argument('merge')
+-    parser.add_argument('base')
+-    parser.add_argument('--repo', type=Path, default=ROOT)
+-    parser.add_argument('--execute', action='store_true')
+-    parser.add_argument('--end-hold', action='store_true', help='Supervisor acknowledgement of LE END HOLD')
+-    parser.add_argument('--godot', help='Godot executable; required with --execute')
+-    totals = dict(passed=0, failed=0, missing_decks=0)
+-    report = dict(draft=True, executed=False, screen_proof='pending supervisor capture')
+-    exit_code = 0
+-    try:
+-        args = parser.parse_args(argv)
+-        merge, base = revision(args.repo, args.merge), revision(args.repo, args.base)
+-        report.update(merge=merge, base=base)
+-        raw = git(args.repo, 'diff', '--no-renames', '--name-only', '-z', base, merge)
+-        paths = raw.decode('utf-8').rstrip('\0').split('\0') if raw else []
+-        report['files'] = paths
+-        lane_text = (ROOT / LANES).read_text(encoding='utf-8-sig')
+-        report['lane_map'] = str(ROOT / LANES)
+-        rejected = ownership(paths, lane_text)
+-        if rejected:
+-            report['full_suite_files'] = rejected
+-            raise FullSuite('SHARED or unowned diff requires the full suite')
+-        report['suites'] = select(paths, snapshot(args.repo, merge)) if paths else []
+-        report['captures'] = capture_routes(paths, ROOT)
+-        if args.execute:
+-            if not args.end_hold or not args.godot:
+-                raise ValueError('--execute requires --end-hold and --godot after Auditor application')
+-            head = git(args.repo, 'rev-parse', 'HEAD').decode().strip()
+-            dirty = git(args.repo, 'status', '--porcelain', '--untracked-files=all', '--', 'game/godot')
+-            if head != merge or dirty:
+-                raise ValueError('Execution requires HEAD at merge SHA and clean game/godot tree')
+-            report['executed'] = True
+-            for suite in report['suites']:
+-                command = [args.godot, '--headless', '--path', str(args.repo / 'game/godot'),
+-                           '--script', 'res://tests/run_tests.gd', '--', '--suite', suite]
+-                child = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+-                                       text=True, encoding='utf-8', errors='replace', timeout=1200)
+-                # Child RESULT is retained as CHILD, so this command emits one RESULT.
+-                for line in child.stdout.splitlines():
+-                    print('CHILD|' + suite + '|' + line)
+-                counts = result_from(child.stdout, suite)
+-                for key in totals:
+-                    totals[key] += counts[key]
+-                if child.returncode or counts['failed'] or counts['missing_decks'] or 'SCRIPT ERROR' in child.stdout or 'ERROR:' in child.stdout:
+-                    exit_code = 1
+-                    totals['failed'] = max(1, totals['failed'])
+-    except FullSuite as exc:
+-        report.update(full_suite_needed=True, reason=str(exc))
+-        exit_code = 3
+-    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as exc:
+-        report['error'] = str(exc)
+-        totals['failed'] = max(1, totals['failed'])
+-        exit_code = 2
+-    print('GATE ' + json.dumps(report, sort_keys=True))
+-    print('RESULT ' + json.dumps(totals, sort_keys=True))
+-    return exit_code
+-
+-
+-if __name__ == '__main__':
+-    sys.exit(main())
++"""Draft diff gate. No guard integration, captures, imports, or Godot by default."""
++import argparse
++import importlib.util
++import json
++from pathlib import Path
++import re
++import subprocess
++import sys
++
++ROOT = Path(__file__).resolve().parents[3]
++RUNNER = 'game/godot/tests/run_tests.gd'
++LANES = 'studio/v8e-chain/lane-paths.txt'
++KEYS = {'passed', 'failed', 'missing_decks'}
++
++
++class FullSuite(Exception):
++    pass
++
++
++class GateParser(argparse.ArgumentParser):
++    def error(self, message):
++        raise ValueError(message)
++
++
++def git(repo, *args):
++    return subprocess.check_output(['git', '-C', str(repo), *args])
++
++
++def revision(repo, value):
++    if not re.fullmatch(r'[0-9a-fA-F]{7,40}', value):
++        raise ValueError('Inputs must be literal commit SHAs (7 to 40 hex digits)')
++    return git(repo, 'rev-parse', '--verify', value + '^{commit}').decode().strip()
++
++
++def snapshot(repo, sha):
++    # One batch reads source blobs only. Do not archive art/audio to inspect code.
++    names = git(repo, 'ls-tree', '-r', '--name-only', '-z', sha, '--', 'game/godot')
++    paths = [name for name in names.decode().split('\0')
++             if name.endswith(('.gd', '.tscn', '.tres'))]
++    if any('\n' in name or '\r' in name for name in paths):
++        raise FullSuite('Source filename cannot be represented by cat-file batch')
++    request = ''.join(sha + ':' + name + '\n' for name in paths).encode()
++    data = subprocess.run(['git', '-C', str(repo), 'cat-file', '--batch'], input=request,
++                          stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True).stdout
++    result, position = {}, 0
++    for name in paths:
++        end = data.index(b'\n', position)
++        header = data[position:end].split()
++        if len(header) != 3 or header[1] != b'blob':
++            raise ValueError('Missing source blob: ' + name)
++        size = int(header[2])
++        position = end + 1
++        result[name] = data[position:position + size].decode('utf-8-sig')
++        position += size + 1
++    return result
++
++
++def ownership(paths, text):
++    rules = []
++    for line in text.splitlines():
++        fields = line.split('#', 1)[0].split()
++        if not fields:
++            continue
++        if len(fields) == 3 and fields[0] == 'OWN' and fields[1].isdigit():
++            rules.append(('OWN', fields[2]))
++        elif len(fields) == 2 and fields[0] == 'SHARED':
++            rules.append(('SHARED', fields[1]))
++        else:
++            raise FullSuite('Invalid lane rule: ' + line)
++    rejected = {}
++    for path in paths:
++        matches = [kind for kind, prefix in rules
++                   if path == prefix or (prefix.endswith('/') and path.startswith(prefix))]
++        # SHARED always wins, including overlaps with OWN.
++        if 'SHARED' in matches:
++            rejected[path] = 'SHARED'
++        elif not matches:
++            rejected[path] = 'unowned'
++    return rejected
++
++
++def code_only(text):
++    # Strip comments while preserving # characters inside quoted resource paths.
++    return re.sub(r'("(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\')|#[^\n]*',
++                  lambda m: m[1] or '', text)
++
++
++def suites(source):
++    """Read the literal suite dispatch used by run_tests.gd, never filenames as names."""
++    lines = code_only(source).splitlines()
++    result, current = {}, []
++    for line in lines:
++        branch = re.match(r'^\t\t(?:el)?if (suite.+):\s*$', line)
++        if branch:
++            condition = branch[1]
++            equal = re.fullmatch(r'suite == "([\w]+)"', condition)
++            group = re.fullmatch(r'suite in \[([\w\s,"\']+)\]', condition)
++            prefix = re.fullmatch(r'suite\.begins_with\("([\w]+)"\)', condition)
++            if equal or prefix:
++                current = [(equal or prefix)[1]]
++            elif group:
++                current = re.findall(r'["\'](\w+)["\']', group[1])
++            else:
++                raise FullSuite('Unsupported suite dispatch: ' + condition)
++            for name in current:
++                if name in result:
++                    raise FullSuite('Duplicate suite: ' + name)
++                result[name] = ''
++        elif re.match(r'^\t\telse:', line):
++            current = []
++        elif line.startswith('\t\t\t'):
++            for name in current:
++                result[name] += line + '\n'
++        elif line.strip() and not line.startswith('\t\t\t'):
++            current = []
++    if not result:
++        raise FullSuite('No supported --suite dispatch in merge runner')
++    return result
++
++
++def dependencies(files):
++    classes = {}
++    for path, source in files.items():
++        match = re.search(r'(?m)^class_name\s+(\w+)', code_only(source))
++        if match:
++            if match[1] in classes:
++                raise FullSuite('Ambiguous class_name: ' + match[1])
++            classes[match[1]] = path
++
++    def refs(source):
++        source = code_only(source)
++        found = {'game/godot/' + p for p in re.findall(r'res://([^"\'\s]+)', source)}
++        words = set(re.findall(r'\b\w+\b', source))
++        found.update(path for name, path in classes.items() if name in words)
++        return found
++
++    graph = {path: refs(source) for path, source in files.items()}
++
++    def reachable(source):
++        seen, pending = set(), list(refs(source))
++        while pending:
++            path = pending.pop()
++            if path in seen:
++                continue
++            seen.add(path)
++            pending.extend(graph.get(path, set()) - seen)
++        return seen
++    return reachable
++
++
++def select(paths, files):
++    runner = files[RUNNER]
++    reachable = dependencies(files)
++    functions = dict(re.findall(r'(?ms)^func (\w+)\([^\n]*\n(.*?)(?=^func |\Z)', runner))
++    mapping, unsafe = {}, set()
++    for name, body in suites(runner).items():
++        # Include helper functions called by this dispatch branch, recursively.
++        seen, pending = set(), [body]
++        expanded = body
++        while pending:
++            for called in re.findall(r'(?<![.\w])(_\w+)\s*\(', pending.pop()):
++                if called in functions and called not in seen:
++                    seen.add(called)
++                    expanded += '\n' + functions[called]
++                    pending.append(functions[called])
++        mapping[name] = reachable(expanded)
++        if '--log-path' in body or '.preview(' in expanded or 'get_image(' in expanded:
++            unsafe.add(name)
++    selected = sorted(name for name, deps in mapping.items() if set(paths) & deps)
++    covered = set().union(*(mapping[name] for name in selected)) if selected else set()
++    uncovered = set(paths) - covered
++    if uncovered:
++        raise FullSuite('No literal dependency coverage: ' + ', '.join(sorted(uncovered)))
++    if unsafe.intersection(selected):
++        raise FullSuite('Suite requires extra context or screen output: ' + ', '.join(sorted(unsafe.intersection(selected))))
++    return selected
++
++
++def capture_routes(paths, repo):
++    # Reuse PIE-635 evidence and route variants. Selection only, never execute.
++    path = ROOT / 'studio/v8e-chain/capture_touched.py'
++    spec = importlib.util.spec_from_file_location('pie635_capture', path)
++    module = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(module)
++    return module.select(paths, module.catalog(repo))
++
++
++def result_from(output, suite):
++    lines = [line[7:] for line in output.splitlines() if line.startswith('RESULT ')]
++    if len(lines) != 1:
++        raise ValueError('Expected exactly one child RESULT for ' + suite)
++    value = json.loads(lines[0])
++    if value.get('suite') != suite:
++        raise ValueError('Child RESULT suite mismatch: ' + suite)
++    for key in ('passed', 'failed'):
++        if type(value.get(key)) is not int or value[key] < 0:
++            raise ValueError('Invalid child count: ' + key)
++    missing = value.get('missing_decks', 0)
++    if type(missing) is not int or missing < 0 or value['passed'] + value['failed'] == 0:
++        raise ValueError('Invalid or empty child RESULT: ' + suite)
++    return {key: value.get(key, 0) for key in KEYS}
++
++
++def main(argv=None):
++    parser = GateParser(description=__doc__)
++    parser.add_argument('merge')
++    parser.add_argument('base')
++    parser.add_argument('--repo', type=Path, default=ROOT)
++    parser.add_argument('--execute', action='store_true')
++    parser.add_argument('--end-hold', action='store_true', help='Supervisor acknowledgement of LE END HOLD')
++    parser.add_argument('--godot', help='Godot executable; required with --execute')
++    totals = dict(passed=0, failed=0, missing_decks=0)
++    report = dict(draft=True, executed=False, screen_proof='pending supervisor capture')
++    exit_code = 0
++    try:
++        args = parser.parse_args(argv)
++        merge, base = revision(args.repo, args.merge), revision(args.repo, args.base)
++        report.update(merge=merge, base=base)
++        raw = git(args.repo, 'diff', '--no-renames', '--name-only', '-z', base, merge)
++        paths = raw.decode('utf-8').rstrip('\0').split('\0') if raw else []
++        report['files'] = paths
++        lane_text = (ROOT / LANES).read_text(encoding='utf-8-sig')
++        report['lane_map'] = str(ROOT / LANES)
++        rejected = ownership(paths, lane_text)
++        # Owner 2026-11-23 22:34: SHARED/unowned files ride on the suites the lane
++        # files select. The full suite runs once per train of 10, on the train tip.
++        owned = [path for path in paths if path not in rejected]
++        if rejected:
++            report['shared_files'] = rejected
++            if not owned:
++                raise FullSuite('Only SHARED or unowned files; no lane file to select suites')
++        report['suites'] = select(owned, snapshot(args.repo, merge)) if owned else []
++        report['captures'] = capture_routes(paths, ROOT)
++        if args.execute:
++            if not args.end_hold or not args.godot:
++                raise ValueError('--execute requires --end-hold and --godot after Auditor application')
++            head = git(args.repo, 'rev-parse', 'HEAD').decode().strip()
++            dirty = git(args.repo, 'status', '--porcelain', '--untracked-files=all', '--', 'game/godot')
++            if head != merge or dirty:
++                raise ValueError('Execution requires HEAD at merge SHA and clean game/godot tree')
++            report['executed'] = True
++            for suite in report['suites']:
++                command = [args.godot, '--headless', '--path', str(args.repo / 'game/godot'),
++                           '--script', 'res://tests/run_tests.gd', '--', '--suite', suite]
++                child = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
++                                       text=True, encoding='utf-8', errors='replace', timeout=1200)
++                # Child RESULT is retained as CHILD, so this command emits one RESULT.
++                for line in child.stdout.splitlines():
++                    print('CHILD|' + suite + '|' + line)
++                counts = result_from(child.stdout, suite)
++                for key in totals:
++                    totals[key] += counts[key]
++                if child.returncode or counts['failed'] or counts['missing_decks'] or 'SCRIPT ERROR' in child.stdout or 'ERROR:' in child.stdout:
++                    exit_code = 1
++                    totals['failed'] = max(1, totals['failed'])
++    except FullSuite as exc:
++        report.update(full_suite_needed=True, reason=str(exc))
++        exit_code = 3
++    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as exc:
++        report['error'] = str(exc)
++        totals['failed'] = max(1, totals['failed'])
++        exit_code = 2
++    print('GATE ' + json.dumps(report, sort_keys=True))
++    print('RESULT ' + json.dumps(totals, sort_keys=True, separators=(',', ':')))
++    return exit_code
++
++
++if __name__ == '__main__':
++    sys.exit(main())
+--- short_gate_draft/test_short_gate.py	2026-11-23 21:58:53.120065300 -0800
++++ short_gate_draft/test_short_gate.new.py	2026-11-23 22:40:39.227011200 -0800
+@@ -8,7 +8,7 @@
+ import unittest
+ from unittest import mock
+ 
+-SPEC = importlib.util.spec_from_file_location('short_gate', Path(__file__).with_name('short_gate.py'))
++SPEC = importlib.util.spec_from_file_location('short_gate', Path(__file__).with_name('short_gate.new.py'))
+ gate = importlib.util.module_from_spec(SPEC)
+ SPEC.loader.exec_module(gate)
+ MERGE, BASE = 'a' * 40, 'b' * 40
+@@ -90,22 +90,40 @@
+     def test_new_lane_path_is_unowned(self):
+         code, report, _, _, runs = self.invoke(['game/godot/scripts/v8e/L1_new.gd'])
+         self.assertEqual(code, 3)
+-        self.assertTrue(report['full_suite_needed'])
++        self.assertTrue(report['full_suite_needed'])  # unowned only: no lane file selects
+         self.assertEqual(runs, [])
+ 
+-    def test_shared_diff_stops_before_suites(self):
++    def test_shared_only_diff_needs_full(self):
+         code, report, totals, _, runs = self.invoke(['game/godot/scripts/main.gd'])
+         self.assertEqual(code, 3)
+-        self.assertEqual(report['full_suite_files']['game/godot/scripts/main.gd'], 'SHARED')
++        self.assertEqual(report['shared_files']['game/godot/scripts/main.gd'], 'SHARED')
+         self.assertEqual(totals['passed'], 0)
+         self.assertEqual(runs, [])
+ 
+-    def test_non_game_unowned_also_requires_full(self):
++    def test_shared_files_map_to_selected_suites(self):
++        shared = ['game/godot/scripts/main.gd', 'game/godot/tests/run_tests.gd']
++        code, report, totals, _, runs = self.invoke([SCRIPT, *shared], '--execute', '--end-hold', '--godot', 'fake')
++        self.assertEqual(code, 0)
++        self.assertNotIn('full_suite_needed', report)
++        self.assertEqual(sorted(report['shared_files']), shared)
++        self.assertEqual(report['suites'], ['cue', 'turn', 'turn_alias'])
++        self.assertEqual([call.args[0][-1] for call in runs], ['cue', 'turn', 'turn_alias'])
++        self.assertEqual(totals['passed'], 6)
++
++    def test_compact_result_line_for_guard(self):
++        stream = io.StringIO()
++        with contextlib.redirect_stdout(stream):
++            gate.main([])
++        line = [l for l in stream.getvalue().splitlines() if l.startswith('RESULT ')][0]
++        self.assertIn('"failed":1,', line)
++
++    def test_non_game_unowned_rides_along(self):
++        self.assertEqual(self.invoke(['docs/test.md', SCRIPT])[0], 0)
+         self.assertEqual(self.invoke(['docs/test.md'])[0], 3)
+ 
+     def test_rename_includes_unowned_old_path(self):
+         code, _, _, calls, _ = self.invoke(['old.gd', SCRIPT])
+-        self.assertEqual(code, 3)
++        self.assertEqual(code, 0)
+         self.assertIn(('diff', '--no-renames', '--name-only', '-z', BASE, MERGE), calls)
+ 
+     def test_direct_transitive_class_and_helpers(self):

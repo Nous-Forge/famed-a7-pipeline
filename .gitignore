@@ -1,0 +1,3 @@
+# I keep local agent working folders out of this share at every depth.
+.claude/
+.codex/

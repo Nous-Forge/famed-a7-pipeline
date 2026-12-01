@@ -1,0 +1,6 @@
+[... 27 lines cut ...]
+| 🔨 Build cmd | — | ⚪ | In `X:/FAMED_worktrees/v8f-trap/game/godot`: `FAMED_BUILDS=<tmp> python -I -B package_pc.py godot-v8f-trap-<tip>`, copy folder to `X:/FAMED/builds/pc`. No zip. |
+[... 12 lines cut ...]
+4. Merge door: train branch, merge, gate, build, status.txt line.
+5. NO automated test suites (owner "I don't want automated tests"); gate = import x2 + headless 200 frames + windowed 300 frames + captures. G = `C:/Tools/godot/4.5.1/4.5.1-retained/bin/Godot_v4.5.1-stable_win64_console.exe`.
+[... 15 lines cut ...]

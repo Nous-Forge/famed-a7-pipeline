@@ -1,0 +1,15 @@
+# Run 5D-special: token numbers
+
+Made by `numbers.py`. Token rule: one model call = input + cache write + cache read + output; each call counted once.
+Window ends 11-29 03:59 PT. Hours in Pacific Time. Dollars are list price, not a bill (plan = subscription).
+
+| Run | Window PT | Hours | Paperclip builders (session rule) | Helper agents of the chats | Chat turns | Share of chat turns | Total | Per hour | List price |
+|---|---|---|---|---|---|---|---|---|---|
+| Run 5C-A | 11-25 17:31 to 20:15 | 2.73 | 45.9M | 33.6M | 89.3M | 53% | 168.7M | 61.8M | $80.11 |
+| Run 5C-B | 11-26 01:35 to 03:03 | 1.47 | 44.3M | 17.3M | 86.1M | 58% | 147.6M | 100.4M | $101.74 |
+| Run 5C-C | 11-26 03:40 to 14:58 | 11.30 | 61.0M | 4.6M | 182.0M | 73% | 247.6M | 21.9M | $135.47 |
+| Between runs | 11-26 14:58 to 11-28 00:28 | 33.50 | 0.0M | 55.7M | 412.3M | 88% | 468.0M | 14.0M | $207.22 |
+| Run 5D-special | 11-28 00:28 to 11-29 03:59 | 27.53 | 0.0M | 617.6M | 898.1M | 59% | 1515.7M | 55.1M | $720.99 |
+| With Paperclip (5C-A + 5C-B + 5C-C) | | 15.50 | 151.1M | 55.4M | 357.4M | 63% | 563.9M | 36.4M | $317.32 |
+
+[... 41 lines cut ...]

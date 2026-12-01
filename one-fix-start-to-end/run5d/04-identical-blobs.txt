@@ -1,0 +1,8 @@
+Source: git rev-parse REV:PATH; git diff A B -- PATH
+agent_commit,trunk_commit,file,agent_blob,trunk_blob,identical
+72bad95f,93efef05,game/godot/scripts/board.gd,a2adf6768c80677bee3617323ab175e64ebe92e3,a2adf6768c80677bee3617323ab175e64ebe92e3,True
+72bad95f,93efef05,game/godot/scripts/tutorial_guidance.gd,d4c9c61ae5e24199e3a64ab534ca09752b68c59f,d4c9c61ae5e24199e3a64ab534ca09752b68c59f,True
+72bad95f,93efef05,game/godot/scripts/v8e/L8_board25d.gd,304eab63cf9f73b664383a2477a8d5e44c69df9e,304eab63cf9f73b664383a2477a8d5e44c69df9e,True
+72bad95f,93efef05,game/godot/scripts/v8e/event_window.gd,0cd7e9acd35eaf83e87fe5e349440d5a6b4cf90b,0cd7e9acd35eaf83e87fe5e349440d5a6b4cf90b,True
+
+Exact git diff follows. Empty output means no change.

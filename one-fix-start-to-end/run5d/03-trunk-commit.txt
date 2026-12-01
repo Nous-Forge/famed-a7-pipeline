@@ -1,0 +1,16 @@
+93efef051c939f1fadb44c7625a02f563b41ec66
+Parents: 72bad95f24660bc93b7bd1cf6ea26e1f4616abc4 1f2192953ee76ef1f208079f0e57a494c1183b39
+Date: 2026-11-28T18:30:16-08:00
+Subject: Merge v8f-trap/fixflaps into v8f-trap/responses
+
+ game/godot/scripts/lab_style.gd.uid          |  1 +
+ game/godot/scripts/layout_editor.gd          |  4 ++
+ game/godot/scripts/layout_model.gd           | 29 +++++++++++++
+ game/godot/scripts/main.gd                   |  3 +-
+ game/godot/scripts/v8f/action_undo.gd        | 13 ++++++
+ game/godot/scripts/v8f/action_undo.gd.uid    |  1 +
+ game/godot/tests/fixflaps_undo_probe.gd      | 46 +++++++++++++++++++++
+ game/godot/tests/proof2_0ad79a3f_flaps.gd    | 56 +++++++++++++++++++++++++
+ game/godot/tests/proof2_0ad79a3f_ui.gd       | 41 ++++++++++++++++++
+ game/godot/tests/proof_0ad79a3f_undo_glow.gd | 62 ++++++++++++++++++++++++++++
+ 10 files changed, 255 insertions(+), 1 deletion(-)

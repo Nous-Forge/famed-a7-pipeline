@@ -1,0 +1,5 @@
+[... 499 lines cut ...]
+2026-11-28 18:17 PT Terra LE: 11 proof pictures in v8f-chain (proof-0ad79a3f-*, proof2-0ad79a3f-*); 5 faults found; fix train started: v8f-trap/fix25d (crack arrow 2.5D, check pop-up vs view buttons, sleeper marks 2.5D), v8f-trap/fixflaps (flap drag overlap, Field Adjust undo)
+2026-11-28 18:32 PT Terra LE: merged fix25d 72bad95f + fixflaps 1f219295 into v8f-trap/responses, tip 93efef05, 0 conflicts (5 untracked files moved to X:/_limbo/v8f-trap-untracked-20261128-1830); gate 0 SCRIPT ERROR; build X:/FAMED/builds/pc/godot-v8f-trap-93efef05, install PASS; notes build-notes-93efef05.md
+2026-11-28 18:59 PT godot-v8f-trap-3639087d = 93efef05 + fixvis; gate 0 errors; install PASS
+[... 103 lines cut ...]
